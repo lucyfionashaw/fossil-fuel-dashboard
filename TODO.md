@@ -9,6 +9,7 @@ Format: just write whatever you want — bullet points, paragraphs, whatever wor
 - [ ] Consider Canada data (Elections Canada, more limited)
 
 ## Completed
+- [x] New "Who Owns Coal?" tab (ownership.html): 2x2 mekko of state/private x domestic/foreign ownership for coal mines vs power plants, world/region/country filter. GEM Global Energy Ownership Tracker (May 2026) + GCPT/GCMT host-country joins; pipeline in tools/build_ownership_data.py
 - [x] Major restructure: 12 → 10 sections, narrative arc (Scale → Cost → Persistence → Transition)
 - [x] Merged Coal Tax + Revenue → revenue.html ("Revenue & Tax")
 - [x] Merged FX Revenue + Import Exposure → trade.html ("Trade & Security")

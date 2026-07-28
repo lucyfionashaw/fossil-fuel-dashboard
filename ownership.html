@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who Owns Coal? — Fossil Fuel Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script src="chart-defaults.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="shared.css">
+    <style>
+        .chart-container-mid { position: relative; width: 100%; height: 420px; }
+
+        .headline-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+        @media (max-width: 900px) { .headline-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 500px) { .headline-grid { grid-template-columns: 1fr; } }
+        .headline-card {
+            background: var(--card-bg); border-radius: 12px; padding: 1.5rem; text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06); border-top: 4px solid var(--border);
+        }
+        .headline-card.state { border-top-color: #2c3e50; }
+        .headline-card.private { border-top-color: var(--accent); }
+        .headline-card.foreign { border-top-color: #e67e22; }
+        .headline-card.china { border-top-color: var(--coal); }
+        .headline-card .label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-secondary); margin-bottom: 0.3rem; }
+        .headline-card .value { font-size: 2rem; font-weight: 700; }
+        .headline-card .detail { font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.3rem; }
+
+        .info-callout {
+            background: #f0f7ff; border-left: 3px solid var(--accent); padding: 0.8rem 1rem;
+            border-radius: 0 6px 6px 0; margin: 0.5rem 0 1rem; font-size: 0.82rem; color: var(--text);
+        }
+        .info-callout strong { color: var(--accent); }
+        .info-callout.warn { background: #fff8f0; border-left-color: #e67e22; }
+        .info-callout.warn strong { color: #e67e22; }
+
+        /* Geography filter */
+        .geo-filter {
+            display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap;
+        }
+        .geo-filter label { font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.04em; }
+        .geo-filter select {
+            font-family: inherit; font-size: 0.88rem; padding: 0.45rem 0.7rem;
+            border: 1px solid var(--border); border-radius: 8px; background: white;
+            color: var(--text); cursor: pointer; min-width: 220px;
+        }
+        .geo-quick { display: inline-flex; gap: 0.3rem; flex-wrap: wrap; }
+        .geo-quick button {
+            padding: 0.25rem 0.7rem; border: 1px solid var(--border); background: white;
+            border-radius: 999px; cursor: pointer; font-family: inherit; font-size: 0.72rem;
+            font-weight: 500; color: var(--text-secondary); transition: all 0.15s;
+        }
+        .geo-quick button:hover { color: var(--text); border-color: var(--text-secondary); }
+        .geo-quick button.active { background: var(--accent); border-color: var(--accent); color: white; }
+
+        /* Mekko */
+        .mekko-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        @media (max-width: 900px) { .mekko-row { grid-template-columns: 1fr; } }
+        .mekko-panel h3 { margin-top: 0; color: var(--text); font-size: 1rem; }
+        .mekko-panel .panel-sub { font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 0.6rem; }
+        .mekko-wrap { width: 100%; }
+        .mekko-wrap svg { width: 100%; height: auto; display: block; }
+        .mekko-empty {
+            padding: 3rem 1rem; text-align: center; color: var(--text-secondary);
+            background: var(--bg); border-radius: 8px; font-size: 0.85rem;
+        }
+        .mekko-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 0.6rem; }
+        .mekko-table td { padding: 0.28rem 0.5rem; border-bottom: 1px solid var(--bg); }
+        .mekko-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .swatch { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+        .foreign-list { margin-top: 0.6rem; font-size: 0.75rem; color: var(--text-secondary); line-height: 1.6; }
+        .foreign-list strong { color: var(--text); }
+        .coverage-note { font-size: 0.7rem; color: var(--text-secondary); margin-top: 0.5rem; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Who Owns Coal?</h1>
+    <div class="subtitle">State vs private &middot; domestic vs foreign &mdash; ownership of the world's coal mines and power plants &middot; GEM Global Energy Ownership Tracker</div>
+</div>
+
+<div class="container">
+
+    <!-- ========== HEADLINE CARDS (world) ========== -->
+    <div class="headline-grid">
+        <div class="headline-card state">
+            <div class="label">State-Owned &middot; Power</div>
+            <div class="value" style="color:#2c3e50" id="cardStatePlants">&ndash;</div>
+            <div class="detail">of world operating coal power capacity has a majority-government ultimate owner</div>
+        </div>
+        <div class="headline-card state">
+            <div class="label">State-Owned &middot; Mines</div>
+            <div class="value" style="color:#2c3e50" id="cardStateMines">&ndash;</div>
+            <div class="detail">of world coal mine output comes from majority-government-owned mines</div>
+        </div>
+        <div class="headline-card foreign">
+            <div class="label">Foreign-Owned &middot; Power</div>
+            <div class="value" style="color:#e67e22" id="cardForeignPlants">&ndash;</div>
+            <div class="detail">of coal power capacity is ultimately owned from another country</div>
+        </div>
+        <div class="headline-card foreign">
+            <div class="label">Foreign-Owned &middot; Mines</div>
+            <div class="value" style="color:#e67e22" id="cardForeignMines">&ndash;</div>
+            <div class="detail">of coal mine output is ultimately owned from another country</div>
+        </div>
+    </div>
+
+    <div class="info-callout">
+        <strong>The short answer:</strong> coal is overwhelmingly a <em>state-owned, domestically-owned</em> business.
+        Roughly two-thirds of the world's coal power capacity and mine output sits with majority-government owners &mdash;
+        driven by China's SOEs, Coal India, and state utilities like Eskom, PLN and EVN. Foreign ownership is marginal
+        for power plants (~6%) but material for mines (~11%), concentrated in export miners: Australia, Indonesia,
+        South Africa, Colombia and Canada. That matters for the transition: most coal decisions worldwide are
+        government decisions, not market ones.
+    </div>
+
+    <!-- ========== 2x2 MEKKO ========== -->
+    <div class="section" id="mekko">
+        <div class="section-header">
+            <h2>The Ownership Matrix</h2>
+            <div class="geo-filter">
+                <label for="geoSelect">Show</label>
+                <select id="geoSelect"></select>
+                <span class="geo-quick" id="geoQuick"></span>
+            </div>
+        </div>
+        <div class="section-subtitle">
+            Column width = state vs private share of total; each column splits into domestic (bottom) vs foreign (top).
+            The area of each box is that owner type's share of the selected geography's coal.
+        </div>
+
+        <div class="mekko-row">
+            <div class="mekko-panel">
+                <h3>Coal Mines</h3>
+                <div class="panel-sub">Share of mine output (Mtpa), operating mines &middot; <span id="minesTotal"></span></div>
+                <div class="mekko-wrap" id="mekkoMines"></div>
+                <table class="mekko-table"><tbody id="tableMines"></tbody></table>
+                <div class="foreign-list" id="foreignMines"></div>
+                <div class="coverage-note" id="covMines"></div>
+            </div>
+            <div class="mekko-panel">
+                <h3>Coal Power Plants</h3>
+                <div class="panel-sub">Share of operating capacity (GW) &middot; <span id="plantsTotal"></span></div>
+                <div class="mekko-wrap" id="mekkoPlants"></div>
+                <table class="mekko-table"><tbody id="tablePlants"></tbody></table>
+                <div class="foreign-list" id="foreignPlants"></div>
+                <div class="coverage-note" id="covPlants"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== COUNTRY COMPARISON ========== -->
+    <div class="section" id="compare">
+        <h2>How Countries Compare</h2>
+        <div class="section-subtitle">Ownership mix of the largest coal countries (100% = classified capacity/output). Sorted by size.</div>
+        <div class="chart-row">
+            <div>
+                <h3>Coal mine output</h3>
+                <div class="chart-container-mid"><canvas id="chartMinesCompare"></canvas></div>
+            </div>
+            <div>
+                <h3>Coal power capacity</h3>
+                <div class="chart-container-mid"><canvas id="chartPlantsCompare"></canvas></div>
+            </div>
+        </div>
+        <div class="info-callout warn">
+            <strong>Two different worlds:</strong> the big <em>consumers</em> of coal (China, India, Vietnam) own their coal
+            through the state and at home. The big <em>exporters</em> (Australia, Indonesia, South Africa, Colombia) sell
+            mines to whoever pays &mdash; which is why foreign and private ownership concentrates in the seaborne trade.
+        </div>
+    </div>
+
+    <!-- ========== METHODOLOGY ========== -->
+    <div class="section">
+        <h2>Methodology &amp; Sources</h2>
+        <div class="methodology">
+            <h3>Data Sources</h3>
+            <ul>
+                <li><strong>Global Energy Monitor — Global Energy Ownership Tracker (May 2026):</strong> ultimate-parent ownership chains for every unit in GEM's asset trackers, with per-owner percentage shares. <a class="source-tag" href="https://globalenergymonitor.org/projects/global-energy-ownership-tracker/" target="_blank">globalenergymonitor.org</a> <a class="source-tag" href="https://globalenergymonitor.org/projects/global-energy-ownership-tracker/methodology/" target="_blank">methodology</a></li>
+                <li><strong>GEM Global Coal Plant Tracker (Jan 2026 release):</strong> host country and region for each plant unit. <a class="source-tag" href="https://globalenergymonitor.org/projects/global-coal-plant-tracker/" target="_blank">GCPT</a></li>
+                <li><strong>GEM Global Coal Mine Tracker (May 2026 release):</strong> host country, region and output for each mine. <a class="source-tag" href="https://globalenergymonitor.org/projects/global-coal-mine-tracker/" target="_blank">GCMT</a></li>
+                <li>All figures on this page are <strong>CALC</strong> — derived by aggregating GEM's asset-level data; GEM does not publish this 2&times;2 split directly. GEM data is CC BY 4.0.</li>
+            </ul>
+
+            <h3>How the classification works</h3>
+            <ul>
+                <li><strong>Scope:</strong> operating units only. Plants measured in capacity (MW); mines in production (Mtpa, falling back to capacity where production is missing).</li>
+                <li><strong>Ownership shares:</strong> GEM lists every parent along each ownership chain. We keep the <em>lowest parent per chain</em> (GEM's canonical parent) so shares per unit sum to ~100%. Missing shares are imputed pro-rata from the unclassified remainder; unit share totals above 100% are rescaled.</li>
+                <li><strong>State vs private:</strong> an owner is "state" if GEM types it as a state/state body, or if walking GEM's entity-ownership graph shows &ge;50% cumulative government ownership. Because GEM's Chinese ownership links have not been updated since early 2023, chains for major Chinese SOEs (China Energy Investment, Huaneng, Datang, Huadian, SPIC, provincial energy groups, etc.) terminate before reaching the state; ~75 such entities are classified state via a curated override list. A few non-Chinese cases are also overridden (KEPCO, Tenaga Nasional, EnBW, Inter RAO, OGK-2, Yancoal Australia).</li>
+                <li><strong>Domestic vs foreign:</strong> owner's headquarters country (falling back to registration country) compared with the asset's host country. Dispersed shareholdings ("small shareholders", "natural persons") are treated as private-domestic. Tax-haven registrations are corrected where the operating HQ is known (e.g. China Hongqiao).</li>
+                <li><strong>Minority state stakes:</strong> the 50% threshold means partly-state companies count as private — e.g. JERA (~27% Japanese state via TEPCO), ERG (40% Kazakh state), TAURON/ORLEN (~30&ndash;50% Polish state). US electric co-operatives (member-owned) count as private.</li>
+                <li><strong>Chinese coal mines are an estimate:</strong> GEM's ownership tracker contains almost no Chinese mines. China's ~3,800 Mtpa is added from the Global Coal Mine Tracker with parents classified by name (default state, known private groups — Yitai, Huineng, Mengtai, Wintime, East Hope etc. — private, all domestic). Post-consolidation, Chinese coal mining is overwhelmingly SOE, but the exact state/private split for China mines is approximate.</li>
+                <li><strong>Unknown owners</strong> (~3% of plant capacity, ~2% of mine output) are excluded from the matrix; the coverage note under each chart reports the classified share.</li>
+                <li><strong>Coverage:</strong> plants: 6,464 operating units, 2,182 GW (matches world total). Mines: GEM's ownership sheet covers ~4,100 Mtpa outside China + ~3,800 Mtpa China supplement &asymp; 7,900 Mtpa of ~9,000 Mt world production; small mines and Mexico (~10 Mtpa) are not covered.</li>
+                <li><strong>Foreign-owner lists</strong> under each chart aggregate each country's top-5 foreign owner countries, so region/world lists are approximate.</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>Global Fossil Fuel Market Value Dashboard</p>
+    <p>Built with <a href="https://claude.ai">Claude</a></p>
+</div>
+
+<script src="colors.js"></script>
+<script src="nav.js"></script>
+<script src="ownership-data.js"></script>
+<script>
+// ==========================================
+//  WHO OWNS COAL — 2x2 ownership mekko
+// ==========================================
+
+const QUADS = [
+    { key: 'pub_dom',  label: 'State · Domestic',   color: '#2c3e50' },
+    { key: 'pub_for',  label: 'State · Foreign',    color: '#7f97ad' },
+    { key: 'priv_dom', label: 'Private · Domestic', color: '#16a085' },
+    { key: 'priv_for', label: 'Private · Foreign',  color: '#82cbbd' },
+];
+
+const REGIONS = ['Asia', 'Europe', 'Americas', 'Africa', 'Oceania'];
+
+function fmtVal(v, kind) {
+    if (kind === 'plants') {
+        if (v >= 1000) {
+            const gw = v / 1000;
+            return (gw >= 10 ? Math.round(gw).toLocaleString() : gw.toFixed(1)) + ' GW';
+        }
+        return Math.round(v).toLocaleString() + ' MW';
+    }
+    return (v >= 100 ? Math.round(v).toLocaleString() : v.toFixed(1)) + ' Mtpa';
+}
+
+// ---- aggregation over the selected geography ----
+function countriesFor(geo) {
+    const all = new Set([...Object.keys(OWNERSHIP_DATA.plants), ...Object.keys(OWNERSHIP_DATA.mines)]);
+    if (geo === 'World') return [...all];
+    if (REGIONS.includes(geo)) return [...all].filter(c => OWNERSHIP_DATA.regions[c] === geo);
+    return [geo];
+}
+
+function aggregate(kind, geo) {
+    const data = OWNERSHIP_DATA[kind];
+    const out = { pub_dom: 0, pub_for: 0, priv_dom: 0, priv_for: 0, unk: 0, foreign: {} };
+    for (const c of countriesFor(geo)) {
+        const v = data[c];
+        if (!v) continue;
+        for (const k of ['pub_dom', 'pub_for', 'priv_dom', 'priv_for', 'unk']) out[k] += v[k] || 0;
+        for (const [src, val] of (v.foreign_from || [])) {
+            // exclude intra-region "foreign" only for single-country views; for
+            // regions/world, foreign means foreign to the host country
+            out.foreign[src] = (out.foreign[src] || 0) + val;
+        }
+    }
+    return out;
+}
+
+// ---- mekko renderer ----
+function renderMekko(containerId, q, kind) {
+    const el = document.getElementById(containerId);
+    const T = q.pub_dom + q.pub_for + q.priv_dom + q.priv_for;
+    if (T <= 0) {
+        el.innerHTML = '<div class="mekko-empty">No ' + (kind === 'mines' ? 'coal mine' : 'coal plant') + ' ownership data for this selection</div>';
+        return;
+    }
+    const W = 560, H = 400, top = 34, bottom = 6, left = 6, right = 6, gap = 5;
+    const innerW = W - left - right - gap, innerH = H - top - bottom;
+    const pub = q.pub_dom + q.pub_for, priv = q.priv_dom + q.priv_for;
+    const pubW = innerW * pub / T, privW = innerW * priv / T;
+
+    const boxes = [];
+    function col(x, w, dom, forv, domKey, forKey) {
+        const tot = dom + forv;
+        if (tot <= 0) return;
+        const domH = innerH * dom / tot, forH = innerH - domH;
+        if (forv > 0) boxes.push({ x, y: top, w, h: forH, key: forKey, val: forv });
+        if (dom > 0) boxes.push({ x, y: top + forH, w, h: domH, key: domKey, val: dom });
+    }
+    col(left, pubW, q.pub_dom, q.pub_for, 'pub_dom', 'pub_for');
+    col(left + pubW + gap, privW, q.priv_dom, q.priv_for, 'priv_dom', 'priv_for');
+
+    let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" role="img">';
+    // column headers
+    if (pub > 0) svg += '<text x="' + (left + pubW / 2) + '" y="20" text-anchor="middle" font-size="14" font-weight="600" fill="#2c3e50">State-owned ' + (100 * pub / T).toFixed(0) + '%</text>';
+    if (priv > 0) svg += '<text x="' + (left + pubW + gap + privW / 2) + '" y="20" text-anchor="middle" font-size="14" font-weight="600" fill="#16a085">Private ' + (100 * priv / T).toFixed(0) + '%</text>';
+
+    for (const b of boxes) {
+        const meta = QUADS.find(x => x.key === b.key);
+        const pct = 100 * b.val / T;
+        svg += '<rect x="' + b.x + '" y="' + b.y + '" width="' + b.w + '" height="' + b.h + '" rx="3" fill="' + meta.color + '">' +
+               '<title>' + meta.label + ': ' + pct.toFixed(1) + '% (' + fmtVal(b.val, kind) + ')</title></rect>';
+        if (b.h > 34 && b.w > 90) {
+            const cx = b.x + b.w / 2, cy = b.y + b.h / 2;
+            svg += '<text x="' + cx + '" y="' + (cy - 4) + '" text-anchor="middle" font-size="' + (b.h > 60 ? 20 : 14) + '" font-weight="700" fill="white">' + pct.toFixed(pct < 10 ? 1 : 0) + '%</text>';
+            if (b.h > 58) svg += '<text x="' + cx + '" y="' + (cy + 16) + '" text-anchor="middle" font-size="11" fill="rgba(255,255,255,0.85)">' + meta.label + '</text>';
+        }
+    }
+    svg += '</svg>';
+    el.innerHTML = svg;
+}
+
+function renderTable(tbodyId, q, kind) {
+    const T = q.pub_dom + q.pub_for + q.priv_dom + q.priv_for;
+    const tb = document.getElementById(tbodyId);
+    if (T <= 0) { tb.innerHTML = ''; return; }
+    tb.innerHTML = QUADS.map(m => {
+        const v = q[m.key];
+        return '<tr><td><span class="swatch" style="background:' + m.color + '"></span>' + m.label + '</td>' +
+            '<td class="num">' + (100 * v / T).toFixed(1) + '%</td>' +
+            '<td class="num">' + fmtVal(v, kind) + '</td></tr>';
+    }).join('');
+}
+
+function renderForeign(elId, q, kind, geo) {
+    const el = document.getElementById(elId);
+    const entries = Object.entries(q.foreign).sort((a, b) => b[1] - a[1]).slice(0, 6).filter(e => e[1] >= 0.05);
+    const tot = q.pub_for + q.priv_for;
+    if (!entries.length || tot <= 0) { el.innerHTML = ''; return; }
+    el.innerHTML = '<strong>Where the foreign owners are from:</strong> ' +
+        entries.map(e => e[0] + ' (' + fmtVal(e[1], kind) + ')').join(' · ');
+}
+
+function renderCoverage(elId, q, kind) {
+    const T = q.pub_dom + q.pub_for + q.priv_dom + q.priv_for;
+    const el = document.getElementById(elId);
+    if (T <= 0) { el.innerHTML = ''; return; }
+    const covered = 100 * T / (T + q.unk);
+    let note = 'Ownership classified for ' + covered.toFixed(1) + '% of ' + (kind === 'mines' ? 'output' : 'capacity') + '; the rest has unknown owners and is excluded.';
+    el.innerHTML = note;
+}
+
+// ---- geography filter ----
+function buildGeoControls() {
+    const sel = document.getElementById('geoSelect');
+    const countries = [...new Set([...Object.keys(OWNERSHIP_DATA.plants), ...Object.keys(OWNERSHIP_DATA.mines)])].sort();
+    let html = '<option value="World">World</option><optgroup label="Regions">';
+    html += REGIONS.map(r => '<option value="' + r + '">' + r + '</option>').join('');
+    html += '</optgroup><optgroup label="Countries">';
+    html += countries.map(c => '<option value="' + c + '">' + c + '</option>').join('');
+    html += '</optgroup>';
+    sel.innerHTML = html;
+    sel.addEventListener('change', () => update(sel.value));
+
+    const quick = document.getElementById('geoQuick');
+    ['World', 'Asia', 'China', 'India', 'United States', 'Australia'].forEach(g => {
+        const b = document.createElement('button');
+        b.textContent = g;
+        b.dataset.geo = g;
+        b.addEventListener('click', () => { sel.value = g; update(g); });
+        quick.appendChild(b);
+    });
+}
+
+function update(geo) {
+    document.querySelectorAll('.geo-quick button').forEach(b => b.classList.toggle('active', b.dataset.geo === geo));
+    for (const kind of ['mines', 'plants']) {
+        const q = aggregate(kind, geo);
+        const T = q.pub_dom + q.pub_for + q.priv_dom + q.priv_for;
+        const cap = kind[0].toUpperCase() + kind.slice(1);
+        document.getElementById(kind + 'Total').textContent = T > 0 ? geo + ': ' + fmtVal(T + q.unk, kind) : geo;
+        renderMekko('mekko' + cap, q, kind);
+        renderTable('table' + cap, q, kind);
+        renderForeign('foreign' + cap, q, kind, geo);
+        renderCoverage('cov' + cap, q, kind);
+    }
+}
+
+// ---- headline cards (world, static) ----
+function renderCards() {
+    const p = aggregate('plants', 'World'), m = aggregate('mines', 'World');
+    const pT = p.pub_dom + p.pub_for + p.priv_dom + p.priv_for;
+    const mT = m.pub_dom + m.pub_for + m.priv_dom + m.priv_for;
+    document.getElementById('cardStatePlants').textContent = (100 * (p.pub_dom + p.pub_for) / pT).toFixed(0) + '%';
+    document.getElementById('cardStateMines').textContent = (100 * (m.pub_dom + m.pub_for) / mT).toFixed(0) + '%';
+    document.getElementById('cardForeignPlants').textContent = (100 * (p.pub_for + p.priv_for) / pT).toFixed(0) + '%';
+    document.getElementById('cardForeignMines').textContent = (100 * (m.pub_for + m.priv_for) / mT).toFixed(0) + '%';
+}
+
+// ---- country comparison charts ----
+function comparisonChart(canvasId, kind, topN) {
+    const data = OWNERSHIP_DATA[kind];
+    const rows = Object.entries(data).map(([c, v]) => {
+        const T = v.pub_dom + v.pub_for + v.priv_dom + v.priv_for;
+        return { c, T, v };
+    }).filter(r => r.T > 0).sort((a, b) => b.T - a.T).slice(0, topN);
+
+    new Chart(document.getElementById(canvasId), {
+        type: 'bar',
+        data: {
+            labels: rows.map(r => r.c),
+            datasets: QUADS.map(m => ({
+                label: m.label,
+                data: rows.map(r => 100 * r.v[m.key] / r.T),
+                backgroundColor: m.color,
+                raw_abs: rows.map(r => r.v[m.key]),
+            })),
+        },
+        options: {
+            indexAxis: 'y',
+            responsive: true, maintainAspectRatio: false,
+            scales: {
+                x: { stacked: true, max: 100, ticks: { callback: v => v + '%' } },
+                y: { stacked: true },
+            },
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        label: ctx => ctx.dataset.label + ': ' + ctx.parsed.x.toFixed(1) + '% (' +
+                            fmtVal(ctx.dataset.raw_abs[ctx.dataIndex], kind) + ')',
+                    },
+                },
+                legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 10 } } },
+            },
+        },
+    });
+}
+
+buildGeoControls();
+renderCards();
+update('World');
+comparisonChart('chartMinesCompare', 'mines', 12);
+comparisonChart('chartPlantsCompare', 'plants', 12);
+</script>
+</body>
+</html>

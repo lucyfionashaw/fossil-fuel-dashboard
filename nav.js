@@ -18,6 +18,7 @@
         { href: 'countymap.html', label: 'US County Map' },
         { href: 'trade.html', label: 'Trade & Security' },
         { href: 'donations.html', label: 'Political Donations' },
+        { href: 'ownership.html', label: 'Who Owns Coal?' },
         // Act 4: The Transition
         { href: 'phaseout.html', label: 'Coal Phaseout' },
         { href: 'investment.html', label: 'Foreign Investment' },
