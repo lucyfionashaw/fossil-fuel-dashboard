@@ -16,7 +16,7 @@ Pipeline:
  8. Emit per-country quadrant totals as JS for client-side aggregation.
 """
 import openpyxl, json, re, csv, unicodedata
-from collections import defaultdict
+from collections import defaultdict, Counter
 
 SP = r'C:\Users\lucyf\AppData\Local\Temp\claude\C--Users-lucyf--claude-dashboard\3cdb2c60-0674-45f5-b225-b1da82316d0d\scratchpad'
 WB = r'C:\Users\lucyf\Downloads\Global-Energy-Ownership-Tracker-May-2026-V1 (2).xlsx'
@@ -84,11 +84,47 @@ COUNTRY_OVERRIDES = {  # for entities with no usable country in the data
 # dispersed shareholdings: treat as private + domestic
 DISPERSED = {'natural person(s)', 'small shareholder(s)', 'member/employee owned',
              'employee shareholder(s)'}
-# Chinese mining groups counted private in the China-mines supplement;
-# everything else in China defaults to state (post-consolidation reality)
-CHINA_PRIVATE_MINERS = ['Yitai', 'Huineng', 'Mengtai', 'Wintime', 'East Hope',
-                        'Junzheng', 'Hongqiao', 'Weiqiao', 'Sunshine Silk Road',
-                        'Inner Mongolia Manshi', 'Special Drive', 'Ordos Yonghui']
+
+# --- China mines supplement: keyword classification of GCMT parent names ---
+# State groups (central + provincial SOEs and their listed arms)
+CHINA_STATE_KW = [
+    'china energy', 'shenhua', 'jinneng', 'shanxi coking', 'shandong energy',
+    'huaneng', 'china coal', "lu'an", 'shaanxi coal and chemical', 'jizhong',
+    'huayang', 'spic', 'state power investment', 'longmay', 'pingmei',
+    'henan energy', 'kailuan', 'huaibei mining', 'panjiang', 'liaoning energy',
+    'wanbei', 'yima coal', 'gansu energy', 'yanchang petroleum', 'xiaolongtan',
+    'shenyang coal', 'stateowned', 'state-owned', 'state grid', 'datang',
+    'huadian', 'cinda', 'sinopec', 'china national petroleum', 'shenergy',
+    'jingneng', 'huaihe energy', 'xuzhou', 'huainan', 'yankuang', 'datong coal',
+    'yangquan', 'jincheng anthracite', 'huolinhe', 'shaanxi investment',
+    'yuedian', 'guangdong energy', 'mining administration', 'coal geology',
+    'aluminum corporation', 'chinalco', 'minmetals', 'xinjiang production',
+    'bingtuan', 'city investment', 'urban construction', 'sasac',
+    # provincial / municipal SOE groups seen in the GCMT unmatched tail
+    'yulin energy', 'lanhua', 'china resources', 'jilin energy investment',
+    'sichuan coal', 'longmei', 'water mine', 'economic and trade asset',
+    'asset operation', 'industrial and commercial bank', 'qinghai energy',
+    'ningxia', 'xinwen', 'feicheng', 'zibo', 'zaozhuang', 'linyi mining',
+    'weifang', 'juye', 'heze', 'yancheng', 'coal industry group',
+    'energy investment group', 'development and investment', 'guoyuan',
+    'guokong', 'guozi', 'city construction', 'railway', 'power generation group',
+    'shenhuo', 'liliu', 'bin county', 'beijing energy',
+    'hebei construction', 'jining energy', 'inner mongolia energy power',
+    'hanjian', 'china guoxin', 'xinzhou asset', 'youser',
+]
+# Known private groups
+CHINA_PRIVATE_KW = [
+    'yitai', 'huineng', 'mengtai', 'wintime', 'east hope', 'junzheng',
+    'hongqiao', 'weiqiao', 'tbea', 'tebian', 'guanghui', 'xinhu', 'shenglong',
+    'elion', 'boyuan', 'yidong', 'manshi', 'joinworld', 'shenda energy',
+    'hidili', 'meijin', 'yongtai', 'xingfa', 'sunshine silk road',
+    'ulan development', 'shenglihong', 'hengdong', 'xinglong',
+    "xin'ao", 'xinao', 'hongfeng',
+]
+# Stock-market float / residual entries on a listed arm's register — folded
+# into the largest named owner (control-based, consistent with the rest of
+# the page's treatment of listed companies)
+CHINA_FLOAT_KW = ['hkscc', 'others', 'other', 'public shareholders']
 
 STATE_TYPES = {'state', 'state body'}
 
@@ -262,18 +298,65 @@ print('mine stats:', mstats, flush=True)
 # ---------- China mines supplement from GCMT map data -------------------------
 covered_mine_countries = {c for c, v in mines.items()
                           if sum(v[k] for k in ('pub_dom', 'pub_for', 'priv_dom', 'priv_for', 'unk')) > 0}
+
+def parse_cn_parents(s):
+    """'A (69%), B 17%, Others (14%)' -> [(name, frac)] summing to 1."""
+    parts = [p.strip() for p in str(s or '').split(',') if p.strip()]
+    owners = []
+    for p in parts:
+        m = re.match(r'^(.*?)\s*\(?([\d.]+)\s*%\)?$', p)
+        if m: owners.append([m.group(1).strip(' ('), float(m.group(2))])
+        else: owners.append([p, None])
+    if not owners: return []
+    if all(o[1] is None for o in owners):
+        for o in owners: o[1] = 100.0 / len(owners)
+    else:
+        known = sum(o[1] for o in owners if o[1] is not None)
+        n_miss = sum(1 for o in owners if o[1] is None)
+        fill = max(0.0, 100.0 - known) / n_miss if n_miss else 0.0
+        for o in owners:
+            if o[1] is None: o[1] = fill
+    # fold stock-market float into the largest named owner (control basis)
+    def is_float(name):
+        n = name.lower().strip()
+        return n in ('other', 'others') or 'hkscc' in n or 'public sharehold' in n
+    named = [o for o in owners if not is_float(o[0])]
+    floated = sum(o[1] for o in owners if is_float(o[0]))
+    if not named: return [['dispersed', 100.0 / 100]]
+    named.sort(key=lambda o: -o[1])
+    named[0][1] += floated
+    tot = sum(o[1] for o in named)
+    return [[o[0], o[1] / tot] for o in named]
+
+def classify_cn(name):
+    n = name.lower().replace('’', "'").replace('‘', "'")
+    if n == 'dispersed': return 'priv'
+    if any(k in n for k in CHINA_PRIVATE_KW): return 'priv'
+    if any(k in n for k in CHINA_STATE_KW): return 'pub'
+    return None  # unmatched
+
 china = defaultdict(float)
-n_ch = 0
+n_ch = 0; assumed = 0.0; unmatched = Counter()
 for row in gcmt_rows:
     if row['country'] != 'China' or row['status'].strip().lower() != 'operating': continue
     try: outp = float(row['output'])
     except (TypeError, ValueError): continue
     n_ch += 1
-    parent = row['parent'] or ''
-    priv = any(p.lower() in parent.lower() for p in CHINA_PRIVATE_MINERS)
-    china['priv_dom' if priv else 'pub_dom'] += outp
+    for name, frac in parse_cn_parents(row['parent']):
+        cls = classify_cn(name)
+        if cls is None:
+            # honest residual: county vehicles vs private operators can't be
+            # told apart by name — goes to the unknown bucket, not to state
+            china['unk'] += outp * frac
+            assumed += outp * frac
+            unmatched[name] += outp * frac
+        else:
+            china[('pub_dom' if cls == 'pub' else 'priv_dom')] += outp * frac
+tot_cn = china['pub_dom'] + china['priv_dom'] + china['unk']
 print(f'China mines supplement: {n_ch} mines, {china["pub_dom"]:.0f} Mtpa state, '
-      f'{china["priv_dom"]:.0f} Mtpa private', flush=True)
+      f'{china["priv_dom"]:.0f} Mtpa private, {china["unk"]:.0f} Mtpa unknown '
+      f'({100*assumed/tot_cn:.1f}%)', flush=True)
+print('top unmatched parents:', [(n[:45], round(v,1)) for n, v in unmatched.most_common(15)], flush=True)
 mines['China'] = china
 
 # other countries in GCMT map but absent from ownership mines (reported only)
