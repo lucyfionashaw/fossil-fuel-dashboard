@@ -69,6 +69,7 @@
         .mekko-table td { padding: 0.28rem 0.5rem; border-bottom: 1px solid var(--bg); }
         .mekko-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
         .swatch { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+        .swatch.hatch { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.65) 0 2px, transparent 2px 5px); }
         .foreign-list { margin-top: 0.6rem; font-size: 0.75rem; color: var(--text-secondary); line-height: 1.6; }
         .foreign-list strong { color: var(--text); }
         .coverage-note { font-size: 0.7rem; color: var(--text-secondary); margin-top: 0.5rem; }
@@ -127,8 +128,9 @@
             </div>
         </div>
         <div class="section-subtitle">
-            Column width = state vs private share of total; each column splits into domestic (bottom) vs foreign (top).
-            The area of each box is that owner type's share of the selected geography's coal.
+            Column width = state vs private share of total (bottom axis); each column splits into domestic (bottom)
+            vs foreign (top, hatched) on the vertical axis. The area of each box is that owner type's share of the
+            selected geography's coal.
         </div>
 
         <div class="mekko-row">
@@ -214,11 +216,14 @@
 //  WHO OWNS COAL — 2x2 ownership mekko
 // ==========================================
 
+// Two colours only: state = dark slate, private = teal.
+// Foreign-owned slices use a hatched version of the same colour.
+const COL_PUB = '#2c3e50', COL_PRIV = '#16a085';
 const QUADS = [
-    { key: 'pub_dom',  label: 'State · Domestic',   color: '#2c3e50' },
-    { key: 'pub_for',  label: 'State · Foreign',    color: '#7f97ad' },
-    { key: 'priv_dom', label: 'Private · Domestic', color: '#16a085' },
-    { key: 'priv_for', label: 'Private · Foreign',  color: '#82cbbd' },
+    { key: 'pub_dom',  label: 'State · Domestic',   color: COL_PUB,  hatch: false },
+    { key: 'pub_for',  label: 'State · Foreign',    color: COL_PUB,  hatch: true },
+    { key: 'priv_dom', label: 'Private · Domestic', color: COL_PRIV, hatch: false },
+    { key: 'priv_for', label: 'Private · Foreign',  color: COL_PRIV, hatch: true },
 ];
 
 const REGIONS = ['Asia', 'Europe', 'Americas', 'Africa', 'Oceania'];
@@ -266,10 +271,11 @@ function renderMekko(containerId, q, kind) {
         el.innerHTML = '<div class="mekko-empty">No ' + (kind === 'mines' ? 'coal mine' : 'coal plant') + ' ownership data for this selection</div>';
         return;
     }
-    const W = 560, H = 400, top = 34, bottom = 6, left = 6, right = 6, gap = 5;
+    const W = 560, H = 440, top = 34, bottom = 44, left = 46, right = 8, gap = 5;
     const innerW = W - left - right - gap, innerH = H - top - bottom;
     const pub = q.pub_dom + q.pub_for, priv = q.priv_dom + q.priv_for;
     const pubW = innerW * pub / T, privW = innerW * priv / T;
+    const plotBottom = top + innerH;
 
     const boxes = [];
     function col(x, w, dom, forv, domKey, forKey) {
@@ -282,22 +288,55 @@ function renderMekko(containerId, q, kind) {
     col(left, pubW, q.pub_dom, q.pub_for, 'pub_dom', 'pub_for');
     col(left + pubW + gap, privW, q.priv_dom, q.priv_for, 'priv_dom', 'priv_for');
 
+    const uid = containerId;  // unique pattern ids per panel
     let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" role="img">';
-    // column headers
-    if (pub > 0) svg += '<text x="' + (left + pubW / 2) + '" y="20" text-anchor="middle" font-size="14" font-weight="600" fill="#2c3e50">State-owned ' + (100 * pub / T).toFixed(0) + '%</text>';
-    if (priv > 0) svg += '<text x="' + (left + pubW + gap + privW / 2) + '" y="20" text-anchor="middle" font-size="14" font-weight="600" fill="#16a085">Private ' + (100 * priv / T).toFixed(0) + '%</text>';
+    svg += '<defs>' + [COL_PUB, COL_PRIV].map((c, i) =>
+        '<pattern id="hatch-' + uid + '-' + i + '" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)">' +
+        '<rect width="7" height="7" fill="' + c + '"/><line x1="0" y1="0" x2="0" y2="7" stroke="rgba(255,255,255,0.65)" stroke-width="2.5"/></pattern>'
+    ).join('') + '</defs>';
+
+    // y axis: % of each column, domestic at bottom -> foreign at top
+    for (const t of [0, 25, 50, 75, 100]) {
+        const y = plotBottom - innerH * t / 100;
+        svg += '<line x1="' + (left - 4) + '" y1="' + y + '" x2="' + left + '" y2="' + y + '" stroke="#95a5a6" stroke-width="1"/>';
+        svg += '<text x="' + (left - 8) + '" y="' + (y + 3.5) + '" text-anchor="end" font-size="10" fill="#7f8c8d">' + t + '%</text>';
+    }
+    svg += '<line x1="' + left + '" y1="' + top + '" x2="' + left + '" y2="' + plotBottom + '" stroke="#95a5a6" stroke-width="1"/>';
+    svg += '<text transform="rotate(-90 12 ' + (top + innerH / 2) + ')" x="12" y="' + (top + innerH / 2) + '" text-anchor="middle" font-size="10" fill="#7f8c8d">domestic &#8594; foreign (% of column)</text>';
+
+    // x axis: cumulative share of total capacity/output
+    for (const t of [0, 25, 50, 75, 100]) {
+        const x = left + (innerW + gap) * t / 100;
+        svg += '<line x1="' + x + '" y1="' + plotBottom + '" x2="' + x + '" y2="' + (plotBottom + 4) + '" stroke="#95a5a6" stroke-width="1"/>';
+        svg += '<text x="' + x + '" y="' + (plotBottom + 15) + '" text-anchor="middle" font-size="10" fill="#7f8c8d">' + t + '%</text>';
+    }
+    svg += '<line x1="' + left + '" y1="' + plotBottom + '" x2="' + (left + innerW + gap) + '" y2="' + plotBottom + '" stroke="#95a5a6" stroke-width="1"/>';
+    svg += '<text x="' + (left + (innerW + gap) / 2) + '" y="' + (plotBottom + 30) + '" text-anchor="middle" font-size="10" fill="#7f8c8d">share of total ' + (kind === 'mines' ? 'output' : 'capacity') + ' (%)</text>';
 
     for (const b of boxes) {
         const meta = QUADS.find(x => x.key === b.key);
         const pct = 100 * b.val / T;
-        svg += '<rect x="' + b.x + '" y="' + b.y + '" width="' + b.w + '" height="' + b.h + '" rx="3" fill="' + meta.color + '">' +
+        const fill = meta.hatch ? 'url(#hatch-' + uid + '-' + (meta.color === COL_PUB ? 0 : 1) + ')' : meta.color;
+        svg += '<rect x="' + b.x + '" y="' + b.y + '" width="' + b.w + '" height="' + b.h + '" fill="' + fill + '" stroke="white" stroke-width="1">' +
                '<title>' + meta.label + ': ' + pct.toFixed(1) + '% (' + fmtVal(b.val, kind) + ')</title></rect>';
         if (b.h > 34 && b.w > 90) {
             const cx = b.x + b.w / 2, cy = b.y + b.h / 2;
             svg += '<text x="' + cx + '" y="' + (cy - 4) + '" text-anchor="middle" font-size="' + (b.h > 60 ? 20 : 14) + '" font-weight="700" fill="white">' + pct.toFixed(pct < 10 ? 1 : 0) + '%</text>';
-            if (b.h > 58) svg += '<text x="' + cx + '" y="' + (cy + 16) + '" text-anchor="middle" font-size="11" fill="rgba(255,255,255,0.85)">' + meta.label + '</text>';
+            if (b.h > 58) svg += '<text x="' + cx + '" y="' + (cy + 16) + '" text-anchor="middle" font-size="11" fill="rgba(255,255,255,0.9)">' + meta.label + '</text>';
         }
     }
+
+    // column headers: centre when the column is wide enough, otherwise anchor
+    // to the outer edge so narrow slices can't overlap the other label
+    function header(x, w, text, color, side) {
+        if (w <= 0) return '';
+        let anchor = 'middle', tx = x + w / 2;
+        if (w < 130) { anchor = side === 'left' ? 'start' : 'end'; tx = side === 'left' ? left : left + innerW + gap; }
+        return '<text x="' + tx + '" y="20" text-anchor="' + anchor + '" font-size="14" font-weight="600" fill="' + color + '">' + text + '</text>';
+    }
+    svg += header(left, pubW, 'State-owned ' + (100 * pub / T).toFixed(0) + '%', COL_PUB, 'left');
+    svg += header(left + pubW + gap, privW, 'Private ' + (100 * priv / T).toFixed(0) + '%', COL_PRIV, 'right');
+
     svg += '</svg>';
     el.innerHTML = svg;
 }
@@ -308,7 +347,7 @@ function renderTable(tbodyId, q, kind) {
     if (T <= 0) { tb.innerHTML = ''; return; }
     tb.innerHTML = QUADS.map(m => {
         const v = q[m.key];
-        return '<tr><td><span class="swatch" style="background:' + m.color + '"></span>' + m.label + '</td>' +
+        return '<tr><td><span class="swatch' + (m.hatch ? ' hatch' : '') + '" style="background-color:' + m.color + '"></span>' + m.label + '</td>' +
             '<td class="num">' + (100 * v / T).toFixed(1) + '%</td>' +
             '<td class="num">' + fmtVal(v, kind) + '</td></tr>';
     }).join('');
@@ -380,6 +419,17 @@ function renderCards() {
 }
 
 // ---- country comparison charts ----
+function hatchPattern(color) {
+    const c = document.createElement('canvas');
+    c.width = c.height = 8;
+    const g = c.getContext('2d');
+    g.fillStyle = color; g.fillRect(0, 0, 8, 8);
+    g.strokeStyle = 'rgba(255,255,255,0.65)'; g.lineWidth = 2.5;
+    g.beginPath(); g.moveTo(-2, 10); g.lineTo(10, -2);
+    g.moveTo(-2, 2); g.lineTo(2, -2); g.moveTo(6, 10); g.lineTo(10, 6); g.stroke();
+    return g.createPattern(c, 'repeat');
+}
+
 function comparisonChart(canvasId, kind, topN) {
     const data = OWNERSHIP_DATA[kind];
     const rows = Object.entries(data).map(([c, v]) => {
@@ -394,7 +444,7 @@ function comparisonChart(canvasId, kind, topN) {
             datasets: QUADS.map(m => ({
                 label: m.label,
                 data: rows.map(r => 100 * r.v[m.key] / r.T),
-                backgroundColor: m.color,
+                backgroundColor: m.hatch ? hatchPattern(m.color) : m.color,
                 raw_abs: rows.map(r => r.v[m.key]),
             })),
         },
