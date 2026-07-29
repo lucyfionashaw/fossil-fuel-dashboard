@@ -328,11 +328,24 @@ def parse_cn_parents(s):
     tot = sum(o[1] for o in named)
     return [[o[0], o[1] / tot] for o in named]
 
+# per-entity research results (state/private/unknown with evidence + source),
+# built by web research over gem.wiki and public records — see the file itself
+import os
+_research_path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                              'china_owner_research.json')
+CHINA_RESEARCHED = {}
+if os.path.exists(_research_path):
+    for rec in json.load(open(_research_path, encoding='utf-8')):
+        cls = {'state': 'pub', 'private': 'priv'}.get(rec.get('classification'))
+        if cls: CHINA_RESEARCHED[rec['parent']] = cls
+print(f'loaded {len(CHINA_RESEARCHED)} researched China owner classifications', flush=True)
+
 def classify_cn(name):
     n = name.lower().replace('’', "'").replace('‘', "'")
     if n == 'dispersed': return 'priv'
     if any(k in n for k in CHINA_PRIVATE_KW): return 'priv'
     if any(k in n for k in CHINA_STATE_KW): return 'pub'
+    if name in CHINA_RESEARCHED: return CHINA_RESEARCHED[name]
     return None  # unmatched
 
 china = defaultdict(float)

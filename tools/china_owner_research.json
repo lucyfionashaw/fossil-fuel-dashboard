@@ -1,0 +1,2423 @@
+[
+ {
+  "parent": "Yuxian Urban Collective Industrial Enterprise Association",
+  "classification": "state",
+  "ultimate_owner": "Yu County government (county collective association; mine's 51% majority owner Shanxi Jinyu Coal Group is 90% Yuxian State-owned Capital Operation Co + 10% Shanxi Provincial Finance Dept)",
+  "evidence": "GEM ownership tree for Shidian Coal Mine shows the association (49%) alongside county-state-owned Shanxi Jinyu Group (51%), with the county bureau/state capital operation company at the top of the chain.",
+  "source_url": "https://www.gem.wiki/Shidian_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 44.11
+ },
+ {
+  "parent": "Qingdao Xinde Huachang Investment Management Company",
+  "classification": "private",
+  "ultimate_owner": "Private investment management firm (Qingdao); operator Xinjiang Jiangna Mining",
+  "evidence": "Xinde Huachang is a Qingdao investment-management company that appears as a small non-state minority shareholder across listed companies, with no SASAC or government affiliation found in disclosures.",
+  "source_url": "https://shuidi.cn/company-1c3591088544fb04ea0bce2ef79a3866.html",
+  "confidence": "low",
+  "mtpa_at_stake": 14.0
+ },
+ {
+  "parent": "Beijing Huayuan Jiaxin Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Inner Mongolia Huineng Coal & Electricity Group (major private Ordos coal group) / affiliated natural persons",
+  "evidence": "gem.wiki states Baopingwan Coal Co is a wholly-owned subsidiary of Huineng Coal & Electricity Group, and the parent's other mines (Fumin, Yangshita) are Huineng Group subsidiaries; Huineng is a well-documented large private coal enterprise, with Beijing Huayuan Jiaxin as its holding vehicle.",
+  "source_url": "https://www.gem.wiki/Baopingwan_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 8.7
+ },
+ {
+  "parent": "Yichang Caiyuan Investment and Management Company",
+  "classification": "state",
+  "ultimate_owner": "Yichang Municipal SASAC (via Yihua Group / Yichang Yihua Investment Management)",
+  "evidence": "Holds 41% of Xinjiang Yihua Mining; since June 2021 its sole shareholder is Yichang Yihua Investment Management, wholly held by Yihua Group whose controller is Yichang SASAC, and in 2024 a court transferred the disputed 41.075% Xinjiang Yihua stake to Yichang SASAC.",
+  "source_url": "https://www.jiemian.com/article/12114617.html",
+  "confidence": "high",
+  "mtpa_at_stake": 8.2
+ },
+ {
+  "parent": "Inner Mongolia Jarud Banner Xingta Mining Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Holds 49% of Inner Mongolia Xilinhe Coal Chemical (China Energy holds 51%), but no ownership disclosure for Xingta itself could be found on gem.wiki or in web searches.",
+  "source_url": "https://www.gem.wiki/Hesigewula_South_surface_mine",
+  "confidence": "low",
+  "mtpa_at_stake": 7.35
+ },
+ {
+  "parent": "Shanxi Xiangkuang Group",
+  "classification": "state",
+  "ultimate_owner": "Xiangyuan County Government State-owned Assets Supervision and Administration Bureau (Shanxi)",
+  "evidence": "GEM ownership tree and Xiangyuan county government financial disclosures show the group is 100% held by the county SASAC bureau, successor to the state-owned Xiangyuan Coal Mine.",
+  "source_url": "https://www.gem.wiki/Jinping_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 6.6
+ },
+ {
+  "parent": "Shanxi Kaijia Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons directly and via Shanxi Yide-series trading companies)",
+  "evidence": "GEM ownership tree for Ruidong/Yitang mines shows Shanxi Kaijia Investment Co Ltd held 43% directly by natural persons plus ~8% stakes by seven Yide trading companies each owned by natural persons; state entities (Jiexiu, Jinzhong city) hold only minority stakes at the group level.",
+  "source_url": "https://www.gem.wiki/Ruidong_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 6.6
+ },
+ {
+  "parent": "Chaoyang Hongwen Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM wiki names it parent of Duolun Coal Mine via Inner Mongolia Mengdong Changtong Mining, but no shareholder or controller disclosures could be found for the Chaoyang (Liaoning) investment vehicle.",
+  "source_url": "https://www.gem.wiki/Duolun_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 6.1
+ },
+ {
+  "parent": "Shanxi Zhenghua Industrial Group",
+  "classification": "state",
+  "ultimate_owner": "Shanxi Provincial Prison Administration (100%)",
+  "evidence": "GEM ownership tree for Guzhuang Coal Mine shows Shanxi Provincial Prison Administration owns 100% of Shanxi Zhenghua Industrial Group Co Ltd.",
+  "source_url": "https://www.gem.wiki/Guzhuang_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 6.1
+ },
+ {
+  "parent": "Hainan Jiasheng Jinye Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM page only names Erdos Yonghenghua Coal Transport & Sales as operator; no registry or news evidence found on Hainan Jiasheng Jinye's shareholders.",
+  "source_url": "https://www.gem.wiki/Qianjin_Surface_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 6.0
+ },
+ {
+  "parent": "Guangda Holding Company",
+  "classification": "unknown",
+  "ultimate_owner": "Unclear; mine operator Guoneng Baorixile Energy is CHN Energy (state) controlled with 11 mixed shareholders",
+  "evidence": "Baorixile Energy is described as state-controlled with social legal-person and natural-person minority shareholders, but Guangda Holding's own ownership could not be identified in two lookups.",
+  "source_url": "https://baike.baidu.com/item/59820505",
+  "confidence": "low",
+  "mtpa_at_stake": 5.95
+ },
+ {
+  "parent": "Shanxi Hongyuan Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (77.99% of Shanxi Hongyuan Group Co Ltd)",
+  "evidence": "GEM Ownership Tracker tree on the Fujiawa mine page shows Shanxi Hongyuan Group Co Ltd is 77.99% owned by natural persons plus 20% by a natural-person-owned LP.",
+  "source_url": "https://www.gem.wiki/Fujiawa_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 5.4
+ },
+ {
+  "parent": "Xinjiang Energy Group",
+  "classification": "state",
+  "ultimate_owner": "Xinjiang Uygur Autonomous Region SASAC (100%)",
+  "evidence": "GEM's Shitoumei No.1 mine page lists the parent of Xinjiang Energy Group as the Xinjiang Autonomous Region SASAC with 100% ownership.",
+  "source_url": "https://www.gem.wiki/Shitoumei_No.1_open_pit_coal_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 5.4
+ },
+ {
+  "parent": "Chiping Xinyou Enterprise Management Company",
+  "classification": "private",
+  "ultimate_owner": "Zhang Gang and family (51%, actual controller of Xinfa Group)",
+  "evidence": "GEM ownership tree shows natural persons own 100% of Chiping Xinyou, which owns 100% of Xinfa Group; Baidu Baike confirms Zhang Gang holds 51% with family members holding the rest.",
+  "source_url": "https://baike.baidu.com/item/20012763",
+  "confidence": "high",
+  "mtpa_at_stake": 5.2
+ },
+ {
+  "parent": "Zhonghai Shengfeng (Beijing) Capital Management Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (Xie Zhikun family / Zhongzhi Enterprise Group system)",
+  "evidence": "GEM ownership tree shows 100% natural-person ownership; company was Xie Zhikun's 100%-owned vehicle holding 76% of private conglomerate Zhongzhi Enterprise Group.",
+  "source_url": "https://www.chinanews.com.cn/cj/2021/12-20/9633566.shtml",
+  "confidence": "high",
+  "mtpa_at_stake": 5.1
+ },
+ {
+  "parent": "Kinetic Mines And Energy",
+  "classification": "private",
+  "ultimate_owner": "Zhang Li (executive chairman) and other private insiders",
+  "evidence": "HK-listed Kinetic Mines and Energy/Kinetic Development Group (HKEX 1277) has ~74% insider ownership led by executive chairman Zhang Li, with no state shareholder.",
+  "source_url": "https://www.marketscreener.com/quote/stock/KINETIC-MINES-AND-ENERGY--10315064/company/",
+  "confidence": "high",
+  "mtpa_at_stake": 5.1
+ },
+ {
+  "parent": "Shanxi Xiangning Coking Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Zhang Lianshui and associates",
+  "evidence": "Chairman Zhang Lianshui is profiled as a national township-enterprise entrepreneur who built the Xiangning county coal-coke business the group grew from; no state parent appears above the group in any source.",
+  "source_url": "https://baike.baidu.com/item/1622648",
+  "confidence": "low",
+  "mtpa_at_stake": 5.1
+ },
+ {
+  "parent": "Hawaii Motor",
+  "classification": "private",
+  "ultimate_owner": "Huatai Motor Group (Zhang Xiugen family)",
+  "evidence": "Hawaii Motor is GEM garbled rendering of Huatai Motor Group, which holds 30% of Tangjiahui operator Ordos Huaxing Energy per the gem.wiki page; Huatai Automobile is a private automaker, the mines majority owner being state-owned Huaihe Energy.",
+  "source_url": "https://www.gem.wiki/Tangjiahui_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 5.1
+ },
+ {
+  "parent": "Shanxi Shuozhou Pinglu District Houan Coal Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s)",
+  "evidence": "GEM Ownership Tracker tree: natural person(s) own 100% of Shanxi Shuozhou Pinglu Houan Coal Co Ltd.",
+  "source_url": "https://www.gem.wiki/Hou%27an_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 5.0
+ },
+ {
+  "parent": "Hongxing International Development Company",
+  "classification": "private",
+  "ultimate_owner": "Private owners of Etuoke Banner Jianyuan Coal Coking",
+  "evidence": "The operating company Jianyuan Coal Coking is documented as a private enterprise, ranked 75th among Inner Mongolia's top 100 private enterprises in 2019.",
+  "source_url": "https://baike.baidu.com/item/20025972",
+  "confidence": "medium",
+  "mtpa_at_stake": 5.0
+ },
+ {
+  "parent": "Ordos Minda Coal Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM ownership tree shows only the company itself with no upstream owners, and no shareholder information could be found in accessible sources.",
+  "source_url": "https://www.gem.wiki/Minda_Surface_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 5.0
+ },
+ {
+  "parent": "Jinshiqi International Holdings Company",
+  "classification": "private",
+  "ultimate_owner": "Luo Yuping (74.8%)",
+  "evidence": "Jinshiqi International Holdings (Guizhou) is a registered private enterprise founded and 74.8%-held by developer Luo Yuping, chairman of Zhongtian Financial.",
+  "source_url": "https://baike.baidu.com/item/20058718",
+  "confidence": "high",
+  "mtpa_at_stake": 5.0
+ },
+ {
+  "parent": "Shanxi Datuhe Coking Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (Jia family, Luliang private coking group)",
+  "evidence": "GEM ownership tree on the Fujiayan mine page shows natural person(s) own 100% of Shanxi Datuhe Coke & Chemicals Co Ltd.",
+  "source_url": "https://www.gem.wiki/Fujiayan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.9
+ },
+ {
+  "parent": "Luen Mei Group",
+  "classification": "private",
+  "ultimate_owner": "Su family (Su Zhuangqiang and relatives) via Lhasa Lianmei Holding/Investment and Xunjia Group",
+  "evidence": "Lianmei Group is a family-controlled private conglomerate; GEM tree roots its 49% stake in Longwanggou's operator in natural persons and private Xunjia Group, with actual controllers the Su family.",
+  "source_url": "https://www.gem.wiki/Longwanggou_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.9
+ },
+ {
+  "parent": "Xinjiang Zhongtai Group",
+  "classification": "state",
+  "ultimate_owner": "Xinjiang Uygur Autonomous Region SASAC",
+  "evidence": "Xinjiang Zhongtai (Group) Co is a wholly state-owned company funded by the Xinjiang regional government with the regional SASAC acting as capital contributor, and appears on the Xinjiang SASAC supervised-enterprise list.",
+  "source_url": "https://gzw.xinjiang.gov.cn/gzw/gzyw/202205/a3fb925bc4674ba49c23bd3a0c0ca8c0.shtml",
+  "confidence": "high",
+  "mtpa_at_stake": 4.9
+ },
+ {
+  "parent": "Beijing Lirui Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Holds 40% of Zhonglian Runshi Xinjiang Coal (Yima Coal Group holds 60%), but no ownership information on Beijing Lirui itself could be located.",
+  "source_url": "https://www.gem.wiki/Hongshaquan_North_Surface_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 4.8
+ },
+ {
+  "parent": "Ordos Taiheng Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons)",
+  "evidence": "GEM ownership tree for Tianyu Coal Mine shows Ordos Taiheng Investment Co Ltd is 70% natural persons and 30% Erdos Anter Investment (itself 100% natural persons), controlling Inner Mongolia Shuangxin Energy & Chemical.",
+  "source_url": "https://www.gem.wiki/Tianyu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.8
+ },
+ {
+  "parent": "China Development Bank",
+  "classification": "state",
+  "ultimate_owner": "Chinese central government (Ministry of Finance / Central Huijin)",
+  "evidence": "CDB is China's wholly state-owned national policy/development bank under the State Council.",
+  "source_url": "https://www.cdb.com.cn/English/gykh_512/khjj/",
+  "confidence": "high",
+  "mtpa_at_stake": 4.77
+ },
+ {
+  "parent": "Shanxi Donghui Coal Coking & Chemicals Group",
+  "classification": "private",
+  "ultimate_owner": "Zhang Weidong and Zhang Yaping (natural persons)",
+  "evidence": "Shanxi Donghui Energy Group's shareholders are the individuals Zhang Weidong and Zhang Yaping, and the group is a well-known Shanxi private coal-coking enterprise.",
+  "source_url": "https://baike.baidu.com/item/51198984",
+  "confidence": "high",
+  "mtpa_at_stake": 4.5
+ },
+ {
+  "parent": "Shanxi Huairen Zhifengshan Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (via Shanghai Qianchang Investment, 99% natural-person owned)",
+  "evidence": "GEM tree for the group's Shifengshan mine shows its operator Shanghai Qianchang Investment is 99% natural-person owned, and no state entity appears anywhere in the group's GEM records.",
+  "source_url": "https://www.gem.wiki/Shifengshan_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 4.5
+ },
+ {
+  "parent": "Zhejiang Energy Group",
+  "classification": "state",
+  "ultimate_owner": "Zhejiang Provincial SASAC (100%)",
+  "evidence": "Zhejiang Energy Group is the wholly state-owned provincial energy SOE of Zhejiang, supervised by the Zhejiang provincial SASAC; it holds 19% of the Selian No.1 mine JV per GEM.",
+  "source_url": "https://en.wikipedia.org/wiki/Zhejiang_Energy_Group",
+  "confidence": "high",
+  "mtpa_at_stake": 4.33
+ },
+ {
+  "parent": "Xiuling Company",
+  "classification": "private",
+  "ultimate_owner": "Xiuling Co Ltd (Hong Kong private vehicle)",
+  "evidence": "Hong Kong-registered Xiuling holds 80% of Qinhe Energy Group, with Qinshui County state asset service center holding only 18.75%, so majority control is private.",
+  "source_url": "https://m.shuidi.cn/company-52f5e7411a4753f8c8b814d2a4ac4bb8.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 4.32
+ },
+ {
+  "parent": "Ordos City Huneng Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Private (Ordos local private coal group; mines operated via Jungar Banner Shenshan Coal Co)",
+  "evidence": "Both its mines appear on the national mine safety administration's official roster of private-enterprise coal mines.",
+  "source_url": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/tzgg/201702/W020180316591697317831.xls",
+  "confidence": "medium",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Guizhou Guineng Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons)",
+  "evidence": "GEM ownership tree shows Guizhou Guineng Investment Co Ltd owned 78.6% by natural persons plus 20% by Liupanshui Zhongneng Ruifeng Trading, itself 100% natural-person owned.",
+  "source_url": "https://www.gem.wiki/Bide_Tengqing_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Xunyi County Zhongda Yanjiahe Coal Mine Company",
+  "classification": "private",
+  "ultimate_owner": "Wu Zhenqing and 6 other individuals plus the Zhongda Group labor union",
+  "evidence": "The formerly state-owned Hebei Zhongda Group was restructured in 2005 and transferred to chairman Wu Zhenqing, six other natural persons and the union, making it a private group, though a Hebei court later disputed whether the Shaanxi mine assets remained state property.",
+  "source_url": "http://news.cnr.cn/native/gd/20150612/t20150612_518828776.shtml",
+  "confidence": "medium",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Shanxi Xiyi Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (51.2%), with Xiyi Village Committee holding 20%",
+  "evidence": "GEM ownership tree for Dangxin Coal Mine shows Shanxi Xiyi Energy Group is 51.2% natural persons, 20% Xiyi Village Committee (Pinglu District), 28.8% unknown.",
+  "source_url": "https://www.gem.wiki/Dangxin_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Ordos Kaiyuan Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Guo Jianjun (individual, 90%)",
+  "evidence": "Registry data show Inner Mongolia Kaiyuan Industrial Group (parent of Ejin Horo Dongbo Coal) is 90% held by individual Guo Jianjun, who serves as executive director.",
+  "source_url": "https://www.qixin.com/company/f2f5dbcf-dfcb-4f30-b35e-97b3634d39d9",
+  "confidence": "high",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Shanxi Gengyang Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Gengyang Group founding family (Qingxu, Taiyuan)",
+  "evidence": "Shanxi Gengyang Investment Group appears on the 2024 Shanxi top-100 private enterprises list.",
+  "source_url": "https://www.taiyuan.gov.cn/zwyw/20241017/30169036.html",
+  "confidence": "high",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Shanxi Wanma Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100% of Shanxi Wanma Investment Group)",
+  "evidence": "GEM Ownership Tracker tree on the Liulin mine page shows Shanxi Wanma Investment Group Co Ltd is 100% owned by natural persons (holding 97% of Shanxi Xinfei Energy Investment Group).",
+  "source_url": "https://www.gem.wiki/Liulin_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Hainan Hexinyuan Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Sun Hongyuan family / Shanxi Qinxin Energy Group",
+  "evidence": "Hexinyuan is the holding vehicle above Shanxi Qinxin Energy Group's Qinxin mine, and Qinxin is consistently described as a private enterprise (~7,500 staff) chaired by Sun Hongyuan.",
+  "source_url": "http://www.chinareform.org.cn/2025/0114/40610.shtml",
+  "confidence": "medium",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Shandong Xinkuang Investment Holding Group",
+  "classification": "state",
+  "ultimate_owner": "Shandong Provincial SASAC (via Shandong Energy Group / Xinwen Mining Group)",
+  "evidence": "GEM ownership tree for Xinjulong shows the Xinwen/Xinkuang chain is 100% owned by Shandong Energy Group, which is 70% directly owned by the Shandong Provincial SASAC.",
+  "source_url": "https://www.gem.wiki/Xinjulong_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.2
+ },
+ {
+  "parent": "Yan’an Energy & Chemical Group",
+  "classification": "state",
+  "ultimate_owner": "Yan'an Municipal People's Government SASAC (Shaanxi)",
+  "evidence": "GEM ownership tree shows Yan'an Energy Chemical (Group) Co Ltd is 100% owned by the Yan'an Municipal SASAC (Hecaogou is its 50/50 JV with central SOE China Coal).",
+  "source_url": "https://www.gem.wiki/Lucun_No.1_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.18
+ },
+ {
+  "parent": "Chifeng City Economic and Information Commission",
+  "classification": "state",
+  "ultimate_owner": "Chifeng city government / China Energy Investment Corp (central SOE)",
+  "evidence": "The parent is itself a municipal government body, and the GEM ownership tree for Baiyinhua No.1 shows the operating chain running 100% through Inner Mongolia Pingzhuang Coal Group to central SOE China Energy Investment Corp.",
+  "source_url": "https://www.gem.wiki/Baiyinhua_No.1_Surface_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 4.08
+ },
+ {
+  "parent": "Baosteel Group Corporation",
+  "classification": "state",
+  "ultimate_owner": "Central SASAC via China Baowu Steel Group",
+  "evidence": "GEM lists China Baowu Steel Group (into which Baosteel merged) as ultimate parent via Xinjiang Coking Coal Group; Baowu is a central SOE supervised by the State Council SASAC.",
+  "source_url": "https://www.gem.wiki/1890_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.9
+ },
+ {
+  "parent": "Shanxi Fulin Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (51%) plus private investment fund Ningbo Mingrui LP (49%)",
+  "evidence": "GEM ownership tree for Antai Coal Mine shows Shanxi Fulin Investment Co Ltd is 51% natural persons and 49% a private equity fund partnership backed by private groups (Hengyi, Sanfame, CDH etc.).",
+  "source_url": "https://www.gem.wiki/Antai_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.9
+ },
+ {
+  "parent": "Shanxi Victory Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (99%)",
+  "evidence": "GEM Ownership Tracker tree for its Changzhi mines shows Shanxi Victory (Chenggong) Investment Group is 99% owned by natural person(s).",
+  "source_url": "https://www.gem.wiki/Changzhi_Changhong_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.9
+ },
+ {
+  "parent": "Shanxi Jiaochangping Energy Industry Group",
+  "classification": "private",
+  "ultimate_owner": "Zhang Laishuan and family",
+  "evidence": "Jiaochangping Energy Group (chairman Zhang Laishuan) grew from a township mine into a private shareholding enterprise and is repeatedly identified as a private enterprise, e.g. the only private winner among six Shanxi mining-rights auctions.",
+  "source_url": "https://finance.sina.cn/2022-09-05/detail-imizmscv9243163.d.html",
+  "confidence": "high",
+  "mtpa_at_stake": 3.9
+ },
+ {
+  "parent": "Ordos Bayin Mengke Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100% of Ordos Bayin Mengke Venture Investment Co)",
+  "evidence": "GEM tree shows the Nayuan mine company is 90% owned by Ordos Bayin Mengke Venture Investment Co Ltd, itself 100% natural-person owned.",
+  "source_url": "https://www.gem.wiki/Nayuan_Surface_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.9
+ },
+ {
+  "parent": "Shanxi Huairen Zhongneng Luzigou Coal Industry Company",
+  "classification": "state",
+  "ultimate_owner": "Zhongneng Power Industry Fuel Company (State Grid system)",
+  "evidence": "The mine is operated by and named after Zhongneng Power Industry Fuel Company, a state-owned Beijing firm formerly under the State Power Corporation and now under State Grid's Guowang Zhongxing.",
+  "source_url": "https://baike.baidu.com/item/51285324",
+  "confidence": "low",
+  "mtpa_at_stake": 3.77
+ },
+ {
+  "parent": "Shanxi Zhangzi Shengyuan Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (90%)",
+  "evidence": "GEM ownership tree shows natural persons hold 90% of Shanxi Changzi Shengyuan Coal Industry with Changzi County state assets company holding only 10%.",
+  "source_url": "https://www.gem.wiki/Fanpo_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.6
+ },
+ {
+  "parent": "Jiangsu Yueda Group",
+  "classification": "state",
+  "ultimate_owner": "Yancheng Municipal People's Government (91.3%) and Jiangsu Provincial Department of Finance (8.7%)",
+  "evidence": "GEM ownership tree shows Jiangsu Yueda Group Co Ltd held 91.3% by Yancheng People's Government and 8.7% by the Jiangsu finance department.",
+  "source_url": "https://www.gem.wiki/Huangling_No.2_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.6
+ },
+ {
+  "parent": "Huangling Qinlong Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The gem.wiki page for Jingwei Coal Mine shows only Jungar Jingwei Coal Industry Co with no upstream owners, and searches for Huangling Qinlong returned no ownership information.",
+  "source_url": "https://www.gem.wiki/Jingwei_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 3.6
+ },
+ {
+  "parent": "Guangdong Jinma Tourism Group",
+  "classification": "state",
+  "ultimate_owner": "China Energy Investment Group via Shenhua Guoneng (78.97%)",
+  "evidence": "After earlier control by Luneng/State Grid, Shenhua Guoneng Group acquired 78.97% of Jinma Group (000602) and launched a full tender offer, placing it under the central SOE now part of China Energy.",
+  "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2013/2013-6/2013-06-19/1157614.PDF",
+  "confidence": "high",
+  "mtpa_at_stake": 3.5
+ },
+ {
+  "parent": "Xinjiang Heishan Surface Mine Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "gem.wiki lists the company as its own parent with no shareholder chain, and two web searches found no reliable evidence of state or private control.",
+  "source_url": "https://www.gem.wiki/Toksun_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 3.5
+ },
+ {
+  "parent": "Limited",
+  "classification": "private",
+  "ultimate_owner": "Likely Guizhou Langyue Mining Investment Co., Ltd. (name truncated at 'Co., Limited'); Langyue is a private group",
+  "evidence": "The Jinsha Longgong mine in this group belongs to Guizhou Langyue Mining Investment, described as a large private enterprise headquartered in Jinsha County; the other three Guizhou mines could not be individually verified.",
+  "source_url": "https://baike.baidu.com/item/2795960",
+  "confidence": "low",
+  "mtpa_at_stake": 3.45
+ },
+ {
+  "parent": "Shaanxi Financial Holding Group",
+  "classification": "state",
+  "ultimate_owner": "Shaanxi Provincial Government (provincial state-capital platform)",
+  "evidence": "Shaanxi Financial Holding Group is the Shaanxi provincial government's wholly state-owned financial capital platform, and Caojiatan mine is operated by Shaanxi Coal Group subsidiary Shaanxi Shanmei Caojiatan Mining.",
+  "source_url": "https://www.gem.wiki/Shaanxi_Caojiatan_coal_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.45
+ },
+ {
+  "parent": "China Qinghua Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons via China Kingho Energy Group (46.63% direct + 38.15% via natural-person-owned Xinjiang Qinghua Consulting)",
+  "evidence": "GEM tree shows China Kingho (Qinghua) Energy Group is majority-controlled by natural persons, with the private China Minsheng Investment group holding a further 27.5% at subsidiary level.",
+  "source_url": "https://www.gem.wiki/Yining_North_No.2_open-pit_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.42
+ },
+ {
+  "parent": "Shanxi Province Pingyao Coal Chemistry Group",
+  "classification": "private",
+  "ultimate_owner": "Employee shareholders led by chairman Guo Xingyin",
+  "evidence": "Formerly the county-owned Pingyao No.1 Mine, it was restructured in 2002 into an all-employee shareholding company and its chairman Guo Xingyin is profiled as a private entrepreneur by the ACFIC.",
+  "source_url": "http://www.acfic.org.cn/fgzs/mqfc/202502/t20250206_208112.html",
+  "confidence": "high",
+  "mtpa_at_stake": 3.4
+ },
+ {
+  "parent": "Asian American Continental Coal Company",
+  "classification": "private",
+  "ultimate_owner": "AAG Energy / Xinjiang Xintai Natural Gas (private listed company)",
+  "evidence": "The gem.wiki page states Gaohe Energy is a Sino-foreign JV between state-owned Lu'an Chemical (controlling) and Asian American Continental Coal, the coal arm of privately controlled AAG Energy.",
+  "source_url": "https://www.gem.wiki/Gaohe_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 3.38
+ },
+ {
+  "parent": "Shanxi Xinyi Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (92.72% of Shanxi Xinyi Energy Group Co Ltd)",
+  "evidence": "GEM ownership tree for Wangling Coal Mine shows Shanxi Xinyi Energy Group is 92.72% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Wangling_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.3
+ },
+ {
+  "parent": "Shaanxi Yiqin Group",
+  "classification": "state",
+  "ultimate_owner": "Shaanxi Provincial Prison Administration (provincial government)",
+  "evidence": "GEM ownership tree shows Shaanxi Yiqin Group Co Ltd 100% owned by the Shaanxi Provincial Prison Administration.",
+  "source_url": "https://www.gem.wiki/Cuijiagou_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.15
+ },
+ {
+  "parent": "Inner Mongolia Yuanxing Energy Company",
+  "classification": "private",
+  "ultimate_owner": "19 natural-person concert-party shareholders of Boyuan Holding Group",
+  "evidence": "Listed Yuanxing Energy (000683, now Boyuan Chemical) is controlled by Inner Mongolia Boyuan Holding Group, whose actual controllers are 19 natural persons acting in concert, i.e. private ownership.",
+  "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2023/2023-11/2023-11-21/9653251.PDF",
+  "confidence": "medium",
+  "mtpa_at_stake": 3.15
+ },
+ {
+  "parent": "China Reform Holdings Company",
+  "classification": "state",
+  "ultimate_owner": "State Council of China (central state-owned capital operation company)",
+  "evidence": "China Reform Holdings (Guoxin) is a central state-owned capital operation company under the State Council; gem.wiki lists Dananhu No.7 co-parents as China Reform, China Chengtong, China Coal and China Energy, all central SOEs.",
+  "source_url": "https://www.gem.wiki/Dananhu_No._7_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.06
+ },
+ {
+  "parent": "Yuntianhua Group",
+  "classification": "state",
+  "ultimate_owner": "Yunnan Provincial SASAC",
+  "evidence": "Yuntianhua Group is a Yunnan provincial SOE; GEM tree shows listed Yunnan Yuntianhua Co holding 51% of the Dongming mine chain.",
+  "source_url": "https://www.gem.wiki/Dongming_Surface_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.04
+ },
+ {
+  "parent": "Shanyin County Xinheshun Energy Recycling Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The sister-company chain mixes corporate and natural-person shareholders and neither Xinheshun nor Shanxi Zhonglian Coal's ultimate ownership could be established in two lookups.",
+  "source_url": "https://m.shuidi.cn/company-25314860de8358bef1b41689a50b7de6.html",
+  "confidence": "low",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Taiyuan Dongshan Coal Mine Company",
+  "classification": "state",
+  "ultimate_owner": "Taiyuan Municipal SASAC (92.56%)",
+  "evidence": "Registration records show Taiyuan SASAC subscribed 92.56% of the company's capital (employee shareholding fund 7.44%), under Taiyuan Dongshan Coal & Electricity Group.",
+  "source_url": "https://baike.baidu.com/item/8302050",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Beijing Huarui Century Holding Group",
+  "classification": "private",
+  "ultimate_owner": "Chen Lixiong (chairman/president)",
+  "evidence": "Huarui Century Group is a Beijing-based diversified group whose chairman Chen Lixiong attends Boao private-entrepreneur roundtables; no state shareholder appears in its profile.",
+  "source_url": "https://baike.baidu.com/item/62047882",
+  "confidence": "medium",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Shanxi Shanyin Huaxia Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (93%)",
+  "evidence": "GEM ownership tree shows natural persons own 93% of Shanxi Shanyin Huaxia Coal Industry; Qixin registry lists it as a private enterprise.",
+  "source_url": "https://www.gem.wiki/Huaxia_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Hebei Zhongda Group",
+  "classification": "private",
+  "ultimate_owner": "Wu Zhenqing and other natural persons plus the company labor union",
+  "evidence": "Originally a Xingtai state enterprise, it was privatized in 2005 to seven natural persons led by Wu Zhenqing and the union; registry records show no remaining state shareholding.",
+  "source_url": "https://m.sohu.com/a/317675488_99986028/",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Shanxi Juyi Industrial Group",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (via Shanxi Gengyang/Taiyuan Gengyang Industry Group)",
+  "evidence": "GEM ownership tree for Juxin Coal Mine shows the operating company majority-held (51%) by Taiyuan Gengyang Industry Group, which traces 100% to natural persons, with the remaining stakes also privately held; no state entity appears in the chain.",
+  "source_url": "https://www.gem.wiki/Juxin_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Inner Mongolia Autonomous Region Prison Administration",
+  "classification": "state",
+  "ultimate_owner": "Inner Mongolia Autonomous Region government (prison system)",
+  "evidence": "The Prison Administration is a government agency and the gem.wiki page explicitly describes Lijiata as a state-owned coal mine.",
+  "source_url": "https://www.gem.wiki/Lijiata_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Ordos Bayinmengke Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Private group (Bayinmengke Investment Group)",
+  "evidence": "The group was named to the 2021 Inner Mongolia Top 100 Private Enterprises list, and gem.wiki shows Nahui Coal Mine operator belongs to the group with no state entity in the chain.",
+  "source_url": "https://baike.baidu.com/item/51385050",
+  "confidence": "medium",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Shuozhou Xishan No.1 Agricultural Technology Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM Ownership Tracker tree: natural person(s) 100% -> Shuozhou Xishan No.1 Agricultural Technology -> Shanxi Chuanghexin Mining -> Sentai Coal Mine.",
+  "source_url": "https://www.gem.wiki/Sentai_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Shanxi Hengming Mining Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "No shareholder or ownership information for Shanxi Hengming Mining or the Shaoyaohua mine operator was found in two searches.",
+  "source_url": "",
+  "confidence": "low",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Shanyin Xinheshun Energy Recycling Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (via Shanxi Zhonglian Coal, Huiyong Holding Group and other natural-person-owned vehicles)",
+  "evidence": "GEM tree for Shuntong Xin'an mine shows every ultimate owner in the chain traces back to natural persons.",
+  "source_url": "https://www.gem.wiki/Shuntong_Xin%27an_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Hin Fat Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Fan Sanwei (via Inner Mongolia Sanwei Resources Group)",
+  "evidence": "Hin Fat (HK) sits above Inner Mongolia Sanwei Resources Group's Xiaoyugou mine; Sanwei Resources is a natural-person sole-proprietor company 100% held by Fan Sanwei and a listed Inner Mongolia top-100 private enterprise.",
+  "source_url": "https://baike.baidu.com/item/20521818",
+  "confidence": "medium",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Inner Mongolia Hualu Energy Development Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows natural persons own 100% of Inner Mongolia Hualu Energy Development (Group), and the company describes itself as a modern private enterprise founded in 1998.",
+  "source_url": "https://www.gem.wiki/Yangpoquan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 3.0
+ },
+ {
+  "parent": "Shanxi Tangrong Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100% of Shanxi Tangrong Investment Management Co Ltd)",
+  "evidence": "GEM ownership tree for Xiaojiawa mine shows Tangrong is 100% owned by natural persons (it holds 24.5% of operator Shanxi Jinxing Energy alongside Huadian's 51%).",
+  "source_url": "https://www.gem.wiki/Xiaojiawa_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.94
+ },
+ {
+  "parent": "Shanxi Dubao New Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 97.57%)",
+  "evidence": "GEM ownership tree shows Shanxi Dubao New Energy Resources Co Ltd owned 97.57% by natural persons (it holds a 24.5% minority in Jinxing Energy alongside state-owned Huadian's 51%).",
+  "source_url": "https://www.gem.wiki/Xiaojiawa_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.94
+ },
+ {
+  "parent": "Beijing Tiantian Technology Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM names it parent of the Dayuan (Shanxi) and Zhaizhen (Shandong) mines, but repeated searches found no shareholder or controller information for this Beijing company.",
+  "source_url": "https://www.gem.wiki/Dayuan_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 2.9
+ },
+ {
+  "parent": "Shanxi Zhongmei Shuntong Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals via Shanxi Zhonglian Coal Industry (75%) and direct natural persons (25%)",
+  "evidence": "GEM ownership tree for Chaigou Coal Mine shows Shanxi Zhongmei Shuntong is 75% Shanxi Zhonglian Coal (100% natural person) and 25% natural persons.",
+  "source_url": "https://www.gem.wiki/Chaigou_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.8
+ },
+ {
+  "parent": "Anhui Xinji Coal and Electricity Group (7%) China COSCO Shipping",
+  "classification": "state",
+  "ultimate_owner": "Central SASAC (China National Coal Group 30.31% controlling; Xinji Group and China COSCO Shipping are also state-owned)",
+  "evidence": "Kouzi East mine is operated by China Coal Xinji Energy, whose controlling shareholder is central SOE China National Coal Group, with Anhui Xinji Group (COSCO-linked) holding 7.18%.",
+  "source_url": "https://www.gem.wiki/Kouzi_East_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.8
+ },
+ {
+  "parent": "China Investment Company",
+  "classification": "state",
+  "ultimate_owner": "China National Coal Group (central SOE) via Pingshuo Group",
+  "evidence": "China Coal Energy stated that Shanxi Zhongmei Dongpo Coal Co is a coal-mine asset of its Pingshuo Group, part of central SOE China National Coal Group.",
+  "source_url": "https://m.10jqka.com.cn/20240914/c661727998.shtml",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "Shaanxi Xingmao Jurassic Coal Magnesium Power Group",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100% of Xingmao Group, which holds 70% of mine owner Aoweiqianyuan)",
+  "evidence": "GEM tree shows Shaanxi Xingmao Zhuluoji Group is 100% natural-person owned and holds 70% of the mine company; state-owned Shaanxi Coal holds only a 20% minority.",
+  "source_url": "https://www.gem.wiki/Haizemiao_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "Shanxi Zhaolin Industrial Company",
+  "classification": "private",
+  "ultimate_owner": "Owners of the private Shanxi Luhe coal group",
+  "evidence": "Zhaolin Industrial is the parent of Luhe Group's Hengtai Nanzhuang mine, and Luhe is a private-sector Shanxi coal group formed by coal bosses in the 2009 consolidation.",
+  "source_url": "https://finance.sina.com.cn/chanjing/sdbd/20091023/00016872877.shtml",
+  "confidence": "low",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "Shanxi Luxin Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%; Jiexiu Xinyugou group, actual controller Yang Ruiping)",
+  "evidence": "GEM ownership tree shows natural persons own 100% of Shanxi Luxin Energy Group, which holds 51% of the Jiexiu mine chain; the Xinyugou group is a private enterprise controlled by Yang Ruiping.",
+  "source_url": "https://www.gem.wiki/Jiexiu_Delong_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "Shanxi Zhongyang Iron and Steel Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (Yuan Yuzhu family)",
+  "evidence": "GEM ownership tree shows 100% natural-person ownership, and the company is widely documented as one of Shanxi's largest private steel enterprises chaired by Yuan Yuzhu.",
+  "source_url": "https://www.gem.wiki/Nuanquan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "China Kingho Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (founder Huo Qinghua family and Xinjiang Qinghua Entrepreneurship Consulting)",
+  "evidence": "GEM ownership tree shows China Kingho Energy Group Ltd held 46.6% by natural persons and 38.2% by Xinjiang Qinghua Entrepreneurship Consulting (99.98% natural-person owned), i.e. majority private control.",
+  "source_url": "https://www.gem.wiki/Qinghua_Surface_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "Shanxi Yulong Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Zhang Yuesheng",
+  "evidence": "Founded in 2007 by private coal boss Zhang Yuesheng, who started with the Xiqueguo coal mine contract in Youyu County and remains chairman of the diversified private group.",
+  "source_url": "https://www.chinanews.com.cn/sh/2011/08-31/3297093.shtml",
+  "confidence": "high",
+  "mtpa_at_stake": 2.7
+ },
+ {
+  "parent": "Hong Kong Tianrong Investment and Trade Company",
+  "classification": "private",
+  "ultimate_owner": "Hong Kong-registered private investors",
+  "evidence": "GEM ownership tree for Guantun Coal Mine shows Hong Kong Tianrong Investment and Trading Co Ltd at the top of an 87.12% chain with no Chinese state entity anywhere in the structure.",
+  "source_url": "https://www.gem.wiki/Guantun_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.61
+ },
+ {
+  "parent": "China Minsheng Investment Company",
+  "classification": "private",
+  "ultimate_owner": "China Minsheng Investment Group (CMIG), a private investment conglomerate founded by private enterprises",
+  "evidence": "GEM tree shows CMIG's 27.5% stake in Yili Qinghua held via wholly-owned private vehicles; CMIG was founded by 59 private companies and is not state-controlled.",
+  "source_url": "https://www.gem.wiki/Yining_North_No.2_open-pit_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.58
+ },
+ {
+  "parent": "Cathay Olympic Investment Company",
+  "classification": "state",
+  "ultimate_owner": "China Railway Group (CREC, central SOE) via China Railway Resources",
+  "evidence": "The Manglai mine company is now China Railway Resources Sunite Left Banner Manglai Mining, which CREC announced acquiring in a February 2025 related-party transaction; Cathay Olympic was the prior JV investor.",
+  "source_url": "https://www.crecg.com/web/tzzgx26/ggjth/hg12/2025021110043188193/index.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.45
+ },
+ {
+  "parent": "Inner Mongolia Ordos Investment Holding Company",
+  "classification": "private",
+  "ultimate_owner": "Erdos (Ordos) Group - Wang Linxiang family and employee shareholders",
+  "evidence": "Inner Mongolia Ordos Investment Holding Group is the private Erdos cashmere-coal-metallurgy conglomerate and controlling shareholder of listed Inner Mongolia ERDOS Resources (600295), whose disclosures identify private, not state, control.",
+  "source_url": "https://www.gem.wiki/Ordos_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Huiyong Holding Group",
+  "classification": "private",
+  "ultimate_owner": "Individual shareholders (legal rep Lu Zhifa)",
+  "evidence": "Huiyong Holding is a Beijing-registered mine-operation and investment company with an individual legal representative and no state parent, known as a third-party professional operator entrusted with Jinneng Holding's mines.",
+  "source_url": "https://m.sohu.com/a/963345497_395101",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Inner Mongolia Desheng Industrial Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (98.25%)",
+  "evidence": "GEM ownership tree shows natural persons own 98.25% of Inner Mongolia Desheng Industrial Group, a Wuhai coal-resource-integration enterprise formed through investment promotion.",
+  "source_url": "https://www.gem.wiki/Desheng_No.3_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Inner Mongolia Taihao Industrial Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (95.38%)",
+  "evidence": "GEM ownership tree for Dingjiaqu Coal Mine shows Taihao Industrial is 95.38% owned by natural persons and holds 63% of the mine operator (Yitai Coal holds 37%).",
+  "source_url": "https://www.gem.wiki/Dingjiaqu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Yu County Bureau of Industry and Information Technology",
+  "classification": "state",
+  "ultimate_owner": "Yu County government (Shanxi), via Yuxian State-owned Capital Operation Co",
+  "evidence": "GEM ownership tree shows the Yu County Industry and Information Technology Bureau owning Yuxian State-owned Capital Operation Co (90%) with Shanxi Provincial Department of Finance holding 10% of Shanxi Jinyu Coal Group.",
+  "source_url": "https://www.gem.wiki/Dongping_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shanxi Huifeng Industrial Coking Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Cao Jianjun and family",
+  "evidence": "Shanxi Huifeng Xingye Group of Liulin County is a private coking-coal group whose chairman Cao Jianjun is covered as a private entrepreneur (partnering with the Shanxi private-capital platform Jinmintou).",
+  "source_url": "https://www.shanxishangren.com/b2b/news/show.php?itemid=101985",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Changzhi City Shangdang District Urban Collective Industrial Cooperative",
+  "classification": "state",
+  "ultimate_owner": "Urban collective industrial cooperative administered under Shangdang District government, Changzhi",
+  "evidence": "GEM identifies it as the Town Collective Industrial Association of Shangdang District - a district-government-supervised collective asset body (not private individuals), though the Gouli mine operator itself is 60% natural persons.",
+  "source_url": "https://www.gem.wiki/Gouli_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shaanxi Hengyuan Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (65.81%)",
+  "evidence": "GEM Ownership Tracker tree: Shaanxi Hengyuan Investment Group is 65.81% owned by natural person(s) (Yulin-based private group).",
+  "source_url": "https://www.gem.wiki/Haiwan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shanxi Zhongbo Real Estate Development Company",
+  "classification": "unknown",
+  "ultimate_owner": "Unclear; holds 40% of mine owner Hangjin Banner Western Energy alongside Beijing Energy Group (state) 37.4%",
+  "evidence": "The mine company's shareholding was found, but Zhongbo Real Estate's own controllers could not be identified in two lookups.",
+  "source_url": "https://www.gem.wiki/Hangjin_Banner_Western_Energy",
+  "confidence": "low",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Inner Mongolia Taixi Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Private shareholders (large private joint-stock enterprise, Alxa League)",
+  "evidence": "Baidu Baike describes Inner Mongolia Taixi Coal Group as a large private joint-stock coal enterprise, repeatedly listed among Inner Mongolia's top 100 private enterprises.",
+  "source_url": "https://baike.baidu.com/item/3558081",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Jilin Liwang Group",
+  "classification": "private",
+  "ultimate_owner": "Wang Dafeng and family",
+  "evidence": "Liwang Group is a Changchun-based private conglomerate (real estate, education, energy) with legal representative Wang Dafeng, listed among Changchun private-enterprise rankings.",
+  "source_url": "https://baike.baidu.com/item/19675497",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Hong Kong Qinfa International Trading Company",
+  "classification": "private",
+  "ultimate_owner": "China Qinfa Group (HK-listed, chairman Xu Jihua)",
+  "evidence": "Hong Kong Qinfa International Trade heads the corporate chain (via Zhuhai Qinfa Logistics) controlling 80% of Shanxi Huameiao Energy Group; Qinfa is a privately controlled HK-listed coal group.",
+  "source_url": "https://www.gem.wiki/Huamei_Aofengxi_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shaanxi Hongrui Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows Shaanxi Hongrui Investment Group Co Ltd is 100% owned by natural persons and wholly owns the Huibao mine operator.",
+  "source_url": "https://www.gem.wiki/Huibao_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shanxi Zezhou Tiantai Energy Company",
+  "classification": "state",
+  "ultimate_owner": "Zezhou County government (via Zezhou County State-owned Capital Investment Operation Co, 90%) plus Shanxi Provincial Department of Finance (10%)",
+  "evidence": "GEM ownership tree shows Shanxi Zezhou Tiantai Energy Co Ltd owned 90% by Zezhou County State-owned Capital Investment Operation Co (under the county government bureau) and 10% by the Shanxi Provincial Department of Finance.",
+  "source_url": "https://www.gem.wiki/Jinchen_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Inner Mongolia Jintai Energy Group",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Established 2005 in Ordos with legal representative Liu Baolin and no state parent found, but no shareholder disclosure was accessible to confirm private control.",
+  "source_url": "https://www.tianyancha.com/company/657748933",
+  "confidence": "low",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shenmu Langwoqu Mining Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (97% natural persons)",
+  "evidence": "GEM ownership tree for Langwoqu Coal Mine shows the company is 97% natural persons and 3% unknown.",
+  "source_url": "https://www.gem.wiki/Langwoqu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Zhungeer Qichuanzhang Lijiaqu Coal Company",
+  "classification": "private",
+  "ultimate_owner": "Pan Taiyong (individual, sole shareholder)",
+  "evidence": "Qichacha registry shows natural person Pan Taiyong became sole shareholder of Zhungeer Banner Chuanzhang Lijiaqu Coal Co in 2018.",
+  "source_url": "https://m.qcc.com/firm/8bb8a518479c7fcfa74c5556e46c37f4.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shaanxi Province Yulin City Yuyang District Coal Company",
+  "classification": "unknown",
+  "ultimate_owner": "Conflicting: GEM lists the Yuyang District Coal Company as parent, but operator Taifaxiang Mining is also described as a subsidiary of Shaanxi Taifaxiang Industrial Group, a private-style conglomerate",
+  "evidence": "Sources conflict between district coal company parentage and private Taifaxiang Group ownership, so ultimate control could not be settled in two lookups.",
+  "source_url": "https://www.gem.wiki/Mahuangliang_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shaanxi Shenmu Energy Group",
+  "classification": "state",
+  "ultimate_owner": "Shenmu City government (municipal state-owned energy platform)",
+  "evidence": "Shaanxi Shenmu Energy Group Co Ltd is Shenmu City's state-owned energy investment platform (per its bond/credit disclosures), and gem.wiki lists it as parent of the Shiyaodian mine operator.",
+  "source_url": "https://www.gem.wiki/Shiyaodian_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Ordos Juding Coal Machinery Industry Group",
+  "classification": "private",
+  "ultimate_owner": "Private founders (Ordos Dongsheng District)",
+  "evidence": "Business registries classify Ordos Juding Coal Machinery Industry Group as a private enterprise with registered capital of RMB 100-300m.",
+  "source_url": "https://qiye.qizhidao.com/company/3b79d101e827b04b6028763346f40086.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Yangcheng County Yangtai Coal Industry Company",
+  "classification": "state",
+  "ultimate_owner": "Yangcheng County government (county SASAC/finance)",
+  "evidence": "GEM ownership tree and bond prospectus show Yangcheng County State-owned Capital Investment and Operation Co holds 59.53% (with the county collective industrial association 30.64% and state-owned Shanxi Coal Transportation 9.83%).",
+  "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202004101377887026_1.pdf",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Inner Mongolia Juxiang Holdings Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows Inner Mongolia Juxiang Holding Co Ltd is 100% natural-person owned and wholly owns Juxiang Coal Industry Group, operator of Yangta mine.",
+  "source_url": "https://www.gem.wiki/Yangta_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Shaanxi Jinyuan Zhaoxian Mining Company",
+  "classification": "state",
+  "ultimate_owner": "Largest shareholder Anhui Wanbei Coal and Electricity Group (Anhui SASAC), 40%; two private holders 30% each",
+  "evidence": "GEM ownership tree shows Anhui Wanbei Coal and Electricity Group (ultimately Anhui SASAC) as the largest shareholder at 40% and operator, with private Shaanxi Golden Resources and Shengdi Investment at 30% each, so no single private party outweighs the state group.",
+  "source_url": "https://www.gem.wiki/Zhaoxian_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.4
+ },
+ {
+  "parent": "Inner Mongolia Tianyu Innovation Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Private founders (legal representative An Yong)",
+  "evidence": "Wuhai-based conglomerate founded 2010 appearing on Wuhai's published list of key private enterprises, with no state shareholder identified.",
+  "source_url": "http://www.wuhai.gov.cn/wuhai/xxgk4/jbxxgk46/tzgg48/1712021/index.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 2.34
+ },
+ {
+  "parent": "Shanxi Changzhi Yangtouling Coal Industry Company",
+  "classification": "state",
+  "ultimate_owner": "Changzhi County State-owned Assets Supervision and Administration Bureau (100%)",
+  "evidence": "GEM ownership tree for Beizhiyu Coal Mine shows the county SASAC bureau owns 100% of Shanxi Changzhi Yangtouling Coal Industry Co Ltd.",
+  "source_url": "https://www.gem.wiki/Beizhiyu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.28
+ },
+ {
+  "parent": "Dangling Group",
+  "classification": "private",
+  "ultimate_owner": "Dongling Group (Baoji private conglomerate; chain traces to natural persons)",
+  "evidence": "GEM tree and wiki show Dongling Group holds 55% of Shaanxi Yonglong Energy (Cuimu mine) via Baoji Dongling Transport, whose chain terminates in natural persons; Dongling is one of China's largest private enterprises.",
+  "source_url": "https://www.gem.wiki/Linyou_Cuimu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.2
+ },
+ {
+  "parent": "Changzhi County Branch of Changzhi Xinjuyuan Materials Company",
+  "classification": "private",
+  "ultimate_owner": "Shanxi Xinjuyuan Investment Holding (small private-style holding, legal rep Yuan Xiurong)",
+  "evidence": "Wangjiayu Coal is 78.9% owned by Shanxi Xinjuyuan Investment Holding, a 25m-RMB holding company with a natural-person legal representative and no state affiliation found.",
+  "source_url": "https://m.shuidi.cn/company-84424cf085e059c152b1351465f840d7.html",
+  "confidence": "low",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Beijing HeXinYuan Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person (52.89% of Beijing HeXinYuan Investment Co Ltd)",
+  "evidence": "GEM tree for Changzhi Xinchao mine shows Beijing HeXinYuan Investment is majority (52.89%) owned by a natural person, with private Sanya/Hainan trading vehicles holding the rest.",
+  "source_url": "https://www.gem.wiki/Changzhi_Xinchao_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Changzhi Nanye Industrial Group",
+  "classification": "private",
+  "ultimate_owner": "Li Yang (90%) and Li Wancheng (10%)",
+  "evidence": "Nanye Group is one of China's top-500 private enterprises (ranked 308 in 2024), held 90% by Li Yang, having grown from the Li family's coal and property businesses.",
+  "source_url": "https://www.sohu.com/a/618576788_120763115",
+  "confidence": "high",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Mengfa Energy Holding Group",
+  "classification": "private",
+  "ultimate_owner": "Gao Zhu (90%) and Gao Xi (10%)",
+  "evidence": "Registry data shows natural persons Gao Zhu and Gao Xi own 100%, and the company is ranked among Inner Mongolia's top 100 private enterprises.",
+  "source_url": "https://baike.baidu.com/item/21125906",
+  "confidence": "high",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Shanxi Tongzhou Coal and Coke Group",
+  "classification": "private",
+  "ultimate_owner": "Ren Tiezhu and family (99.5% natural persons)",
+  "evidence": "GEM ownership tree shows 99.5% natural-person ownership, and a Jiemian/Sina investigation identifies private coal boss Ren Tiezhu as the group's actual controller.",
+  "source_url": "https://finance.sina.com.cn/wm/2026-05-31/doc-inhzuvrq4734859.shtml",
+  "confidence": "high",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Shanxi Huifeng Xingye Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 100%)",
+  "evidence": "GEM ownership tree shows Shanxi Huifeng Xingye Investment Co Ltd 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Linxian_Yantou_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Jinzhong Yuci Wujin Materials Trading Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists this trading company as parent of the Yuci Beishan and Guanyao mines, but no ownership records clarifying whether it is a restructured state commercial firm or private could be found.",
+  "source_url": "https://www.gem.wiki/Yuci_Beishan_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Shanyin County Bureau of Industry and Information Technology",
+  "classification": "state",
+  "ultimate_owner": "Shanyin County government (the parent is itself a county government bureau)",
+  "evidence": "GEM ownership tree for Yujing Coal Mine shows the Shanyin County Bureau of Industry and Information Technology, a government agency, directly owning the mine.",
+  "source_url": "https://www.gem.wiki/Yujing_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.1
+ },
+ {
+  "parent": "Ordos Dayuan Coal Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (92.44%)",
+  "evidence": "GEM Ownership Tracker tree: natural person(s) hold 92.44% of Ordos Dayuan Coal Co directly.",
+  "source_url": "https://www.gem.wiki/Liulingou_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.0
+ },
+ {
+  "parent": "China National Tobacco Corporation (50%）",
+  "classification": "state",
+  "ultimate_owner": "Central government (State Tobacco Monopoly Administration)",
+  "evidence": "China National Tobacco Corporation is the central-state tobacco monopoly enterprise administered by the State Tobacco Monopoly Administration.",
+  "source_url": "https://www.gem.wiki/New_Shanghai_No.1_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.0
+ },
+ {
+  "parent": "Yichang Xinfa Industry Investment Company",
+  "classification": "state",
+  "ultimate_owner": "Yichang Municipal SASAC (100% via Yidu Dajiang Chemical Group / Yichang Taiyi Asset Management and Hubei Yihua Group)",
+  "evidence": "GEM tree shows Yichang Xinfa is 100% owned by Yidu Dajiang Chemical Group, whose owners are both wholly owned by Yichang Municipal SASAC.",
+  "source_url": "https://www.gem.wiki/Wucaiwan_No.1_open-pit_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.0
+ },
+ {
+  "parent": "Jungar Banner Yunkai Coal Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists the resource-integration mine company as its own parent and no shareholder or controller information could be found in two searches.",
+  "source_url": "https://www.gem.wiki/Yunkai_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 2.0
+ },
+ {
+  "parent": "Shenmu Coal Company",
+  "classification": "state",
+  "ultimate_owner": "Shenmu County (City) People's Government",
+  "evidence": "GEM ownership tree shows Shenmu Energy Group Coal Co is 100% owned by Shaanxi Shenmu Energy Group, which is 85.39% held by the Shenmu County State-owned Assets Operation Co under the county government.",
+  "source_url": "https://www.gem.wiki/Yushuwan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.0
+ },
+ {
+  "parent": "Yulin Yuyang Coal Company",
+  "classification": "state",
+  "ultimate_owner": "Yulin Municipal SASAC, Yuyang District government, Shenmu County government and related state asset operators (Shaanxi)",
+  "evidence": "GEM ownership tree for Yushuwan Coal Mine shows every shareholder in the chain is a government or state-owned entity.",
+  "source_url": "https://www.gem.wiki/Yushuwan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 2.0
+ },
+ {
+  "parent": "Yunnan Jinma Group",
+  "classification": "state",
+  "ultimate_owner": "Yunnan Provincial SASAC (Xiaolongtan Mining Bureau now under Yunnan Energy Investment Group)",
+  "evidence": "Yunnan SASAC held 100% of Xiaolongtan Mining Bureau Co and in 2023 injected it into provincial SOE Yunnan Energy Investment Group; SASAC itself publishes the bureau's recruitment notices, confirming state ownership.",
+  "source_url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/c24506006/content.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.9
+ },
+ {
+  "parent": "China National Tobacco Corporation",
+  "classification": "state",
+  "ultimate_owner": "Chinese central government (State Tobacco Monopoly Administration)",
+  "evidence": "China National Tobacco is the central state tobacco monopoly enterprise; it holds 50% of the Yushujing mine alongside Shandong Energy (50%), so the mine chain is wholly state.",
+  "source_url": "https://en.wikipedia.org/wiki/China_Tobacco",
+  "confidence": "high",
+  "mtpa_at_stake": 1.9
+ },
+ {
+  "parent": "Xiyang Anshun Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (100% natural persons)",
+  "evidence": "GEM ownership tree for Anshun Le-an Coal Mine shows Xiyang Anshun Coal Industry Co Ltd is 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Anshun_Le%27an_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Inner Mongolia Huomei Yicheng Tiancheng Gas and Power Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM tree: natural person(s) own 100% of Huomei Yicheng Tiancheng, which holds 55% of the mine owner (state-owned Inner Mongolia Dian Tou Energy holds the other 45%).",
+  "source_url": "https://www.gem.wiki/Dundenuo%27er_Surface_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Ministry of Justice of PRC",
+  "classification": "state",
+  "ultimate_owner": "Central government (Ministry of Justice / prison administration system)",
+  "evidence": "The parent is a PRC government ministry; the Hejiata mine is a Shaanxi prison-system mine.",
+  "source_url": "https://www.gem.wiki/Hejiata_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Fuqing Dingsheng Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The Heshun Longhua Coal Mine has no gem.wiki page and no ownership information for Fuqing Dingsheng Investment could be found in accessible sources.",
+  "source_url": "",
+  "confidence": "low",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Zhongyang County Taoyuan Cement Company",
+  "classification": "private",
+  "ultimate_owner": "Individual shareholders (legal rep Chen Fuping)",
+  "evidence": "A county-level cement LLC with a natural-person legal representative and no appearance in any SASAC/SOE listing; registry profiles associate it with individuals rather than government owners.",
+  "source_url": "https://sou.xiaolanben.com/company/q7159dd35a08fb4675465cf57cf34f479",
+  "confidence": "low",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Shanxi Huifeng Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (97.67%)",
+  "evidence": "GEM ownership tree shows natural persons own 97.67% of Shanxi Huifeng Investment, which holds 51% of Shanxi Huineng Coal Industry alongside Hong Kong and Korean (GS E&R) private investors.",
+  "source_url": "https://www.gem.wiki/Huineng_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "China Baowu Steel Group",
+  "classification": "state",
+  "ultimate_owner": "Central SASAC (State Council)",
+  "evidence": "China Baowu is a central state-owned enterprise directly supervised by the State-owned Assets Supervision and Administration Commission of the State Council.",
+  "source_url": "https://en.wikipedia.org/wiki/China_Baowu",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Zhongwei Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM ownership tree stops at Zhongwei Investment Co Ltd (100% owner of Inner Mongolia Kejian Coal) with no upstream owners shown, and web searches returned no shareholder information.",
+  "source_url": "https://www.gem.wiki/Kejian_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Linxian Changtai Investment Management Company",
+  "classification": "state",
+  "ultimate_owner": "Linxian county state capital (with provincial SOE Geermu International)",
+  "evidence": "Subsidiary Linxian Yumin Coking Coal is registered as a provincial state-controlled company owned 65% by Linxian Changtai Investment and 35% by Geermu (Meijin) International Energy, indicating Changtai is a county state investment vehicle.",
+  "source_url": "https://baike.baidu.com/item/7334662",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Shanxi Langqian Mining Company",
+  "classification": "private",
+  "ultimate_owner": "Private individual(s) (100% natural persons)",
+  "evidence": "GEM ownership tree for Nianpanliang No.1 shows Shanxi Langqian Mining Co Ltd is 100% owned by natural persons, cascading through private Shanxi/Ordos companies.",
+  "source_url": "https://www.gem.wiki/Nianpanliang_No.1_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "China Strategy and Management Research Association",
+  "classification": "unknown",
+  "ultimate_owner": "Contested: national social organization; mine operator Yanghe Coal is 60% Kaidi Ecological (private) + 40% Zhengzhou Coal Group (Zhengzhou city SASAC)",
+  "evidence": "The association is a registered social organization, not a SASAC entity, and corporate vehicles claiming its affiliation have been publicly disputed as fake central SOEs, while the actual mine operator is majority-held by private Kaidi Ecological.",
+  "source_url": "https://www.gem.wiki/Peigou_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Ordos Ruide Coal Chemical Company",
+  "classification": "private",
+  "ultimate_owner": "Liu Yan (natural person, 95.1%)",
+  "evidence": "Ordos Ruide Coal Chemical's legal representative Liu Yan holds 95.1% of the company's shares.",
+  "source_url": "https://baike.baidu.com/item/20005109",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Dalate Banner Heitagou Ruiguang Coal Mine",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM tree shows only the mine entity itself with no upstream owners; the single-mine enterprise form suggests an individually owned mine but no corroborating shareholder record was found.",
+  "source_url": "https://www.gem.wiki/Ruiguang_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Yulin City Yuyang District Energy Investment Company",
+  "classification": "state",
+  "ultimate_owner": "Yuyang District government (Yulin, Shaanxi)",
+  "evidence": "It is a district-government state-owned investment company, and on the Caojiatan mine it co-invests exclusively alongside other state entities.",
+  "source_url": "https://www.gem.wiki/Shaanxi_Caojiatan_coal_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Linxian Huaye Energy Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (51% direct plus 49% via privately held Shanxi Yaxin Energy Group)",
+  "evidence": "GEM ownership tree shows Linxian Huaye Energy is owned by natural persons directly and via Shanxi Yaxin Energy Group, itself 100% natural-person owned.",
+  "source_url": "https://www.gem.wiki/Huaye_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Inner Mongolia Hongyuan Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows Inner Mongolia Hongyuan Coal Group Co Ltd is 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Sunsangou_Caol_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Beijing Haohai Yongxing Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 100%)",
+  "evidence": "GEM ownership tree shows Beijing Haohai Yongxing Investment Co Ltd 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Wuhai_Huayin_No.2_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Inner Mongolia Yingyuan Coal Transportation and Marketing Company",
+  "classification": "private",
+  "ultimate_owner": "Guo Jianjun, linked to the private Huineng group",
+  "evidence": "GEM's page lists Beijing Huayuan Jiaxin Investment as the parent behind the Yingyuan Yuchuan mine, and Huayuan Jiaxin's actual controller is Guo Jianjun, an executive of privately owned Huineng's investment arm.",
+  "source_url": "https://www.21jingji.com/article/20240829/herald/e7fd469107992728546b7c6de59dc704.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Shanxi Kuntai Energy Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The gem.wiki Zhaojin Coal Mine page has no ownership chain and two web searches found no shareholder information for Shanxi Kuntai Energy.",
+  "source_url": "https://www.gem.wiki/Zhaojin_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Shanxi Xinchangyuan Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) via Shanxi Niulang Zhinv Culture Media and Quanying LP",
+  "evidence": "GEM Ownership Tracker tree for the Zhengbang mines shows the entire chain terminating in natural persons.",
+  "source_url": "https://www.gem.wiki/Zhengbang_Liangshun_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.8
+ },
+ {
+  "parent": "Guangdong Hengjian Investment Holding Company",
+  "classification": "state",
+  "ultimate_owner": "Guangdong Provincial SASAC",
+  "evidence": "Guangdong Hengjian Investment Holding is the wholly state-owned capital operation platform of the Guangdong provincial SASAC.",
+  "source_url": "https://www.gem.wiki/Weijiamao_Surface_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.75
+ },
+ {
+  "parent": "Worldman Industrial (HK) Limited",
+  "classification": "state",
+  "ultimate_owner": "Shougang Group (Beijing SASAC) via Shougang Fushan Resources Group (639.HK)",
+  "evidence": "GEM tree shows the mine company is 65% held by a Hong Kong vehicle, and the gem.wiki page sources the mine's reserves to Shougang Fushan Resources Group's annual report - Jinjiazhuang is one of Fushan's three Liulin mines, and Fushan's controlling shareholder is Beijing SASAC-owned Shougang Group.",
+  "source_url": "https://www.gem.wiki/Jinjiazhuang_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.75
+ },
+ {
+  "parent": "The Choice Finance (HK) Limited",
+  "classification": "private",
+  "ultimate_owner": "Private investors via Xingwu (HK) Ltd (mine privatized to Xing Libin in 2002)",
+  "evidence": "Liulin Xingwu mine, once the county's largest SOE, was sold outright to private coal boss Xing Libin in 2002 and is now held through Hong Kong private vehicles per GEM.",
+  "source_url": "https://finance.ifeng.com/business/special/zhenxiang45/",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.75
+ },
+ {
+  "parent": "Gumpert Industries (HK) Limited",
+  "classification": "state",
+  "ultimate_owner": "Shougang Group (Beijing SASAC) via Shougang Fushan Resources (HK:0639)",
+  "evidence": "Gumpert Industries (HK) is the subsidiary of HK-listed Shougang Fushan Resources holding the Zhaiyadi coking coal mine, and Fushan's controlling shareholder is state-owned Shougang Group.",
+  "source_url": "https://www.shougang-resources.com.hk/c/about_profile.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.75
+ },
+ {
+  "parent": "Ordos City Saimonter Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100% of Ordos Symentel Investment Co Ltd)",
+  "evidence": "GEM ownership tree shows Symentel Investment is 100% natural-person owned; the mine's other indirect owner (Shaanxi Baofeng Energy) is also natural-person owned.",
+  "source_url": "https://www.gem.wiki/Sai_Mengte%27er_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.67
+ },
+ {
+  "parent": "Inner Mongolia Shilin Investment Group (40%）",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 100%)",
+  "evidence": "GEM ownership tree shows Inner Mongolia Shilin Investment Group Co Ltd 100% owned by natural persons (holding 40% of Huangtaolegai Coal alongside state-owned Shandong Energy's 60%).",
+  "source_url": "https://www.gem.wiki/Bayangol_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.6
+ },
+ {
+  "parent": "Yuling Mining Group",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Yulin Mining Group Co. (16% partner of Huadian in the Xiaojihan mine) is registered as a single-corporate-shareholder LLC established 2006, but the identity of that owning legal person (state or private) could not be confirmed.",
+  "source_url": "https://baike.baidu.com/item/20983414",
+  "confidence": "low",
+  "mtpa_at_stake": 1.6
+ },
+ {
+  "parent": "China Petrochemical Corporation",
+  "classification": "state",
+  "ultimate_owner": "Government of China (central SASAC)",
+  "evidence": "GEM ownership tree for Zhujixi Coal Mine shows Government of China -> China Petrochemical Corp (Sinopec Group), a central SOE, alongside Anhui SASAC entities.",
+  "source_url": "https://www.gem.wiki/Zhujixi_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.6
+ },
+ {
+  "parent": "Shanghai Huayi Group",
+  "classification": "state",
+  "ultimate_owner": "Shanghai Municipal SASAC (100%)",
+  "evidence": "GEM tree: Shanghai SASAC owns 100% of Shanghai Huayi (Group), which holds the stake in Inner Mongolia Haosheng Coal (Shilawusu mine).",
+  "source_url": "https://www.gem.wiki/Shilawusu_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.52
+ },
+ {
+  "parent": "West Ujimqin Banner Yilong Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Geng Shuming (natural person, 94%)",
+  "evidence": "Yilong Coal's legal representative Geng Shuming holds 94% of the company's shares.",
+  "source_url": "https://baike.baidu.com/item/52258610",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Changzhi Jinyuan Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100% of Changzhi Jinyuan Coal Industry Co Ltd)",
+  "evidence": "GEM tree shows Changzhi Jinyuan (80.79% owner of the Xinjian mine company) is 100% natural-person owned; the district state capital company holds only 19.21%.",
+  "source_url": "https://www.gem.wiki/Changzhi_Xinjian_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Geely Group",
+  "classification": "private",
+  "ultimate_owner": "Li Shufu (Geely Technology Group / Zhejiang Geely Holding)",
+  "evidence": "GEM lists the Donghuai mine's parent as Geely Technology Group, part of Li Shufu's privately held Geely empire.",
+  "source_url": "https://www.gem.wiki/Donghuai_Coal_Mine_No.1_shaft",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Ordos Energy Investment and Development Company",
+  "classification": "state",
+  "ultimate_owner": "Ordos City government (state asset investment side)",
+  "evidence": "Beijing Haohua Energy's own profile states Ordos Haohua Fine Coal was founded 8:2 by Beijing Haohua Energy and the Ordos City state-owned asset investment company, whose 20% stake corresponds to this entity.",
+  "source_url": "https://www.bjhhny.com/intro/7.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Inner Mongolia Yikaixin Energy Company",
+  "classification": "private",
+  "ultimate_owner": "Private (mine operated by Ordos Jungar Banner Juneng Coal Group)",
+  "evidence": "The Haolailiang mine appears on the national mine safety administration's official roster of private-enterprise coal mines; no state links found for either Yikaixin or operator Juneng Coal Group.",
+  "source_url": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/tzgg/201702/W020180316591697317831.xls",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shaanxi Qinmei Industry Group Transportation and Marketing Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 100%)",
+  "evidence": "GEM ownership tree shows Shaanxi Qinmei Industry Group Transportation and Marketing Co Ltd 100% owned by natural persons (despite the state-sounding name).",
+  "source_url": "https://www.gem.wiki/Heilonggou_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Changzhi City Yundong Automobile Transportation Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Parent of Shanxi Changzhi Hongshan Coal per GEM, but no shareholder information on the transport company (a likely restructured municipal transport firm) was found.",
+  "source_url": "https://www.gem.wiki/Hongshan_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Ordos Huneng Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Hu family / private group (formerly Hu Clan Coal)",
+  "evidence": "The group (formerly Yijinhuoluo Banner Hushi Coal Co) has been listed among China Top 500 private enterprises and Inner Mongolia Top 100 private enterprises.",
+  "source_url": "https://www.nmgcyrc.com/article/6426.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Hutubi Coal Diversified Business Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s)",
+  "evidence": "Hutubi county government enterprise list records the company/mine as a limited liability company invested or controlled by natural persons.",
+  "source_url": "https://www.htb.gov.cn/u/cms/htbxrmzf/202509/19115350d3fy.pdf",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Inner Mongolia Yuantong Coal Group",
+  "classification": "private",
+  "ultimate_owner": "Yuantong (Wuhai) private group owners",
+  "evidence": "Inner Mongolia Yuantong Coal-Chemical Group (Wuhai) was ranked 433rd among China's top-500 private enterprises by the All-China Federation of Industry and Commerce in 2015.",
+  "source_url": "https://fgw.wuhai.gov.cn/fgw/507572/507579/625847/index.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shanxi Dongtai Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (98% of Shanxi Dongtai Energy Group Co Ltd)",
+  "evidence": "GEM tree shows Shanxi Dongtai Energy Group is 98% owned by a natural person and controls the mine via Luliang Yongning Coal and Coke Group (51%).",
+  "source_url": "https://www.gem.wiki/Lishi_Yongju_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shanghai Haihao Investment and Development Company",
+  "classification": "private",
+  "ultimate_owner": "Private investors (25% minority in Nayuan mine)",
+  "evidence": "No state affiliation found; it holds 25% of the Nayuan mine alongside the private Ordos Bayin Mengke Investment Group (65%) and individuals (10%), a wholly non-state shareholder structure.",
+  "source_url": "https://www.gem.wiki/Nayuan_Surface_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Fugu County Nengdong Coal Mine Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows natural persons own 100% of Fugu County Nengdong Coal Mine Co.",
+  "source_url": "https://www.gem.wiki/Nengdong_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shanxi Shengtianbaodi Qingcheng Coal Mine Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows the company is 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Qingcheng_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Fugu County Ruifeng Coal Mine Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural-person shareholders; legal representative Bai Erxiao)",
+  "evidence": "Chinese business registry records classify Fugu County Ruifeng Coal Mine Co Ltd as a limited liability company invested/controlled by natural persons.",
+  "source_url": "https://aiqicha.baidu.com/company_detail_74262017061119",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Inner Mongolia Erdos Investment Group",
+  "classification": "private",
+  "ultimate_owner": "Wang Linxiang family / Erdos Group",
+  "evidence": "Erdos Investment Holding Group is the famous private cashmere-metallurgy conglomerate founded by Wang Linxiang, now led by his daughter Wang Zhen, and is covered by the All-China Federation of Industry and Commerce as a private enterprise.",
+  "source_url": "https://www.acfic.org.cn/myjjzs/qyjjy/202604/t20260421_325754.html",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shenmu Daliuta Dongchuan Mining Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals and private Shenmu companies",
+  "evidence": "GEM ownership tree shows all identified shareholders (about 58%) are natural persons or companies wholly owned by natural persons, with 41.9% unknown and no state entity present.",
+  "source_url": "https://www.gem.wiki/Shenmu_Dongchuan_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shenmu City Xinyao Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM Ownership Tracker tree: natural person(s) own 100% of Shenmu Xinyao Coal Industry Co.",
+  "source_url": "https://www.gem.wiki/Shenmu_Xinyao_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shenmu County Simengou Mining Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Only capacity and registry listings were found for Shenmu Simengou Mining; no shareholder or ownership-nature information surfaced in two lookups.",
+  "source_url": "",
+  "confidence": "low",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shenmu City Ulansetai Coal Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM Ownership Tracker tree shows Shenmu Wulan Setai Coal Co Ltd is 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Ulansetai_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shanxi Jinhua Yongrui Real Estate Development Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "No ownership records found for this real-estate firm, and evidence conflicts: the mine's operator Shanxi Qiyi Coal Chemical Group is described by Xiangyuan County as a county-owned key SOE while GEM names this apparently private developer as parent.",
+  "source_url": "http://www.xiangyuan.gov.cn/xyzwgk/zfxxgk/bmxxgk/zfbm/zwdt_204106/gzjgkml/chnl1058/chnl1362/202004/t20200415_1956143.html",
+  "confidence": "low",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Inner Mongolia Jiaye Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (70% direct, 30% via natural-person-owned Yaao Investment)",
+  "evidence": "GEM ownership tree shows Inner Mongolia Jiaye Energy Group is entirely held by natural persons directly and through Inner Mongolia Yaao Investment.",
+  "source_url": "https://www.gem.wiki/Xingheng_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Zhongyuan County Taoyuan Cement Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100% of Zhongyang County Taoyuan Cement Co Ltd)",
+  "evidence": "GEM ownership tree shows Taoyuan Cement (85% of Shanxi Taoyuan Tengyang Energy Group, the mine's parent) is 100% natural-person owned, with the other 15% also held by natural persons.",
+  "source_url": "https://www.gem.wiki/Xinlong_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shihou (Beijing) Investment Management Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 100%)",
+  "evidence": "GEM ownership tree shows Shihou (Beijing) Investment Management Co Ltd 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Yuhetai_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Shanxi Anze Yuhua Coal Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The company is its own GEM-listed parent and no shareholder, controller, or SOE-affiliation records could be located.",
+  "source_url": "https://www.gem.wiki/Yuhua_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.5
+ },
+ {
+  "parent": "Suzhou Coal Power Group",
+  "classification": "private",
+  "ultimate_owner": "Private individuals via Anhui Material & Energy Co (75%, itself 100% natural persons) plus natural persons (25%)",
+  "evidence": "Despite the SOE-sounding name, the GEM ownership tree for Jiegou Coal Mine shows Suzhou Coal Power (Group) Co Ltd is ultimately wholly held by natural persons.",
+  "source_url": "https://www.gem.wiki/Jiegou_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.4
+ },
+ {
+  "parent": "Hubei Yihua Chemical Company",
+  "classification": "state",
+  "ultimate_owner": "Yichang Municipal SASAC (via Hubei Yihua Group)",
+  "evidence": "GEM tree for Wucaiwan No.1 shows Yichang Municipal SASAC at the top of the Hubei Yihua/Xinjiang Yihua chain (100% of Hubei Yihua Group plus other Yichang state vehicles).",
+  "source_url": "https://www.gem.wiki/Wucaiwan_No.1_open-pit_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.4
+ },
+ {
+  "parent": "Shenmu Taide Energy Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private investors alongside Inner Mongolia Huineng Group (major private coal group)",
+  "evidence": "The Erlintu mine's operating company is a subsidiary of Inner Mongolia Huineng Group, one of Inner Mongolia's largest private coal enterprises, with Shenmu Taide as a private co-investor.",
+  "source_url": "https://www.gem.wiki/Inner_Mongolia_Erlintu_mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.36
+ },
+ {
+  "parent": "Hong Kong Resources Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "gem.wiki lists it only as a 30% minority co-owner alongside private listed Inner Mongolia Yuanxing Energy (70%, Boyuan Group); no information on who owns the Hong Kong vehicle itself could be found.",
+  "source_url": "https://www.gem.wiki/Wantugou_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.35
+ },
+ {
+  "parent": "Shanghai Zhixin Electric Company",
+  "classification": "state",
+  "ultimate_owner": "State Grid Corporation of China (via NARI/State Grid Electric Power Research Institute, later State Grid Yingda)",
+  "evidence": "Shanghai Zhixin Electric was the listed company controlled 31.57% by State Grid's Electric Power Research Institute and became State Grid Yingda after reorganization, i.e. ultimately controlled by central SOE State Grid.",
+  "source_url": "https://www.jiemian.com/article/4350197.html",
+  "confidence": "high",
+  "mtpa_at_stake": 1.25
+ },
+ {
+  "parent": "Ordos City Tianan Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons via Shaanxi Baofeng Energy Investment Development (92.61%)",
+  "evidence": "GEM ownership tree shows Ordos Tian'an Investment is 92.61% owned by Shaanxi Baofeng Energy Investment Development, which is 100% natural-person owned.",
+  "source_url": "https://www.gem.wiki/Sai_Mengte%27er_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.22
+ },
+ {
+  "parent": "Shanxi Tongzhou Coal & Coke Group",
+  "classification": "private",
+  "ultimate_owner": "Ren Tiezhu and family (99.5% natural persons)",
+  "evidence": "Same entity as Shanxi Tongzhou Coal and Coke Group: GEM tree shows 99.5% natural-person ownership and media investigations name private coal boss Ren Tiezhu as actual controller.",
+  "source_url": "https://www.gem.wiki/Anda_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Yongxin Coal Coking Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 98.36%)",
+  "evidence": "GEM ownership tree shows Shanxi Yongxin Coal Coking Co Ltd owned 98.36% by natural persons.",
+  "source_url": "https://www.gem.wiki/Anxin_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shaanxi Jitai Investment Group",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Parent of the Bailu mine (Yulin Yuyang District) per GEM, but two searches produced no ownership evidence either way.",
+  "source_url": "https://www.gem.wiki/Bailu_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Xiwuzhumuqin Banner Baorihushuo Coal Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "gem.wiki lists the company as its own parent with no shareholder chain, and a web search found no ownership information.",
+  "source_url": "https://www.gem.wiki/Baorihushuo_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Tai'an Changhong Trading Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM tree: Tai'an Changhong Trading is 100% owned by natural person(s), and the whole Chenxin Mining Group chain above the mine is natural-person owned.",
+  "source_url": "https://www.gem.wiki/Changji_Tengda_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Chuxiong Prefecture Lvhe Coal Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Chuxiong Prefecture Luhe Coal Industry Co operates the Changpo mine, but no source found states whether the restructured company is state- or privately-controlled.",
+  "source_url": "https://baike.baidu.com/item/20520128",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Changzhi Shangdang District State Owned Capital Investment Company",
+  "classification": "state",
+  "ultimate_owner": "Industry and Information Technology Bureau of Shangdang District, Changzhi City (100%)",
+  "evidence": "GEM tree shows the company is 100% owned by the Shangdang District government bureau, consistent with its name as a district state-capital investment vehicle.",
+  "source_url": "https://www.gem.wiki/Changzhi_Xishan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Shuguang Coal Coke Group",
+  "classification": "private",
+  "ultimate_owner": "Private founders (Hejin, Shanxi)",
+  "evidence": "Shuguang Coal Coke Group is a Hejin village-based coal-coking conglomerate founded in 2002, one of Hejin's private coking groups, with no state shareholder identified.",
+  "source_url": "https://www.yuncheng.gov.cn/doc/2019/10/29/3552.shtml",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shenmu Dabianyao Coal Gasification Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The gem.wiki page and GEM ownership tree show no parent above the operating company, and registry-focused searches surfaced no shareholder or state/private designation.",
+  "source_url": "https://www.gem.wiki/Dabianyao_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "China Chengtong Holdings Group",
+  "classification": "state",
+  "ultimate_owner": "Central SASAC (State Council) - state-owned capital operation company",
+  "evidence": "China Chengtong is a central state-owned capital operation company directly under the State Council SASAC; the Dananhu No.7 mine is held via state-owned Guotou (SDIC) Hami Energy Development Co.",
+  "source_url": "https://www.gem.wiki/Dananhu_No._7_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Nanlou Group",
+  "classification": "private",
+  "ultimate_owner": "Employee co-investment fund (68.13%) and Nanlou township collective fund (31.87%)",
+  "evidence": "Registry records show Shanxi Nanlou Group held by an employee co-investment fund and a township collective fund — a collective/employee-owned enterprise, not government-controlled.",
+  "source_url": "https://www.qixin.com/company/c6e6c257-7892-490c-9f2c-a30c7c08ce88",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Xingguang Coal Group",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Parent of Wuhai Huazi Coal Coke (Dilibangwusu mine) per GEM; no shareholder or state-affiliation records found for the group.",
+  "source_url": "https://www.gem.wiki/Dilibangwusu_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Changping Steel Company",
+  "classification": "private",
+  "ultimate_owner": "Private individual(s) (100% natural persons; Changping Group)",
+  "evidence": "GEM ownership tree for Dongzhuang Coal Mine shows Shanxi Changping Steel Co Ltd is 100% owned by natural persons (a county state-assets entity holds only the other 15% of the mine operator).",
+  "source_url": "https://www.gem.wiki/Dongzhuang_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Pingyao Fengyan Coal and Coke Group",
+  "classification": "private",
+  "ultimate_owner": "Fengyan Group (private Pingyao coal-coke group; mine 75% group + 25% individual Wu Fenglian)",
+  "evidence": "GEM wiki lists the mine company as 75% Fengyan Group and 25% individual Wu Fenglian; Fengyan is a well-known private coking group.",
+  "source_url": "https://www.gem.wiki/Ermugou_coal_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Wang Jinlong",
+  "classification": "private",
+  "ultimate_owner": "Wang Jinlong (natural person)",
+  "evidence": "The listed parent is a private individual, so the Fangjiapan mine is privately held.",
+  "source_url": "https://www.gem.wiki/Fangjiapan_coal_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Xiyang Fenghui Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (96%)",
+  "evidence": "GEM Ownership Tracker tree shows Shanxi Xiyang Fenghui Coal Industry Co Ltd is 96% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Fenghui_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Fugu County Baoshan Coal Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists the company as its own parent and no shareholder information could be found; Fugu integration mines are typically privately held but no direct evidence was located.",
+  "source_url": "https://www.gem.wiki/Fugu_Baoshan_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Fugu Jingfu Coal Chemical Company",
+  "classification": "private",
+  "ultimate_owner": "Duomengde Industrial Group / chairman Shi Lei",
+  "evidence": "The company's own site describes Fugu Jingfu Coal Chemical (part of Duomengde Industrial Group, founded 1998) as a large private coal-power-coking enterprise chaired by Shi Lei.",
+  "source_url": "https://www.fgjfmh.com/",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Daxing'anling Forestry Administration",
+  "classification": "state",
+  "ultimate_owner": "Government forestry administration (Daxing'anling Prefecture / state forestry system, Heilongjiang)",
+  "evidence": "The parent is itself a government forestry administration body, shown by GEM as 100% owner of Gulianhe Surface Coal Mine.",
+  "source_url": "https://www.gem.wiki/Gulianhe_Open-cast_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Gujiao Qianfeng Clean Coal Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "No gem.wiki page was provided and searches on Gujiao Qianfeng (千峰精煤, chairman Hao Zhilin) surfaced no shareholder or ownership-type information.",
+  "source_url": "",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Puxian Hamagou Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural-person shareholders (Wang Junmei, Liu Yanfang, Zhang Hongrong; later Liu Yujiao, Liu Yulong)",
+  "evidence": "Company registry records show it was founded in 2001 by individual shareholders and remains held by natural persons after a 2022 change.",
+  "source_url": "https://baike.baidu.com/item/51416058",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Yulin Investment Operation Group",
+  "classification": "state",
+  "ultimate_owner": "Yulin municipal government (city urban-investment group)",
+  "evidence": "gem.wiki (citing Qichacha) records Haojialiang parent as Yulin City Investment Operation Group Co Ltd, a municipal government urban-investment (chengtou) vehicle.",
+  "source_url": "https://www.gem.wiki/Haojialiang_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shenmu City Majiata Township Hedishan Hongyan Coal Mine",
+  "classification": "private",
+  "ultimate_owner": "Private operators (registered as minying enterprise)",
+  "evidence": "Shaanxi coal-industry listings record the Hedishan Hongyan mine's enterprise type as private (minying).",
+  "source_url": "http://www.sxsmtxh.com/index.php?c=Show&a=index&cid=227&id=8315",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Fujian Jiujia Investment Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "No ownership information for Fujian Jiujia Investment or the Hongran mine operator Inner Mongolia Hongran Energy was found in two searches.",
+  "source_url": "",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Yangcheng County Huangcheng Xiangfu Group Industrial Company",
+  "classification": "private",
+  "ultimate_owner": "Villagers Committee of Huangcheng Village, Beiliu Town (village collective, 100%)",
+  "evidence": "GEM tree shows the Xiangfu Group is 100% owned by the Huangcheng Village committee - a village collective enterprise, community-owned rather than government/SASAC-owned (classified non-state here; note it is collective, not individual, ownership).",
+  "source_url": "https://www.gem.wiki/Huanglian_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Hedong Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Liu Haixiang (natural-person controlled)",
+  "evidence": "Hengdong (Hedong) Energy Group is a natural-person invested and controlled private coal enterprise (legal rep Liu Haixiang) ranked in Inner Mongolia's top-100 private enterprises for 8 straight years.",
+  "source_url": "https://baike.baidu.com/item/20099790",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Lin County Huaye Energy Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (51% direct plus 49% via privately held Shanxi Yaxin Energy Group)",
+  "evidence": "Same entity as Linxian Huaye Energy Co Ltd: GEM ownership tree shows it is wholly held by natural persons directly and via natural-person-owned Shanxi Yaxin Energy Group.",
+  "source_url": "https://www.gem.wiki/Huaye_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shaanxi Zhongda Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows Shaanxi Zhongda Investment Co Ltd is 100% natural-person owned and holds 51% of the Jiaojiagou mine company, with the remainder also held by natural persons.",
+  "source_url": "https://www.gem.wiki/Jiaojiagou_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Boda Group",
+  "classification": "private",
+  "ultimate_owner": "Shouyang County Boda employee partnership foundation (64%) and private Ningbo investment partnership (natural persons)",
+  "evidence": "GEM ownership tree shows Shanxi Boda Group Co Ltd owned 64% by its employee partnership foundation and 34% by a Ningbo LP that is 99.9% natural-person owned, with no state shareholders.",
+  "source_url": "https://www.gem.wiki/Jinglu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Harvest Team (China) Company Limited",
+  "classification": "private",
+  "ultimate_owner": "Hong Kong private company",
+  "evidence": "The parent is a Hong Kong-registered private limited company with no identified links to any Chinese state entity, consistent with private foreign investment in the Jinyuanli mine.",
+  "source_url": "https://www.gem.wiki/Jinyuanli_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Majunyu Coking Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (51.03% direct natural persons plus privately held corporate shareholders)",
+  "evidence": "GEM ownership tree shows Shanxi Majunyu Coking Co Ltd is majority-held by natural persons directly and via wholly individual-owned trading/energy companies.",
+  "source_url": "https://www.gem.wiki/Majunyu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Ordos Mengxi Xinuan Coal Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists the company as its own parent with no ownership tree, and no shareholder information was found in searches.",
+  "source_url": "https://www.gem.wiki/Mengxi_Xinyuan_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Huanghe Energy Technology Group",
+  "classification": "private",
+  "ultimate_owner": "Huanghe Energy Technology Group founders (Wuhai)",
+  "evidence": "Huanghe Energy Technology Group (Wuhai, founded 1985) is described as a large private enterprise and one of China's top-500 private enterprises.",
+  "source_url": "https://www.nmghhjt.com/",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Ordos City Rongzheng Heng Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM tree shows Ordos City RongZheng Heng Investment Co Ltd (30% lead shareholder of Ordos Hetai Coal) is 100% natural-person owned, and all co-shareholders also trace to natural persons.",
+  "source_url": "https://www.gem.wiki/Ordos_Hetai_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Etuoke Banner Qianligou Wolong",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The GEM page for this small open-pit mine lists no parent company at all and no ownership information could be found elsewhere.",
+  "source_url": "https://www.gem.wiki/Qianligou_Wolong_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Zhonghe Energy Company",
+  "classification": "private",
+  "ultimate_owner": "Zhonghe Energy Co Ltd (privatized group)",
+  "evidence": "Baidu Baike states Qipanjing Mining Group is controlled by Zhonghe Energy Co Ltd and that the mining company was converted from a state-owned to a private enterprise in 2000.",
+  "source_url": "https://baike.baidu.com/item/4574057",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Sanding Coal Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (85% directly; remaining 15% via natural-person-owned Ordos Zhongxing Venture Capital)",
+  "evidence": "GEM ownership tree shows the entire shareholding chain terminates in natural persons.",
+  "source_url": "https://www.gem.wiki/Sanding_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shenmu Jiao'er Engineering Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 99.99% of Shenmu Joule Engineering)",
+  "evidence": "GEM ownership tree shows Shenmu Joule (Jiao'er) Engineering Co Ltd 99.99% owned by natural persons, with the mine's other shareholders also natural persons and village representatives.",
+  "source_url": "https://www.gem.wiki/Sanjiang_Energy_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Kexing Energy Development Company",
+  "classification": "state",
+  "ultimate_owner": "Gaoping City state capital (Gaoping SASAC system)",
+  "evidence": "Gaoping city government disclosure states Kexing Energy is the city's local state-owned coal consolidation vehicle, owned 71.44% by Gaoping State Capital Investment & Operation Group and 28.56% by Gaoping Jilian Asset Management.",
+  "source_url": "https://xxgk.sxgp.gov.cn/gzbm/gpgyxxj/fdzdgknr/ggqsydw_xgxj/ggqsydw_49283/202209/t20220905_1661360.shtml",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shenmu County Sunjiacha Town Cuijiagou Partnership Coal Mine",
+  "classification": "private",
+  "ultimate_owner": "Partnership of private individuals",
+  "evidence": "The entity is registered as a partnership coal mine, a legal form held by partners rather than the state, and no state entity appears in gem.wiki or search results.",
+  "source_url": "https://www.gem.wiki/Shenmu_Cuijiagou_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shenmu County Dianta Town Shiyangou Coal Mine",
+  "classification": "private",
+  "ultimate_owner": "Private partners (registered as minying / general partnership)",
+  "evidence": "Regulatory filings list Shiyangou Coal Mine's enterprise type as private (minying) and its legal form as a general partnership.",
+  "source_url": "https://www.chinamine-safety.gov.cn/xw/zt/2018zt/mkscnlgl/gsfmkscnlgg/201803/P020200306657818871839.pdf",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shougang Corporation",
+  "classification": "state",
+  "ultimate_owner": "Beijing Municipal SASAC",
+  "evidence": "Shougang Group is a wholly state-owned steel conglomerate supervised by the Beijing municipal SASAC.",
+  "source_url": "https://www.gem.wiki/Shouwang_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shaanxi Tenghui Mining Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "gem.wiki explicitly lists the parent as privately owned and the GEM tree shows 100% natural-person ownership.",
+  "source_url": "https://www.gem.wiki/Shuangshan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Liupanshui Zhongneng Ruifeng Trading Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "No gem.wiki URL was provided and searches for the trading company and the Shuicheng Panzhihua mine returned no shareholder or controller information.",
+  "source_url": "",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shandong Zhongda Advanced Material Company",
+  "classification": "private",
+  "ultimate_owner": "Shandong Zhongda New Material (NEEQ-listed private company)",
+  "evidence": "News reports say NEEQ-listed Shandong Zhongda New Material, together with listed Shandong Diqiu, took over Inner Mongolia Taisheng Group in 2018 via jointly held Zhongsheng Technology; Zhongda itself is a private company, though its own controller was not directly verified.",
+  "source_url": "http://news.sina.com.cn/c/2018-09-11/doc-ihiycyfw9918619.shtml",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Wening Mining Industry Group",
+  "classification": "private",
+  "ultimate_owner": "Private (mine operated by Wuhai Wanqi Jinghua Coal Industry Co Ltd)",
+  "evidence": "The Wanqi Jinghua mine appears on the national mine safety administration's official roster of private-enterprise coal mines; no state ownership links found.",
+  "source_url": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/tzgg/201702/W020180316591697317831.xls",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Tianyu Chuangxin Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Private individuals (natural persons, 100%)",
+  "evidence": "GEM ownership tree shows Inner Mongolia Tianyu Innovation (Chuangxin) Investment Group Co Ltd 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Wuhai_Xinxing_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Yangcheng Yangtai Group Jingxin Coal Industry Company",
+  "classification": "state",
+  "ultimate_owner": "Yangcheng County government (via Hengsheng Asset Management, 100% owned by the county Economy & IT Bureau)",
+  "evidence": "Yangtai Group is a Yangcheng county-owned enterprise founded 2005 whose controlling shareholder is Yangcheng County Hengsheng Asset Management (59.53%), wholly owned by the county Economic and Informatization Bureau.",
+  "source_url": "https://baike.baidu.com/item/20514958",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shenfu Energy Development and Construction Company",
+  "classification": "state",
+  "ultimate_owner": "Management Committee of Yushen Industrial Zone (Yulin Economic and Technological Development Zone government)",
+  "evidence": "GEM ownership tree for Xiangshuihe Coal Mine shows the Yushen Industrial Zone Management Committee owns 100% of Shaanxi Yushen Energy Development Group, which owns 100% of Shenfu Energy Development Co.",
+  "source_url": "https://www.gem.wiki/Xiangshuihe_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Ordos Xingshengda Coal Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists the company as its own parent with no ownership tree, and no shareholder or enterprise-type evidence was found in two searches.",
+  "source_url": "https://www.gem.wiki/Xingshengda_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Fugu County Xingshengmin Coal Mine Company",
+  "classification": "private",
+  "ultimate_owner": "Local private shareholders (former township joint-run mine)",
+  "evidence": "Xingshengmin Coal Mine was formed by consolidating the former Laogaochuan Township Dongmao joint-run mine, a non-state local mine restructured into a limited company with no state parent identified.",
+  "source_url": "https://www.k0912.com/w/3274/8888.jsp?id=20231123145948714227&model=22",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Ordos Xindong Energy Investment Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100%)",
+  "evidence": "GEM tree shows Ordos Xindong Energy Investment Co Ltd (64% owner of the mine company) is 100% natural-person owned, as is the 36% co-owner.",
+  "source_url": "https://www.gem.wiki/Yanjiagou_Xindong_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shanxi Shanyin Baoshan Yaozhai Coal Industry Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists the 2009 resource-integration mine company as its own parent and searches surfaced no shareholder or controlling-group information.",
+  "source_url": "https://www.gem.wiki/Yaozhai_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Jilin Province Bowei Industrial Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (99.27% of Bowei, which holds 51.5% of Jilin Yuguang Energy Group)",
+  "evidence": "GEM ownership tree shows Jilin Bowei Industrial is 99.27% natural-person owned and is the 51.5% controlling shareholder of Jilin Yuguang Energy Group, owner of the Yingcheng mine.",
+  "source_url": "https://www.gem.wiki/Yingcheng_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Kaiyuan Industrial Group",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (via Erdos Sanding Investment, Lingshui Wanxing, Ordos Yusheng Trading and other natural-person vehicles)",
+  "evidence": "GEM ownership tree for Yongshun Coal Mine shows every branch of the operator's shareholding chain terminates in natural persons, with no state entity present.",
+  "source_url": "https://www.gem.wiki/Yongshun_Coal_Mine",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Yuanyuan Energy Group",
+  "classification": "private",
+  "ultimate_owner": "Private founders/shareholders (legal representative Qiao Libo)",
+  "evidence": "Inner Mongolia Yuanyuan Energy Group, formerly Huolinhe Yuanyuan Share Co (est. 1993), ranks 32nd among Inner Mongolia's top 100 private enterprises.",
+  "source_url": "https://www.nmyuanyuan.com/article/introduction.html",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Inner Mongolia Shuangxin Resources Holding Company",
+  "classification": "private",
+  "ultimate_owner": "Qiao Yuhua",
+  "evidence": "CSRC IPO filings for Shuangxin Environmental Protection state that Qiao Yuhua controls 62.10% of voting rights through Shuangxin Resources Holding and Ante'er, making him the actual controller of the private group.",
+  "source_url": "http://www.csrc.gov.cn/csrc/c100089/c6903104/6903104/",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Shaanxi Zhongyuan Fubang Asset Holding Group",
+  "classification": "private",
+  "ultimate_owner": "Private individual(s) (100% natural persons)",
+  "evidence": "GEM ownership tree for Zhongneng Yi-an Coal Mine shows Shaanxi Zhongyuan Fubang Asset Holding Group Co Ltd is 100% owned by natural persons, within an all-private Fugu County shareholder web.",
+  "source_url": "https://www.gem.wiki/Zhongneng_Yi%27an_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.2
+ },
+ {
+  "parent": "Fuyuan County Laochang Town Hongfa Coal Mine",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM shows operator Fuyuan County Hongfa Hengji Coal Co with the township mine as its own parent; no registry evidence on shareholders found.",
+  "source_url": "https://www.gem.wiki/Fuyuan_Hongfa_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.15
+ },
+ {
+  "parent": "B shares",
+  "classification": "private",
+  "ultimate_owner": "Dispersed public B-share investors in Inner Mongolia Yitai Coal (privately controlled Yitai Group)",
+  "evidence": "The Kaida mine belongs to B-share-listed Inner Mongolia Yitai Coal, whose controlling Yitai Group is privately controlled; B shares denotes the non-state public float rather than a real parent company.",
+  "source_url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=900948",
+  "confidence": "low",
+  "mtpa_at_stake": 1.13
+ },
+ {
+  "parent": "Yangcheng County Urban Collective Industrial Association",
+  "classification": "unknown",
+  "ultimate_owner": "County urban collective association (government-supervised collective body)",
+  "evidence": "The association is a county-level urban collective economic organization - neither SASAC/state-owned nor privately owned; note the Yangtai mines it part-owns are anyway majority-controlled by Yangcheng County State-owned Capital Investment per the GEM tree.",
+  "source_url": "https://www.gem.wiki/Yangtai_Fuyan_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.1
+ },
+ {
+  "parent": "Baoqing County State Owned Esset Management Company",
+  "classification": "state",
+  "ultimate_owner": "Baoqing County government (Heilongjiang)",
+  "evidence": "It is by name and function the county's state-owned asset management company, holding 10% of the Chaoyang surface mine alongside central SOE China Energy (90%).",
+  "source_url": "https://www.gem.wiki/Baoqing_Chaoyang_surface_mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.1
+ },
+ {
+  "parent": "Liaoning Pingan Economic and Trade Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (100%)",
+  "evidence": "GEM ownership tree shows natural persons own 100% of Liaoning Ping'an Economic and Trade, and the gem.wiki page text explicitly calls Jiudaoling a private coal mine.",
+  "source_url": "https://www.gem.wiki/Jiudaoling_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.1
+ },
+ {
+  "parent": "Qufu Yulong Mining Industry Development Investment Company",
+  "classification": "state",
+  "ultimate_owner": "Qufu municipal government (Shandong) - via Shandong Yulong Mining Group",
+  "evidence": "The Tangyang mine is operated by Shandong Yulong Mining Group, which is described in official/recruitment materials as a large state-owned enterprise group based in Qufu.",
+  "source_url": "http://qilupin.com/news_ds/1287.html",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.1
+ },
+ {
+  "parent": "Zhengzhou Ketai Laser Machinery Equipment Company",
+  "classification": "private",
+  "ultimate_owner": "Private machinery equipment company (Zhengzhou Ketai)",
+  "evidence": "Henan Hongqi Coal Industry Co (est. 1998, Gongyi) went through a court-supervised merger-reorganization with six affiliates and shows no state shareholders; its GEM-listed parent is a private laser machinery equipment firm, though the individuals behind it were not identified.",
+  "source_url": "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=B77387D4C499B5854CF8DB710B89FB25",
+  "confidence": "low",
+  "mtpa_at_stake": 1.05
+ },
+ {
+  "parent": "Guizhou Bangda Energy Development Company",
+  "classification": "private",
+  "ultimate_owner": "Yu Bangping (90%) and Yu Bangcheng (10%)",
+  "evidence": "Founded in November 2006 by individuals Yu Bangping (90%, chairman and legal representative) and Yu Bangcheng (10%), operating coal mines in Panzhou, Guizhou.",
+  "source_url": "https://baike.baidu.com/item/20548356",
+  "confidence": "high",
+  "mtpa_at_stake": 1.05
+ },
+ {
+  "parent": "Liaoning Tiefa Energy",
+  "classification": "state",
+  "ultimate_owner": "Liaoning Provincial SASAC via Liaoning Energy Industry Holding Group (80%)",
+  "evidence": "GEM ownership tree for Tiefa Daqiang Coal Mine shows Liaoning Provincial SASAC controls Liaoning Energy Industry Holding Group, which holds 80% of Liaoning Tiefa Energy Co Ltd.",
+  "source_url": "https://www.gem.wiki/Tiefa_Daqiang_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.04
+ },
+ {
+  "parent": "Tiefa Energy",
+  "classification": "state",
+  "ultimate_owner": "Liaoning Provincial SASAC (via Liaoning Energy Industry Group); mine co-owned 18.28% by central SOE China Cinda",
+  "evidence": "GEM wiki records Xinyan mine's owners as Liaoning Tiefa Energy Co (41.72%, a Liaoning provincial SOE) plus China Cinda Asset Management (18.28%), a state majority in combination.",
+  "source_url": "https://www.gem.wiki/Xinyan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Ningbo Hesheng Group",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "The mines are operated by Hami Hexiang Industry & Trade in Barkol, but no source establishing Ningbo Hesheng Group's ownership nature was found in two lookups.",
+  "source_url": "https://www.gem.wiki/Beskuduk_open-pit_mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Shaanxi Haotian Group Coal and Electricity Smelting Company",
+  "classification": "private",
+  "ultimate_owner": "Natural person(s) (100% of Shaanxi Haotian Group)",
+  "evidence": "GEM Ownership Tracker tree on the affiliated Haotian/Hongyuan power station page shows Shaanxi Haotian Group Coal Power Metallurgical and Chemical Co Ltd is 100% owned by natural persons.",
+  "source_url": "https://www.gem.wiki/Shaanxi_Hongyuan_power_station",
+  "confidence": "high",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Shanxi Changzhi County Xiongshan Coal Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "GEM lists the company as its own parent and two searches found no evidence of whether this county-level coal company is state, collective, or privately held.",
+  "source_url": "https://www.gem.wiki/Xiongshan_No.5_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Shenmu City Yaoqu Coal Industry Company",
+  "classification": "private",
+  "ultimate_owner": "Natural persons (97.81%)",
+  "evidence": "GEM ownership tree shows natural persons own 97.81% of Shenmu Yaoqu Coal Industry Co Ltd.",
+  "source_url": "https://www.gem.wiki/Yaoqu_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Jungar Banner Shentao Coal Transportation and Marketing Company",
+  "classification": "private",
+  "ultimate_owner": "Private (per official private-enterprise mine roster)",
+  "evidence": "The Yingshahao mine of Jungar Banner Shentao Coal Transportation and Marketing Co appears on the national mine safety administration's official roster of private-enterprise coal mines.",
+  "source_url": "https://www.chinamine-safety.gov.cn/zfxxgk/fdzdgknr/tzgg/201702/W020180316591697317831.xls",
+  "confidence": "medium",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Yanchang Oil and Minerals Administration Hengshan Oil Drilling and Production Company",
+  "classification": "state",
+  "ultimate_owner": "Shaanxi provincial government (Yanchang Petroleum Group / Yulin-area state asset entities)",
+  "evidence": "Yanchang Petroleum is a Shaanxi provincial SOE, and the GEM ownership tree for Yushuwan Coal Mine runs entirely through state entities (Yulin SASAC's Shaanxi Yulin Energy Group 50%, Shenmu county and Yuyang/Hengshan district state-asset companies, CDB Development Fund).",
+  "source_url": "https://www.gem.wiki/Yushuwan_Coal_Mine",
+  "confidence": "high",
+  "mtpa_at_stake": 1.0
+ },
+ {
+  "parent": "Shanxi Kongshi Enterprise Management Company",
+  "classification": "unknown",
+  "ultimate_owner": "",
+  "evidence": "Holds 33.2% of Shanxi Jindi Coking Coal (Chiyu mine) alongside state-owned Jizhong Energy (43.19%), but no ownership information on Kongshi itself could be found.",
+  "source_url": "https://www.gem.wiki/Chiyu_Coal_Mine",
+  "confidence": "low",
+  "mtpa_at_stake": 1.0
+ }
+]
