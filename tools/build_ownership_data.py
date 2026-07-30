@@ -128,6 +128,31 @@ CHINA_FLOAT_KW = ['hkscc', 'others', 'other', 'public shareholders']
 
 STATE_TYPES = {'state', 'state body'}
 
+# global verification pass: entity verdicts (authoritative classification +
+# owner country) and asset-level corrections where GEM attributed an asset to
+# its mining contractor or a custodian bank instead of the true owner
+import os as _os
+_tooldir0 = _os.path.dirname(_os.path.abspath(__file__))
+GLOBAL_ENTITY = {}   # entity name -> {'cls': 'pub'|'priv', 'country': str}
+ASSET_FIX = {}       # normalized asset name -> [{'name','cls','country'}]
+def _norm_asset(s):
+    s2 = unicodedata.normalize('NFKD', str(s or '')).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]+', ' ', s2.lower()).strip()
+if _os.path.exists(_tooldir0 + r'\global_owner_research.json'):
+    _g = json.load(open(_tooldir0 + r'\global_owner_research.json', encoding='utf-8'))
+    for rec in _g.get('entities', []):
+        _cls = {'state': 'pub', 'private': 'priv'}.get(rec.get('verdict'))
+        if _cls:
+            GLOBAL_ENTITY[rec['entity']] = {'cls': _cls, 'country': rec.get('owner_country') or None}
+    for rec in _g.get('asset_corrections', []):
+        _cls = {'state': 'pub', 'private': 'priv'}.get(rec.get('verdict'))
+        if not _cls: continue
+        ASSET_FIX.setdefault(_norm_asset(rec['asset']), []).append(
+            {'name': rec.get('true_owner', ''), 'cls': _cls,
+             'country': rec.get('owner_country') or None})
+    print(f'loaded {len(GLOBAL_ENTITY)} verified entities, '
+          f'{len(ASSET_FIX)} asset corrections', flush=True)
+
 def norm(s):
     s = unicodedata.normalize('NFKD', str(s or '')).encode('ascii', 'ignore').decode()
     return re.sub(r'[^a-z0-9]+', ' ', s.lower()).strip()
@@ -170,6 +195,7 @@ def gov_share(eid, seen=None):
 def classify(eid):
     """-> 'pub' | 'priv' | 'unk'"""
     name = ent_name.get(eid, '')
+    if name in GLOBAL_ENTITY: return GLOBAL_ENTITY[name]['cls']
     if name in STATE_OVERRIDES: return 'pub'
     t = ent_type.get(eid)
     if t in STATE_TYPES: return 'pub'
@@ -179,6 +205,8 @@ def classify(eid):
 
 def owner_country(eid):
     name = ent_name.get(eid, '')
+    if name in GLOBAL_ENTITY and GLOBAL_ENTITY[name]['country']:
+        return GLOBAL_ENTITY[name]['country']
     if name in STATE_OVERRIDES and STATE_OVERRIDES[name]: return STATE_OVERRIDES[name]
     if name in COUNTRY_OVERRIDES: return COUNTRY_OVERRIDES[name]
     c = ent_hq.get(eid) or ent_reg.get(eid)
@@ -247,6 +275,12 @@ def aggregate(sheet, host_fn, metric):
                          'project': r[4]})
     out = defaultdict(lambda: defaultdict(float))
     stats = {'units': 0, 'cap': 0.0, 'host_miss': 0.0, 'host_fallback': 0.0}
+    def asset_fix_for(project):
+        n = _norm_asset(project)
+        if n in ASSET_FIX: return ASSET_FIX[n]
+        n2 = _norm_asset(re.sub(r'\s+(Unit|unit|Phase|phase)\s+\S+.*$', '', str(project)))
+        return ASSET_FIX.get(n2)
+
     for uid, rows in raw.items():
         chains = [row['chain'] for row in rows]
         keep = [row for row in rows if not any(
@@ -261,6 +295,20 @@ def aggregate(sheet, host_fn, metric):
             if host: host = str(host).strip(); stats['host_fallback'] += cap
         if not host:
             stats['host_miss'] += cap
+            continue
+        fix = asset_fix_for(keep[0]['project'])
+        if fix:
+            # verified correction: GEM attributed this asset to a contractor
+            # or custodian — replace its owner rows with the true owner(s)
+            c = out[host]
+            stats['fixed'] = stats.get('fixed', 0.0) + cap
+            for f in fix:
+                v = cap / len(fix)
+                dom = (f['country'] == host) if f['country'] else True
+                c[f['cls'] + ('_dom' if dom else '_for')] += v
+                if not dom and f['country']:
+                    c.setdefault('_foreign', defaultdict(float))
+                    c['_foreign'][f['country']] += v
             continue
         known = [r_ for r_ in keep if r_['share'] is not None]
         missing = [r_ for r_ in keep if r_['share'] is None]
@@ -329,13 +377,12 @@ def parse_cn_parents(s):
     return [[o[0], o[1] / tot] for o in named]
 
 # per-entity research results (state/private/unknown with evidence + source),
-# built by web research over gem.wiki and public records — see the file itself
+# built by web research over gem.wiki and public records — see the files
 import os
-_research_path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                              'china_owner_research.json')
+_tooldir = os.path.dirname(os.path.abspath(__file__))
 CHINA_RESEARCHED = {}
-if os.path.exists(_research_path):
-    for rec in json.load(open(_research_path, encoding='utf-8')):
+if os.path.exists(_tooldir + r'\china_owner_research.json'):
+    for rec in json.load(open(_tooldir + r'\china_owner_research.json', encoding='utf-8')):
         cls = {'state': 'pub', 'private': 'priv'}.get(rec.get('classification'))
         if cls: CHINA_RESEARCHED[rec['parent']] = cls
 print(f'loaded {len(CHINA_RESEARCHED)} researched China owner classifications', flush=True)

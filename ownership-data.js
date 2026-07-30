@@ -3,52 +3,44 @@
 const OWNERSHIP_DATA = {
  "plants": {
   "China": {
-   "pub_dom": 985259.77,
-   "pub_for": 5519.53,
-   "priv_dom": 167560.69,
-   "priv_for": 19461.98,
+   "pub_dom": 1003181.06,
+   "pub_for": 2592.02,
+   "priv_dom": 156317.44,
+   "priv_for": 15711.43,
    "unk": 50503.89,
    "foreign_from": [
     [
      "Hong Kong",
-     12106.9
+     5497.0
     ],
     [
-     "South Korea",
-     3616.4
-    ],
-    [
-     "Singapore",
-     2318.0
+     "Taiwan",
+     4848.9
     ],
     [
      "France",
      1903.2
     ],
     [
-     "India",
-     1543.4
+     "Japan",
+     1281.2
+    ],
+    [
+     "Malaysia",
+     980.0
     ]
    ]
   },
   "India": {
-   "pub_dom": 153596.66,
+   "pub_dom": 154096.66,
    "pub_for": 250.0,
-   "priv_dom": 83029.26,
-   "priv_for": 10411.89,
+   "priv_dom": 86273.56,
+   "priv_for": 6667.59,
    "unk": 1164.85,
    "foreign_from": [
     [
      "Oman",
      2640.0
-    ],
-    [
-     "United Kingdom",
-     2544.3
-    ],
-    [
-     "United Arab Emirates",
-     1450.0
     ],
     [
      "United States",
@@ -57,19 +49,31 @@ const OWNERSHIP_DATA = {
     [
      "Isle of Man",
      714.0
+    ],
+    [
+     "Hong Kong",
+     660.0
+    ],
+    [
+     "Canada",
+     660.0
     ]
    ]
   },
   "United States": {
    "pub_dom": 27626.94,
    "pub_for": 969.54,
-   "priv_dom": 145537.2,
-   "priv_for": 2373.27,
-   "unk": 7461.54,
+   "priv_dom": 142309.91,
+   "priv_for": 5722.71,
+   "unk": 7339.4,
    "foreign_from": [
     [
      "Canada",
-     2282.3
+     3062.5
+    ],
+    [
+     "United Kingdom",
+     2629.5
     ],
     [
      "Singapore",
@@ -77,11 +81,7 @@ const OWNERSHIP_DATA = {
     ],
     [
      "Australia",
-     61.5
-    ],
-    [
-     "United Kingdom",
-     29.5
+     30.7
     ]
    ]
   },
@@ -95,14 +95,10 @@ const OWNERSHIP_DATA = {
   "Russia": {
    "pub_dom": 14019.58,
    "pub_for": 0.0,
-   "priv_dom": 19990.56,
-   "priv_for": 1686.22,
+   "priv_dom": 20879.12,
+   "priv_for": 797.66,
    "unk": 1496.09,
    "foreign_from": [
-    [
-     "Cyprus",
-     888.6
-    ],
     [
      "United Kingdom",
      600.0
@@ -120,8 +116,8 @@ const OWNERSHIP_DATA = {
   "Indonesia": {
    "pub_dom": 20313.34,
    "pub_for": 4265.02,
-   "priv_dom": 10644.27,
-   "priv_for": 22336.42,
+   "priv_dom": 10144.27,
+   "priv_for": 22836.42,
    "unk": 1098.91,
    "foreign_from": [
     [
@@ -141,8 +137,8 @@ const OWNERSHIP_DATA = {
      822.4
     ],
     [
-     "Australia",
-     708.0
+     "Hong Kong",
+     725.0
     ]
    ]
   },
@@ -211,7 +207,7 @@ const OWNERSHIP_DATA = {
      2700.0
     ],
     [
-     "Guernsey",
+     "United States",
      800.0
     ]
    ]
@@ -232,7 +228,7 @@ const OWNERSHIP_DATA = {
      1626.9
     ],
     [
-     "Guernsey",
+     "United States",
      830.0
     ],
     [
@@ -246,9 +242,9 @@ const OWNERSHIP_DATA = {
    ]
   },
   "Poland": {
-   "pub_dom": 18370.4,
+   "pub_dom": 24392.45,
    "pub_for": 139.0,
-   "priv_dom": 7273.1,
+   "priv_dom": 1251.05,
    "priv_for": 1356.0,
    "unk": 123.5,
    "foreign_from": [
@@ -346,8 +342,8 @@ const OWNERSHIP_DATA = {
   "Australia": {
    "pub_dom": 6019.0,
    "pub_for": 293.33,
-   "priv_dom": 8611.81,
-   "priv_for": 7065.33,
+   "priv_dom": 8349.23,
+   "priv_for": 7327.92,
    "unk": 639.69,
    "foreign_from": [
     [
@@ -355,19 +351,19 @@ const OWNERSHIP_DATA = {
      3896.0
     ],
     [
-     "Liechtenstein",
-     1780.0
+     "Czech Republic",
+     2073.3
+    ],
+    [
+     "Japan",
+     728.6
     ],
     [
      "United States",
      630.0
     ],
     [
-     "Japan",
-     466.0
-    ],
-    [
-     "Netherlands",
+     "China",
      293.3
     ]
    ]
@@ -460,12 +456,16 @@ const OWNERSHIP_DATA = {
    ]
   },
   "Morocco": {
-   "pub_dom": 2531.0,
-   "pub_for": 175.0,
+   "pub_dom": 475.0,
+   "pub_for": 2231.0,
    "priv_dom": 702.15,
    "priv_for": 683.85,
    "unk": 0.0,
    "foreign_from": [
+    [
+     "United Arab Emirates",
+     2056.0
+    ],
     [
      "Japan",
      415.8
@@ -696,14 +696,10 @@ const OWNERSHIP_DATA = {
   "Hong Kong": {
    "pub_dom": 0.0,
    "pub_for": 918.0,
-   "priv_dom": 2142.0,
-   "priv_for": 1050.0,
+   "priv_dom": 3192.0,
+   "priv_for": 0.0,
    "unk": 0.0,
    "foreign_from": [
-    [
-     "Cayman Islands",
-     1050.0
-    ],
     [
      "China",
      918.0
@@ -730,14 +726,10 @@ const OWNERSHIP_DATA = {
   "Kazakhstan": {
    "pub_dom": 6313.0,
    "pub_for": 0.0,
-   "priv_dom": 3909.0,
-   "priv_for": 2815.0,
+   "priv_dom": 6674.0,
+   "priv_for": 50.0,
    "unk": 0.0,
    "foreign_from": [
-    [
-     "Luxembourg",
-     2765.0
-    ],
     [
      "United States",
      50.0
@@ -813,9 +805,9 @@ const OWNERSHIP_DATA = {
    "unk": 6.49
   },
   "Uzbekistan": {
-   "pub_dom": 1336.0,
+   "pub_dom": 2386.0,
    "pub_for": 0.0,
-   "priv_dom": 1050.0,
+   "priv_dom": 0.0,
    "priv_for": 0.0,
    "unk": 0.0
   },
@@ -917,12 +909,16 @@ const OWNERSHIP_DATA = {
    ]
   },
   "Ukraine": {
-   "pub_dom": 3300.0,
-   "pub_for": 0.0,
+   "pub_dom": 0.0,
+   "pub_for": 3300.0,
    "priv_dom": 180.0,
    "priv_for": 160.0,
    "unk": 0.0,
    "foreign_from": [
+    [
+     "Russia",
+     3300.0
+    ],
     [
      "Cyprus",
      160.0
@@ -964,17 +960,11 @@ const OWNERSHIP_DATA = {
    ]
   },
   "Kosovo": {
-   "pub_dom": 0.0,
-   "pub_for": 1325.0,
+   "pub_dom": 1325.0,
+   "pub_for": 0.0,
    "priv_dom": 0.0,
    "priv_for": 0.0,
-   "unk": 0.0,
-   "foreign_from": [
-    [
-     "Serbia",
-     1325.0
-    ]
-   ]
+   "unk": 0.0
   },
   "Denmark": {
    "pub_dom": 411.0,
@@ -993,11 +983,11 @@ const OWNERSHIP_DATA = {
  },
  "mines": {
   "Australia": {
-   "pub_dom": 0.0,
-   "pub_for": 80.24,
-   "priv_dom": 162.92,
-   "priv_for": 267.21,
-   "unk": 15.46,
+   "pub_dom": 9.46,
+   "pub_for": 80.55,
+   "priv_dom": 149.8,
+   "priv_for": 276.98,
+   "unk": 9.04,
    "foreign_from": [
     [
      "Switzerland",
@@ -1005,69 +995,61 @@ const OWNERSHIP_DATA = {
     ],
     [
      "China",
-     77.5
+     77.8
     ],
     [
      "Japan",
-     60.4
+     56.0
     ],
     [
      "United States",
-     52.6
+     50.5
     ],
     [
      "Indonesia",
-     14.5
+     37.4
     ]
    ]
   },
   "Indonesia": {
    "pub_dom": 42.58,
-   "pub_for": 2.0,
-   "priv_dom": 433.58,
-   "priv_for": 97.84,
+   "pub_for": 55.5,
+   "priv_dom": 387.82,
+   "priv_for": 90.1,
    "unk": 49.48,
    "foreign_from": [
+    [
+     "China",
+     53.8
+    ],
+    [
+     "Thailand",
+     26.3
+    ],
     [
      "South Korea",
      23.4
     ],
     [
-     "India",
-     18.6
+     "Hong Kong",
+     10.2
     ],
     [
      "Singapore",
-     15.2
-    ],
-    [
-     "Netherlands",
-     11.4
-    ],
-    [
-     "Australia",
-     7.5
+     9.2
     ]
    ]
   },
   "Russia": {
-   "pub_dom": 8.53,
-   "pub_for": 1.8,
-   "priv_dom": 251.94,
-   "priv_for": 123.7,
+   "pub_dom": 10.33,
+   "pub_for": 0.0,
+   "priv_dom": 370.37,
+   "priv_for": 5.27,
    "unk": 30.81,
    "foreign_from": [
     [
      "Cyprus",
-     119.0
-    ],
-    [
-     "Luxembourg",
-     2.2
-    ],
-    [
-     "Ukraine",
-     1.8
+     2.8
     ],
     [
      "Australia",
@@ -1076,31 +1058,35 @@ const OWNERSHIP_DATA = {
     [
      "Virgin Islands (British)",
      0.8
+    ],
+    [
+     "Hong Kong",
+     0.1
     ]
    ]
   },
   "United States": {
-   "pub_dom": 36.3,
+   "pub_dom": 41.99,
    "pub_for": 0.0,
-   "priv_dom": 334.81,
-   "priv_for": 16.82,
+   "priv_dom": 326.76,
+   "priv_for": 19.18,
    "unk": 0.44,
    "foreign_from": [
     [
-     "Liechtenstein",
+     "Czech Republic",
      6.4
     ],
     [
-     "Panama",
+     "Switzerland",
      6.0
+    ],
+    [
+     "Canada",
+     3.5
     ],
     [
      "Japan",
      1.2
-    ],
-    [
-     "Canada",
-     1.1
     ],
     [
      "Netherlands",
@@ -1136,9 +1122,9 @@ const OWNERSHIP_DATA = {
    "unk": 0.0
   },
   "India": {
-   "pub_dom": 1058.88,
+   "pub_dom": 1064.79,
    "pub_for": 0.0,
-   "priv_dom": 77.24,
+   "priv_dom": 71.34,
    "priv_for": 0.13,
    "unk": 0.35,
    "foreign_from": [
@@ -1169,7 +1155,7 @@ const OWNERSHIP_DATA = {
    "unk": 0.21,
    "foreign_from": [
     [
-     "Indonesia",
+     "Thailand",
      0.2
     ]
    ]
@@ -1203,16 +1189,12 @@ const OWNERSHIP_DATA = {
   "Mongolia": {
    "pub_dom": 41.16,
    "pub_for": 0.05,
-   "priv_dom": 5.09,
-   "priv_for": 25.46,
+   "priv_dom": 21.39,
+   "priv_for": 9.16,
    "unk": 0.02,
    "foreign_from": [
     [
-     "Cayman Islands",
-     16.3
-    ],
-    [
-     "Bermuda",
+     "Hong Kong",
      7.1
     ],
     [
@@ -1228,9 +1210,9 @@ const OWNERSHIP_DATA = {
   "South Africa": {
    "pub_dom": 1.47,
    "pub_for": 0.0,
-   "priv_dom": 193.72,
-   "priv_for": 40.23,
-   "unk": 13.24,
+   "priv_dom": 196.68,
+   "priv_for": 39.84,
+   "unk": 10.67,
    "foreign_from": [
     [
      "Switzerland",
@@ -1238,19 +1220,19 @@ const OWNERSHIP_DATA = {
     ],
     [
      "Australia",
-     8.7
+     4.7
     ],
     [
-     "Jersey",
-     3.7
+     "Hong Kong",
+     4.0
+    ],
+    [
+     "United Kingdom",
+     3.5
     ],
     [
      "India",
      1.6
-    ],
-    [
-     "United Kingdom",
-     0.9
     ]
    ]
   },
@@ -1282,21 +1264,13 @@ const OWNERSHIP_DATA = {
   "Kazakhstan": {
    "pub_dom": 21.35,
    "pub_for": 0.0,
-   "priv_dom": 25.52,
-   "priv_for": 54.7,
+   "priv_dom": 58.37,
+   "priv_for": 21.85,
    "unk": 0.45,
    "foreign_from": [
     [
-     "Luxembourg",
-     30.8
-    ],
-    [
-     "Cyprus",
+     "Russia",
      21.4
-    ],
-    [
-     "Netherlands",
-     2.0
     ],
     [
      "Singapore",
@@ -1313,11 +1287,7 @@ const OWNERSHIP_DATA = {
    "foreign_from": [
     [
      "Czech Republic",
-     15.5
-    ],
-    [
-     "Jersey",
-     3.2
+     18.8
     ]
    ]
   },
@@ -1363,24 +1333,18 @@ const OWNERSHIP_DATA = {
    ]
   },
   "Poland": {
-   "pub_dom": 61.81,
+   "pub_dom": 67.85,
    "pub_for": 0.0,
-   "priv_dom": 7.35,
+   "priv_dom": 1.31,
    "priv_for": 0.0,
    "unk": 0.0
   },
   "Ukraine": {
    "pub_dom": 1.53,
    "pub_for": 0.0,
-   "priv_dom": 0.4,
-   "priv_for": 12.6,
-   "unk": 0.0,
-   "foreign_from": [
-    [
-     "Netherlands",
-     12.6
-    ]
-   ]
+   "priv_dom": 13.0,
+   "priv_for": 0.0,
+   "unk": 0.0
   },
   "T\u00fcrkiye": {
    "pub_dom": 13.75,
@@ -1390,9 +1354,9 @@ const OWNERSHIP_DATA = {
    "unk": 0.0
   },
   "Vietnam": {
-   "pub_dom": 43.01,
+   "pub_dom": 47.01,
    "pub_for": 0.0,
-   "priv_dom": 4.0,
+   "priv_dom": 0.0,
    "priv_for": 0.0,
    "unk": 0.01
   },
@@ -1431,9 +1395,9 @@ const OWNERSHIP_DATA = {
   },
   "Pakistan": {
    "pub_dom": 4.78,
-   "pub_for": 0.0,
+   "pub_for": 3.75,
    "priv_dom": 3.14,
-   "priv_for": 3.75,
+   "priv_for": 0.0,
    "unk": 0.3,
    "foreign_from": [
     [
@@ -1511,9 +1475,9 @@ const OWNERSHIP_DATA = {
    "unk": 0.0
   },
   "Zimbabwe": {
-   "pub_dom": 0.0,
+   "pub_dom": 2.38,
    "pub_for": 0.0,
-   "priv_dom": 2.58,
+   "priv_dom": 0.2,
    "priv_for": 0.0,
    "unk": 0.0
   },
@@ -1559,17 +1523,11 @@ const OWNERSHIP_DATA = {
    "unk": 0.0
   },
   "North Korea": {
-   "pub_dom": 4.0,
-   "pub_for": 3.7,
+   "pub_dom": 7.7,
+   "pub_for": 0.0,
    "priv_dom": 0.0,
    "priv_for": 0.0,
-   "unk": 0.0,
-   "foreign_from": [
-    [
-     "Afghanistan",
-     3.7
-    ]
-   ]
+   "unk": 0.0
   },
   "Nigeria": {
    "pub_dom": 0.0,
@@ -1647,17 +1605,11 @@ const OWNERSHIP_DATA = {
    "unk": 0.0
   },
   "Kosovo": {
-   "pub_dom": 0.0,
-   "pub_for": 12.8,
+   "pub_dom": 12.8,
+   "pub_for": 0.0,
    "priv_dom": 0.0,
    "priv_for": 0.0,
-   "unk": 0.0,
-   "foreign_from": [
-    [
-     "Serbia",
-     12.8
-    ]
-   ]
+   "unk": 0.0
   },
   "Bhutan": {
    "pub_dom": 0.11,
@@ -1675,87 +1627,87 @@ const OWNERSHIP_DATA = {
   }
  },
  "regions": {
-  "Nigeria": "Africa",
-  "Mexico": "Americas",
-  "Kyrgyzstan": "Asia",
-  "Mozambique": "Africa",
-  "Australia": "Oceania",
-  "Malawi": "Africa",
-  "Czech Republic": "Europe",
-  "Zambia": "Africa",
-  "Malaysia": "Asia",
-  "Botswana": "Africa",
-  "Kosovo": "Europe",
-  "Finland": "Europe",
-  "Brazil": "Americas",
-  "France": "Europe",
-  "Taiwan": "Asia",
-  "United Kingdom": "Europe",
-  "Kazakhstan": "Asia",
-  "China": "Asia",
-  "Pakistan": "Asia",
-  "Ukraine": "Europe",
-  "Panama": "Americas",
-  "Hong Kong": "Asia",
-  "Iran": "Asia",
-  "Tanzania": "Africa",
-  "Brunei": "Asia",
-  "Canada": "Americas",
-  "North Macedonia": "Europe",
-  "Russia": "Europe",
-  "South Africa": "Africa",
-  "Japan": "Asia",
-  "Argentina": "Americas",
-  "Greece": "Europe",
-  "T\u00fcrkiye": "Asia",
-  "South Korea": "Asia",
-  "New Zealand": "Oceania",
-  "Thailand": "Asia",
-  "Tajikistan": "Asia",
+  "Poland": "Europe",
+  "Netherlands": "Europe",
   "Namibia": "Africa",
-  "Morocco": "Africa",
+  "Japan": "Asia",
+  "Bosnia and Herzegovina": "Europe",
+  "Germany": "Europe",
+  "T\u00fcrkiye": "Asia",
+  "Thailand": "Asia",
+  "Iran": "Asia",
+  "Niger": "Africa",
+  "Botswana": "Africa",
+  "Mongolia": "Asia",
+  "India": "Asia",
+  "Sri Lanka": "Asia",
+  "Nigeria": "Africa",
+  "South Korea": "Asia",
+  "Venezuela": "Americas",
+  "North Korea": "Asia",
+  "United States": "Americas",
   "Croatia": "Europe",
+  "Chile": "Americas",
+  "North Macedonia": "Europe",
+  "New Zealand": "Oceania",
+  "Bangladesh": "Asia",
+  "Australia": "Oceania",
+  "Zimbabwe": "Africa",
+  "Guatemala": "Americas",
+  "Madagascar": "Africa",
+  "Bhutan": "Asia",
+  "Russia": "Europe",
+  "Philippines": "Asia",
+  "Laos": "Asia",
+  "Malaysia": "Asia",
+  "Ethiopia": "Africa",
+  "Brunei": "Asia",
+  "Hungary": "Europe",
+  "Kyrgyzstan": "Asia",
+  "Eswatini": "Africa",
+  "Tanzania": "Africa",
+  "Zambia": "Africa",
+  "Malawi": "Africa",
+  "Kazakhstan": "Asia",
+  "Mauritius": "Africa",
+  "Colombia": "Americas",
+  "Argentina": "Americas",
+  "Mozambique": "Africa",
+  "Indonesia": "Asia",
+  "Senegal": "Africa",
+  "Dominican Republic": "Americas",
+  "Israel": "Asia",
+  "China": "Asia",
+  "Uzbekistan": "Asia",
+  "Slovenia": "Europe",
+  "Bulgaria": "Europe",
+  "Montenegro": "Europe",
+  "Ukraine": "Europe",
   "Georgia": "Asia",
   "Denmark": "Europe",
-  "North Korea": "Asia",
-  "Eswatini": "Africa",
-  "Niger": "Africa",
-  "Serbia": "Europe",
-  "Bulgaria": "Europe",
-  "Zimbabwe": "Africa",
-  "Romania": "Europe",
-  "Poland": "Europe",
-  "Senegal": "Africa",
-  "Uzbekistan": "Asia",
-  "Ethiopia": "Africa",
-  "Italy": "Europe",
-  "Philippines": "Asia",
-  "Bangladesh": "Asia",
-  "Madagascar": "Africa",
-  "Hungary": "Europe",
-  "Bosnia and Herzegovina": "Europe",
-  "Slovenia": "Europe",
-  "Chile": "Americas",
-  "Laos": "Asia",
-  "Indonesia": "Asia",
-  "Mauritius": "Africa",
-  "Venezuela": "Americas",
-  "India": "Asia",
-  "Dominican Republic": "Americas",
-  "Guatemala": "Americas",
+  "Morocco": "Africa",
+  "Greece": "Europe",
+  "South Africa": "Africa",
   "Myanmar": "Asia",
-  "Slovakia": "Europe",
-  "Mongolia": "Asia",
   "Vietnam": "Asia",
-  "Montenegro": "Europe",
-  "Sri Lanka": "Asia",
   "Cambodia": "Asia",
-  "Colombia": "Americas",
-  "Netherlands": "Europe",
-  "Bhutan": "Asia",
-  "Germany": "Europe",
-  "Israel": "Asia",
-  "United States": "Americas"
+  "Kosovo": "Europe",
+  "Tajikistan": "Asia",
+  "Mexico": "Americas",
+  "Finland": "Europe",
+  "Panama": "Americas",
+  "Czech Republic": "Europe",
+  "Taiwan": "Asia",
+  "Hong Kong": "Asia",
+  "France": "Europe",
+  "Brazil": "Americas",
+  "United Kingdom": "Europe",
+  "Slovakia": "Europe",
+  "Italy": "Europe",
+  "Serbia": "Europe",
+  "Canada": "Americas",
+  "Pakistan": "Asia",
+  "Romania": "Europe"
  },
  "meta": {
   "plants_unit": "MW",
