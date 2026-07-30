@@ -305,7 +305,9 @@ def aggregate(sheet, host_fn, metric):
             for f in fix:
                 v = cap / len(fix)
                 dom = (f['country'] == host) if f['country'] else True
-                c[f['cls'] + ('_dom' if dom else '_for')] += v
+                qk = f['cls'] + ('_dom' if dom else '_for')
+                c[qk] += v
+                c.setdefault('_owners', {}).setdefault(qk, defaultdict(float))[f['name'].split('(')[0].strip()] += v
                 if not dom and f['country']:
                     c.setdefault('_foreign', defaultdict(float))
                     c['_foreign'][f['country']] += v
@@ -328,7 +330,9 @@ def aggregate(sheet, host_fn, metric):
             if name in DISPERSED: dom = True
             elif not oc: c['unk'] += v; continue
             else: dom = (oc == host) or (oc == 'Hong Kong' and host == 'Hong Kong')
-            c[('pub_' if cls == 'pub' else 'priv_') + ('dom' if dom else 'for')] += v
+            qk = ('pub_' if cls == 'pub' else 'priv_') + ('dom' if dom else 'for')
+            c[qk] += v
+            c.setdefault('_owners', {}).setdefault(qk, defaultdict(float))[name] += v
             if not dom and oc:
                 c.setdefault('_foreign', defaultdict(float))
                 c['_foreign'][oc] += v
@@ -396,6 +400,7 @@ def classify_cn(name):
     return None  # unmatched
 
 china = defaultdict(float)
+china_owners = {}
 n_ch = 0; assumed = 0.0; unmatched = Counter()
 for row in gcmt_rows:
     if row['country'] != 'China' or row['status'].strip().lower() != 'operating': continue
@@ -411,8 +416,11 @@ for row in gcmt_rows:
             assumed += outp * frac
             unmatched[name] += outp * frac
         else:
-            china[('pub_dom' if cls == 'pub' else 'priv_dom')] += outp * frac
+            qk = 'pub_dom' if cls == 'pub' else 'priv_dom'
+            china[qk] += outp * frac
+            china_owners.setdefault(qk, defaultdict(float))[name] += outp * frac
 tot_cn = china['pub_dom'] + china['priv_dom'] + china['unk']
+china['_owners'] = china_owners
 print(f'China mines supplement: {n_ch} mines, {china["pub_dom"]:.0f} Mtpa state, '
       f'{china["priv_dom"]:.0f} Mtpa private, {china["unk"]:.0f} Mtpa unknown '
       f'({100*assumed/tot_cn:.1f}%)', flush=True)
@@ -445,6 +453,15 @@ def pack(agg):
         if f:
             top = sorted(f.items(), key=lambda x: -x[1])[:5]
             entry['foreign_from'] = [[k, round(x, 1)] for k, x in top]
+        ow = v.get('_owners')
+        if ow:
+            entry['owners'] = {}
+            for qk, counts in ow.items():
+                top = sorted(counts.items(), key=lambda x: -x[1])[:12]
+                rest = sum(counts.values()) - sum(x for _, x in top)
+                lst = [[n, round(x, 1)] for n, x in top]
+                if rest > 0.05: lst.append(['(others)', round(rest, 1)])
+                entry['owners'][qk] = lst
         res[c] = entry
     return res
 
