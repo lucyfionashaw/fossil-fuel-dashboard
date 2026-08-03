@@ -347,6 +347,59 @@ print('aggregating mines...', flush=True)
 mines, mstats = aggregate('Coal Mine Ownership', host_for_mine, 'mtpa')
 print('mine stats:', mstats, flush=True)
 
+# ---------- small mines missing from the ownership tracker --------------------
+# The official GCMT workbook (May 2026, ex-China) lists parent entity IDs for
+# every mine; ~2,300 small operating mines (~290 Mtpa) are absent from the
+# ownership tracker sheet. Classify them through the same machinery.
+GCMT_XLSX = r'C:\Users\lucyf\Downloads\Global Coal Mine Tracker, May 2026__.xlsx'
+own_mine_ids = {str(r[13]) for r in wb['Coal Mine Ownership'].iter_rows(min_row=2, values_only=True)
+                if str(r[10] or '').strip().lower() == 'operating'}
+if _os.path.exists(GCMT_XLSX):
+    gcx = openpyxl.load_workbook(GCMT_XLSX, read_only=True)
+    added_n = 0; added_mtpa = 0.0
+    for r in gcx['Non-closed mines'].iter_rows(min_row=2, values_only=True):
+        if str(r[9] or '').strip().lower() != 'operating': continue
+        if str(r[0]) in own_mine_ids: continue
+        host = str(r[2] or '').strip()
+        if not host or host == 'China': continue
+        val = 0.0
+        for col in (20, 19):
+            try: val = float(r[col]); break
+            except (TypeError, ValueError): pass
+        if val <= 0: continue
+        pairs = re.findall(r'(E\d+)(?:\s*\[([0-9.]+)%\])?', str(r[17] or ''))
+        c = mines[host]
+        if not pairs:
+            c['unk'] += val
+        else:
+            known = sum(float(p) for _, p in pairs if p)
+            miss = [1 for _, p in pairs if not p]
+            fill = max(0.0, 100.0 - known) / len(miss) if miss else 0.0
+            for eid, p in pairs:
+                share = (float(p) if p else fill) / 100.0
+                v = val * share
+                name = ent_name.get(eid, '')
+                if name in GLOBAL_ENTITY:
+                    cls = GLOBAL_ENTITY[name]['cls']
+                elif eid in ent_name:
+                    cls = classify(eid)
+                else:
+                    c['unk'] += v; continue
+                if cls == 'unk':
+                    c['unk'] += v; continue
+                oc = owner_country(eid) if eid in ent_name else (GLOBAL_ENTITY.get(name, {}).get('country'))
+                if name in DISPERSED: dom = True
+                elif not oc: c['unk'] += v; continue
+                else: dom = (oc == host)
+                qk = ('pub_' if cls == 'pub' else 'priv_') + ('dom' if dom else 'for')
+                c[qk] += v
+                c.setdefault('_owners', {}).setdefault(qk, defaultdict(float))[name or eid] += v
+                if not dom and oc:
+                    c.setdefault('_foreign', defaultdict(float))
+                    c['_foreign'][oc] += v
+        added_n += 1; added_mtpa += val
+    print(f'GCMT small-mine extension: added {added_n} mines, {added_mtpa:,.0f} Mtpa', flush=True)
+
 # ---------- China mines supplement from GCMT map data -------------------------
 covered_mine_countries = {c for c, v in mines.items()
                           if sum(v[k] for k in ('pub_dom', 'pub_for', 'priv_dom', 'priv_for', 'unk')) > 0}

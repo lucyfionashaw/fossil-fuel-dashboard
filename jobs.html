@@ -159,6 +159,41 @@
         <div class="chart-container-tall"><canvas id="chartProductivity"></canvas></div>
     </div>
 
+    <!-- Mine-level productivity (GEM bottom-up) -->
+    <div class="section" id="gem-productivity">
+        <h2>Mine-Level Productivity: A Bottom-Up Check from 3,000+ Individual Mines</h2>
+        <p class="section-subtitle">
+            GEM's Global Coal Mine Tracker reports the workforce of each large mine, allowing a bottom-up
+            productivity calculation: national mine output divided by the people who dig it. The right-hand chart
+            shows why the gaps are so large &mdash; productivity tracks how much of a country's coal is surface-mined.
+        </p>
+        <div class="chart-row">
+            <div>
+                <h3>Tonnes per worker per year</h3>
+                <div class="chart-container-tall"><canvas id="chartGemProductivity"></canvas></div>
+            </div>
+            <div>
+                <h3>The driver: surface mining share vs productivity</h3>
+                <div class="chart-container-tall"><canvas id="chartGemProdScatter"></canvas></div>
+            </div>
+        </div>
+        <div class="info-callout">
+            <strong>The headline contrast:</strong> a US or Australian coal worker moves 10,000&ndash;12,000 tonnes a year;
+            a Chinese or Indian worker 2,500&ndash;4,100; a Polish, Ukrainian or Vietnamese deep-mine worker under 1,100.
+            China alone employs ~1.5 million of the world's ~2.5 million tracked coal miners &mdash; 75% of its output
+            comes from underground mines, versus 42% in the US and 11% in Australia. Poland's 81,000 miners produce
+            84 Mt; the same output would take ~7,000 workers at Australian productivity &mdash; the arithmetic at the
+            heart of every just-transition question.
+        </div>
+        <p class="methodology" style="margin-top:0.6rem">
+            <strong>CALC</strong> from GEM Global Coal Mine Tracker (May 2026): sum of reported mine-level workforce vs
+            production for operating mines, countries shown where workforce is reported for &ge;60% of tracked output
+            (typically 97&ndash;100%). Workforce figures are point-in-time headcounts of variable vintage and may include
+            contractors inconsistently; small untracked mines (~20% of China's output) are excluded.
+            <a class="source-tag" href="https://globalenergymonitor.org/projects/global-coal-mine-tracker/" target="_blank">GEM GCMT</a>
+        </p>
+    </div>
+
     <!-- Just Transition -->
     <div class="section">
         <h2>The Just Transition Question</h2>
@@ -822,6 +857,88 @@ function showTab(tab) {
         }
     });
 }
+// ==========================================
+//  GEM MINE-LEVEL PRODUCTIVITY (CALC, GCMT May 2026)
+//  workforce & production summed over operating mines reporting both
+// ==========================================
+const GEM_PRODUCTIVITY = [
+    { country: "United States", workers: 36762, output: 426.8, tpw: 11611, surface: 58 },
+    { country: "Australia", workers: 52523, output: 537.3, tpw: 10229, surface: 89 },
+    { country: "Germany", workers: 11114, output: 97.2, tpw: 8745, surface: 100 },
+    { country: "Mongolia", workers: 12716, output: 90.2, tpw: 7097, surface: 100 },
+    { country: "Laos", workers: 3298, output: 22.5, tpw: 6822, surface: 100 },
+    { country: "Philippines", workers: 2391, output: 16.0, tpw: 6692, surface: 100 },
+    { country: "Canada", workers: 6920, output: 45.6, tpw: 6591, surface: 100 },
+    { country: "South Africa", workers: 39944, output: 248.2, tpw: 6214, surface: 77 },
+    { country: "Czech Republic", workers: 4055, output: 22.2, tpw: 5470, surface: 100 },
+    { country: "Kazakhstan", workers: 19976, output: 102.0, tpw: 5107, surface: 93 },
+    { country: "Indonesia", workers: 156529, output: 717.7, tpw: 4585, surface: 99 },
+    { country: "India", workers: 255159, output: 1041.6, tpw: 4082, surface: 97 },
+    { country: "Russia", workers: 116119, output: 446.4, tpw: 3844, surface: 77 },
+    { country: "Bulgaria", workers: 4207, output: 15.2, tpw: 3611, surface: 100 },
+    { country: "Colombia", workers: 13548, output: 44.3, tpw: 3270, surface: 99 },
+    { country: "Serbia", workers: 11600, output: 35.5, tpw: 3062, surface: 98 },
+    { country: "Romania", workers: 5945, output: 16.8, tpw: 2829, surface: 98 },
+    { country: "Türkiye", workers: 11500, output: 30.6, tpw: 2658, surface: 91 },
+    { country: "China", workers: 1489026, output: 3720.3, tpw: 2498, surface: 25 },
+    { country: "Poland", workers: 80997, output: 84.0, tpw: 1037, surface: 52 },
+    { country: "Ukraine", workers: 17027, output: 16.3, tpw: 959, surface: 0 },
+    { country: "Vietnam", workers: 60481, output: 46.5, tpw: 768, surface: 43 },
+];
+
+function gemProdColor(c) {
+    return (typeof getCountryColor === 'function' && getCountryColor(c)) || '#5a5a5a';
+}
+
+new Chart(document.getElementById('chartGemProductivity'), {
+    type: 'bar',
+    data: {
+        labels: GEM_PRODUCTIVITY.map(d => d.country),
+        datasets: [{
+            label: 'Tonnes per worker per year',
+            data: GEM_PRODUCTIVITY.map(d => d.tpw),
+            backgroundColor: GEM_PRODUCTIVITY.map(d => gemProdColor(d.country)),
+        }],
+    },
+    options: {
+        indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+        scales: { x: { ticks: { callback: v => v.toLocaleString() } } },
+        plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => {
+                const d = GEM_PRODUCTIVITY[ctx.dataIndex];
+                return [d.tpw.toLocaleString() + ' t/worker', d.workers.toLocaleString() + ' workers · ' +
+                        d.output.toLocaleString() + ' Mtpa', d.surface + '% surface-mined'];
+            } } },
+        },
+    },
+});
+
+new Chart(document.getElementById('chartGemProdScatter'), {
+    type: 'bubble',
+    data: {
+        datasets: GEM_PRODUCTIVITY.map(d => ({
+            label: d.country,
+            data: [{ x: d.surface, y: d.tpw, r: Math.max(4, Math.sqrt(d.output) / 2) }],
+            backgroundColor: gemProdColor(d.country) + 'B3',
+            borderColor: gemProdColor(d.country),
+        })),
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        scales: {
+            x: { title: { display: true, text: '% of output from surface mines' }, min: -5, max: 105 },
+            y: { title: { display: true, text: 'tonnes per worker per year' }, ticks: { callback: v => v.toLocaleString() } },
+        },
+        plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: ctx => {
+                const d = GEM_PRODUCTIVITY.find(g => g.country === ctx.dataset.label);
+                return d.country + ': ' + d.tpw.toLocaleString() + ' t/worker · ' + d.surface + '% surface · ' + d.output.toLocaleString() + ' Mtpa';
+            } } },
+        },
+    },
+});
 </script>
 
 <script src="nav.js"></script>
