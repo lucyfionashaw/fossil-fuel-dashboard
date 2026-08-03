@@ -397,6 +397,7 @@ def classify_cn(name):
     if any(k in n for k in CHINA_PRIVATE_KW): return 'priv'
     if any(k in n for k in CHINA_STATE_KW): return 'pub'
     if name in CHINA_RESEARCHED: return CHINA_RESEARCHED[name]
+    if name in GLOBAL_ENTITY: return GLOBAL_ENTITY[name]['cls']
     return None  # unmatched
 
 china = defaultdict(float)
@@ -476,6 +477,10 @@ data = {
                   'Global Coal Plant Tracker (Jan 2026); Global Coal Mine Tracker (May 2026)',
         'china_mines_estimated': True,
         'mine_gaps_mtpa': gaps,
+        # official production totals (Mt, 2024) for tracker-coverage disclosure;
+        # GEM's mine tracker only includes large mines (~>=1 Mtpa)
+        'production_ref': {'China': 4760, 'India': 1000, 'World': 9000},
+        'production_ref_note': 'China: NBS 2024; India: Ministry of Coal FY2024-25; World: ~IEA estimate 2024',
     },
 }
 with open(OUT, 'w', encoding='utf-8') as f:

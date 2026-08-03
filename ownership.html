@@ -202,9 +202,9 @@
                 <li><strong>Domestic vs foreign:</strong> owner's headquarters country (falling back to registration country) compared with the asset's host country. Dispersed shareholdings ("small shareholders", "natural persons") are treated as private-domestic. Tax-haven registrations are corrected where the operating HQ is known (e.g. China Hongqiao).</li>
                 <li><strong>Minority state stakes:</strong> the 50% threshold means partly-state companies count as private — e.g. JERA (~27% Japanese state via TEPCO), ERG (40% Kazakh state), TAURON/ORLEN (~30&ndash;50% Polish state). US electric co-operatives (member-owned) count as private.</li>
                 <li><strong>Chinese coal mines — classified from GCMT owner registers plus per-company research:</strong> GEM's ownership tracker contains almost no Chinese mines (its Chinese entity research stopped in early 2023), but the Global Coal Mine Tracker lists each Chinese mine's owners with percentage stakes. We parse those registers (~1,230 mines, ~3,800 Mtpa) and classify each owner in two steps: (1) curated lists of ~90 recognisable state groups and ~30 known private groups; (2) for the ~270 remaining owner entities holding &ge;1 Mtpa — mostly anonymous-sounding investment vehicles — each company was individually researched using GEM wiki ownership trees, Chinese corporate-registry mirrors, listed-company and bond disclosures, and the mine safety administration's official private-enterprise mine roster. The per-company verdicts with evidence and source links are published in <a class="source-tag" href="https://github.com/lucyfionashaw/fossil-fuel-dashboard/blob/main/tools/china_owner_research.json" target="_blank">china_owner_research.json</a>. Notably, that researched tail turned out to be mostly <em>private</em> (Ordos/Shanxi coal-boss vehicles tracing to named individuals), not state. Stock-market float on listed SOE arms (HKSCC nominees, "others") is folded into the controlling owner, consistent with the control-based treatment of listed companies elsewhere on this page. Result: ~81% of classified Chinese mine output is state-owned, ~19% private; ~5% of output remains unknown.</li>
-                <li><strong>Global per-owner verification:</strong> every owner holding &ge;1 GW of plants or &ge;1.5 Mtpa of mines worldwide (639 entities — 83% of world plant capacity, 92% of non-China mine output), plus all Australian owners, has been individually verified against gem.wiki, corporate disclosures and public records. Verdicts with evidence and sources are published in <a class="source-tag" href="https://github.com/lucyfionashaw/fossil-fuel-dashboard/blob/main/tools/global_owner_research.json" target="_blank">global_owner_research.json</a>. This pass corrected 78 classifications — including nationality fixes for haven registrations (Yancoal Australia &rarr; China; DTEK &rarr; Ukraine; Vedanta &rarr; India; SUEK's Cyprus vehicles &rarr; Russia) and stale or wrong state/private calls (CITIC vehicles, Lubelski Węgiel Bogdanka and TAURON &rarr; state; Xinjiang Tianfu &rarr; state) — and 27 <em>asset-level</em> corrections where GEM recorded a mining contractor or custodian bank as the owner: Kogan Creek and Meandu are actually owned by Queensland government utilities CS Energy and Stanwell (GEM listed the contractors NRW/Golding and PT BUMA), Jax belongs to QCoal not its contractor Thiess, four South African mines belong to Menar not their Jersey trustee, and the "Government of Afghanistan" turned out to be a name-collision with a North Korean state mine. Verification of the remaining small owners (the last ~17% of plant capacity and ~8% of mine output) is being extended across the full databases.</li>
+                <li><strong>Global per-owner verification (full sweep):</strong> every named owner in both databases — 2,469 entities worldwide, from China Energy Investment down to single-mine county vehicles — has been individually verified against gem.wiki ownership trees, corporate disclosures, registries and public records. Verdicts with evidence and source links are published in <a class="source-tag" href="https://github.com/lucyfionashaw/fossil-fuel-dashboard/blob/main/tools/global_owner_research.json" target="_blank">global_owner_research.json</a> (909 state, 1,411 private, 149 unresolved-unknown). The sweep corrected 526 classifications against the raw GEM-derived data — nationality fixes for haven registrations (Yancoal Australia &rarr; China; DTEK &rarr; Ukraine; Vedanta &rarr; India; SUEK's Cyprus vehicles &rarr; Russia; Salim's BVI vehicles &rarr; Indonesia) and state/private fixes (CITIC and SPIC financial vehicles, Chinese bad-debt asset managers, German Stadtwerke, Polska Bogdanka, TAURON and ORLEN &rarr; state) — plus 50 <em>asset-level</em> corrections where GEM recorded a mining contractor or custodian bank as the owner: Kogan Creek and Meandu are actually owned by Queensland government utilities CS Energy and Stanwell (GEM listed the contractors NRW/Golding and PT BUMA), Jax belongs to QCoal not its contractor Thiess, four South African mines belong to Menar not their Jersey trustee, and a "Government of Afghanistan" attribution turned out to be a name-collision with a North Korean state mine.</li>
                 <li><strong>Unknown owners</strong> (~3% of plant capacity, ~4% of mine output) are excluded from the matrix; the coverage note under each chart reports the classified share.</li>
-                <li><strong>Coverage:</strong> plants: 6,464 operating units, 2,182 GW (matches world total). Mines: GEM's ownership sheet covers ~4,100 Mtpa outside China + ~3,800 Mtpa China supplement &asymp; 7,900 Mtpa of ~9,000 Mt world production; small mines and Mexico (~10 Mtpa) are not covered.</li>
+                <li><strong>Coverage:</strong> plants: 6,464 operating units, 2,182 GW (matches world total &mdash; the plant tracker is effectively complete for units &ge;30 MW). Mines: GEM's Global Coal Mine Tracker only includes <em>large</em> mines (roughly &ge;1 Mtpa), so tracked output is ~7,990 Mtpa of ~9,000 Mt world production (~88%). The gap is thousands of small mines with no ownership data in any database: China is tracked at ~3,800 Mtpa vs ~4,760 Mt NBS output (~80%), India at ~780 vs ~1,000 Mt. These untracked small mines are overwhelmingly domestically owned; their omission mainly affects absolute tonnages, not the domestic/foreign split, though it may modestly affect the state/private split in China and India where small mines skew private. Mexico (~10 Mtpa) is tracked but has no ownership data.</li>
                 <li><strong>Foreign-owner lists</strong> under each chart aggregate each country's top-5 foreign owner countries, so region/world lists are approximate.</li>
             </ul>
         </div>
@@ -406,12 +406,20 @@ function renderForeign(elId, q, kind, geo) {
         entries.map(e => e[0] + ' (' + fmtVal(e[1], kind) + ')').join(' · ');
 }
 
-function renderCoverage(elId, q, kind) {
+function renderCoverage(elId, q, kind, geo) {
     const T = q.pub_dom + q.pub_for + q.priv_dom + q.priv_for;
     const el = document.getElementById(elId);
     if (T <= 0) { el.innerHTML = ''; return; }
     const covered = 100 * T / (T + q.unk);
-    let note = 'Ownership classified for ' + covered.toFixed(1) + '% of ' + (kind === 'mines' ? 'output' : 'capacity') + '; the rest has unknown owners and is excluded.';
+    let note = 'Ownership classified for ' + covered.toFixed(1) + '% of tracked ' + (kind === 'mines' ? 'output' : 'capacity') + '; the rest has unknown owners and is excluded.';
+    if (kind === 'mines') {
+        const ref = (OWNERSHIP_DATA.meta.production_ref || {})[geo];
+        if (ref) {
+            note += ' Note: GEM\'s mine tracker covers large mines only — the ' + fmtVal(T + q.unk, kind) + ' tracked here is ~' +
+                (100 * (T + q.unk) / ref).toFixed(0) + '% of ' + geo + '\'s total production (~' + ref.toLocaleString() +
+                ' Mt); the remainder is small untracked mines with no ownership data.';
+        }
+    }
     el.innerHTML = note;
 }
 
@@ -449,7 +457,7 @@ function update(geo) {
         renderMekko('mekko' + cap, q, kind);
         renderTable('table' + cap, q, kind);
         renderForeign('foreign' + cap, q, kind, geo);
-        renderCoverage('cov' + cap, q, kind);
+        renderCoverage('cov' + cap, q, kind, geo);
     }
 }
 

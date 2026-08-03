@@ -3,19 +3,19 @@
 const OWNERSHIP_DATA = {
  "plants": {
   "China": {
-   "pub_dom": 1003181.06,
+   "pub_dom": 1030211.51,
    "pub_for": 2592.02,
-   "priv_dom": 156317.44,
-   "priv_for": 15711.43,
-   "unk": 50503.89,
+   "priv_dom": 131679.51,
+   "priv_for": 15694.28,
+   "unk": 48128.53,
    "foreign_from": [
     [
      "Hong Kong",
-     5497.0
+     6493.7
     ],
     [
      "Taiwan",
-     4848.9
+     5711.3
     ],
     [
      "France",
@@ -26,11 +26,65 @@ const OWNERSHIP_DATA = {
      1281.2
     ],
     [
-     "Malaysia",
-     980.0
+     "Singapore",
+     998.8
     ]
    ],
    "owners": {
+    "pub_dom": [
+     [
+      "Huaneng Power International",
+      76253.5
+     ],
+     [
+      "China Energy Investment",
+      54283.6
+     ],
+     [
+      "China Shenhua Energy",
+      52255.3
+     ],
+     [
+      "GD POWER Development",
+      41583.6
+     ],
+     [
+      "China Resources Power Holdings",
+      41209.5
+     ],
+     [
+      "China Huadian",
+      39165.4
+     ],
+     [
+      "Datang International Power Generation",
+      38662.4
+     ],
+     [
+      "China Datang",
+      37717.6
+     ],
+     [
+      "Huadian Power International",
+      37661.3
+     ],
+     [
+      "Zhejiang Zheneng Electric Power",
+      32470.0
+     ],
+     [
+      "State Power Investment",
+      29483.1
+     ],
+     [
+      "China Huaneng Group",
+      24482.0
+     ],
+     [
+      "(others)",
+      524984.1
+     ]
+    ],
     "priv_dom": [
      [
       "China Hongqiao Group",
@@ -82,61 +136,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      114954.6
-     ]
-    ],
-    "pub_dom": [
-     [
-      "Huaneng Power International",
-      76253.5
-     ],
-     [
-      "China Energy Investment",
-      54463.6
-     ],
-     [
-      "China Shenhua Energy",
-      52255.3
-     ],
-     [
-      "GD POWER Development",
-      41583.6
-     ],
-     [
-      "China Resources Power Holdings",
-      41243.9
-     ],
-     [
-      "China Huadian",
-      39165.4
-     ],
-     [
-      "Datang International Power Generation",
-      38692.4
-     ],
-     [
-      "China Datang",
-      37717.6
-     ],
-     [
-      "Huadian Power International",
-      37661.3
-     ],
-     [
-      "Zhejiang Zheneng Electric Power",
-      32470.0
-     ],
-     [
-      "State Power Investment",
-      29483.1
-     ],
-     [
-      "China Huaneng Group",
-      24482.0
-     ],
-     [
-      "(others)",
-      497709.3
+      90316.7
      ]
     ],
     "pub_for": [
@@ -156,7 +156,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "Hong Kong Exchanges and Clearing",
-      1448.8
+      1394.7
      ],
      [
       "CLP and WAN (Tianjin) Investment Partnership",
@@ -171,10 +171,6 @@ const OWNERSHIP_DATA = {
       980.0
      ],
      [
-      "Fengsheng Power (Group) Investment",
-      666.4
-     ],
-     [
       "Electric Power Development",
       602.7
      ],
@@ -187,10 +183,6 @@ const OWNERSHIP_DATA = {
       562.5
      ],
      [
-      "Dongguan Nine Dragons Paper Industries",
-      560.0
-     ],
-     [
       "CKCI INVESTMENTS",
       540.0
      ],
@@ -199,17 +191,25 @@ const OWNERSHIP_DATA = {
       528.2
      ],
      [
+      "Formosa Investment (Cayman)",
+      450.0
+     ],
+     [
+      "Dispersed public shareholders holding through HKSCC Nominees",
+      300.0
+     ],
+     [
       "(others)",
-      2087.0
+      2600.2
      ]
     ]
    }
   },
   "India": {
-   "pub_dom": 154096.66,
-   "pub_for": 250.0,
-   "priv_dom": 86273.56,
-   "priv_for": 6667.59,
+   "pub_dom": 155228.9,
+   "pub_for": 1182.43,
+   "priv_dom": 85825.32,
+   "priv_for": 5051.16,
    "unk": 1164.85,
    "foreign_from": [
     [
@@ -221,16 +221,16 @@ const OWNERSHIP_DATA = {
      1260.0
     ],
     [
-     "Isle of Man",
-     714.0
-    ],
-    [
      "Hong Kong",
      660.0
     ],
     [
      "Canada",
      660.0
+    ],
+    [
+     "Malaysia",
+     374.4
     ]
    ],
    "owners": {
@@ -285,7 +285,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      25598.8
+      25150.5
      ]
     ],
     "priv_for": [
@@ -298,15 +298,7 @@ const OWNERSHIP_DATA = {
       1260.0
      ],
      [
-      "OPG Power Ventures",
-      714.0
-     ],
-     [
       "CLP Holdings",
-      660.0
-     ],
-     [
-      "Province of Quebec",
       660.0
      ],
      [
@@ -314,12 +306,12 @@ const OWNERSHIP_DATA = {
       374.4
      ],
      [
-      "Claymore Investments (Mauritius)",
-      272.4
-     ],
-     [
       "ArcelorMittal",
       36.0
+     ],
+     [
+      "Shree Renuka Sugars",
+      30.0
      ],
      [
       "Nippon Steel",
@@ -389,10 +381,18 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      22197.9
+      23330.1
      ]
     ],
     "pub_for": [
+     [
+      "Province of Quebec",
+      660.0
+     ],
+     [
+      "Claymore Investments (Mauritius)",
+      272.4
+     ],
      [
       "Abu Dhabi National Energy Company",
       250.0
@@ -401,19 +401,19 @@ const OWNERSHIP_DATA = {
    }
   },
   "United States": {
-   "pub_dom": 27626.94,
-   "pub_for": 969.54,
-   "priv_dom": 142309.91,
-   "priv_for": 5722.71,
-   "unk": 7339.4,
+   "pub_dom": 27795.06,
+   "pub_for": 1000.27,
+   "priv_dom": 142074.81,
+   "priv_for": 5880.68,
+   "unk": 7217.68,
    "foreign_from": [
     [
      "Canada",
-     3062.5
+     3251.2
     ],
     [
      "United Kingdom",
-     2629.5
+     2600.0
     ],
     [
      "Singapore",
@@ -422,6 +422,10 @@ const OWNERSHIP_DATA = {
     [
      "Australia",
      30.7
+    ],
+    [
+     "Switzerland",
+     29.5
     ]
    ],
    "owners": {
@@ -447,12 +451,12 @@ const OWNERSHIP_DATA = {
       486.0
      ],
      [
-      "Barrick Mining",
-      148.8
+      "Stronghold Digital Mining",
+      188.7
      ],
      [
-      "Ontario Teachers Pension Plan",
-      30.7
+      "Barrick Mining",
+      148.8
      ],
      [
       "Macquarie Asset Management",
@@ -514,7 +518,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      58172.1
+      57937.0
      ]
     ],
     "pub_dom": [
@@ -544,7 +548,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "Lower Colorado River Authority",
-      1185.9
+      1075.0
      ],
      [
       "Orlando Utilities Commission",
@@ -568,13 +572,17 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      6061.5
+      6340.5
      ]
     ],
     "pub_for": [
      [
       "GIC",
       969.5
+     ],
+     [
+      "Ontario Teachers Pension Plan",
+      30.7
      ]
     ]
    }
@@ -595,25 +603,11 @@ const OWNERSHIP_DATA = {
    }
   },
   "Russia": {
-   "pub_dom": 14019.58,
+   "pub_dom": 14322.58,
    "pub_for": 0.0,
-   "priv_dom": 20879.12,
-   "priv_for": 797.66,
+   "priv_dom": 21373.78,
+   "priv_for": 0.0,
    "unk": 1496.09,
-   "foreign_from": [
-    [
-     "United Kingdom",
-     600.0
-    ],
-    [
-     "Austria",
-     116.0
-    ],
-    [
-     "Bahamas",
-     81.7
-    ]
-   ],
    "owners": {
     "priv_dom": [
      [
@@ -633,6 +627,10 @@ const OWNERSHIP_DATA = {
       888.6
      ],
      [
+      "EVRAZ",
+      600.0
+     ],
+     [
       "Territorial Generating Company No 14",
       581.2
      ],
@@ -641,12 +639,12 @@ const OWNERSHIP_DATA = {
       554.0
      ],
      [
-      "Territorial Generating Company No 1",
-      153.0
+      "Zinner Privatstiftung",
+      116.0
      ],
      [
-      "Territorial Generating Company No 2",
-      150.0
+      "Sual Partners",
+      81.7
      ],
      [
       "Stroitekhproekt",
@@ -683,6 +681,14 @@ const OWNERSHIP_DATA = {
       410.0
      ],
      [
+      "Territorial Generating Company No 1",
+      153.0
+     ],
+     [
+      "Territorial Generating Company No 2",
+      150.0
+     ],
+     [
       "Rosatom",
       150.0
      ],
@@ -698,33 +704,19 @@ const OWNERSHIP_DATA = {
       "Rosatom Nedra",
       0.0
      ]
-    ],
-    "priv_for": [
-     [
-      "EVRAZ",
-      600.0
-     ],
-     [
-      "Zinner Privatstiftung",
-      116.0
-     ],
-     [
-      "Sual Partners",
-      81.7
-     ]
     ]
    }
   },
   "Indonesia": {
-   "pub_dom": 20313.34,
-   "pub_for": 4265.02,
-   "priv_dom": 10144.27,
-   "priv_for": 22836.42,
+   "pub_dom": 20475.18,
+   "pub_for": 6815.9,
+   "priv_dom": 9941.65,
+   "priv_for": 20326.32,
    "unk": 1098.91,
    "foreign_from": [
     [
      "China",
-     14996.5
+     15342.3
     ],
     [
      "Japan",
@@ -732,15 +724,15 @@ const OWNERSHIP_DATA = {
     ],
     [
      "Thailand",
-     970.5
+     1025.5
     ],
     [
      "South Korea",
      822.4
     ],
     [
-     "Hong Kong",
-     725.0
+     "Australia",
+     708.0
     ]
    ],
    "owners": {
@@ -752,6 +744,10 @@ const OWNERSHIP_DATA = {
      [
       "PT Bukit Asam",
       725.5
+     ],
+     [
+      "PT Pembangunan Perumahan (Persero)",
+      151.6
      ],
      [
       "PT Semen Indonesia (Persero)",
@@ -768,6 +764,10 @@ const OWNERSHIP_DATA = {
      [
       "PT Aneka Tambang",
       60.0
+     ],
+     [
+      "PT Ketenagalistrikan Kalimantan Timur",
+      10.2
      ]
     ],
     "pub_for": [
@@ -780,6 +780,14 @@ const OWNERSHIP_DATA = {
       939.0
      ],
      [
+      "Xiamen Xiangyu Group",
+      938.4
+     ],
+     [
+      "China Datang Overseas Investment",
+      729.0
+     ],
+     [
       "Korea Electric Power",
       505.6
      ],
@@ -788,8 +796,16 @@ const OWNERSHIP_DATA = {
       319.0
      ],
      [
+      "Guangdong Guangxin Holdings Group",
+      300.0
+     ],
+     [
       "SDIC Power Holdings",
       264.0
+     ],
+     [
+      "Ras Laffan Operating Company",
+      212.7
      ],
      [
       "Jinchuan Group",
@@ -798,6 +814,14 @@ const OWNERSHIP_DATA = {
      [
       "Power Construction Corporation of China",
       140.0
+     ],
+     [
+      "Metallurgical Corporation of China",
+      125.0
+     ],
+     [
+      "(others)",
+      245.8
      ]
     ],
     "priv_for": [
@@ -822,10 +846,6 @@ const OWNERSHIP_DATA = {
       945.6
      ],
      [
-      "Xiamen Xiangyu Group",
-      938.4
-     ],
-     [
       "RATCH Group",
       930.5
      ],
@@ -838,10 +858,6 @@ const OWNERSHIP_DATA = {
       745.8
      ],
      [
-      "China Datang Overseas Investment",
-      729.0
-     ],
-     [
       "Zhejiang Huayou Holding Group",
       687.2
      ],
@@ -850,8 +866,16 @@ const OWNERSHIP_DATA = {
       660.0
      ],
      [
+      "Electric Power Development",
+      646.0
+     ],
+     [
+      "ITOCHU",
+      608.0
+     ],
+     [
       "(others)",
-      7551.4
+      5454.7
      ]
     ],
     "priv_dom": [
@@ -905,7 +929,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      2129.3
+      1926.7
      ]
     ]
    }
@@ -982,17 +1006,21 @@ const OWNERSHIP_DATA = {
   "Chile": {
    "pub_dom": 0.0,
    "pub_for": 0.0,
-   "priv_dom": 2009.0,
-   "priv_for": 1016.79,
-   "unk": 91.21,
+   "priv_dom": 1654.0,
+   "priv_for": 1437.79,
+   "unk": 25.21,
    "foreign_from": [
     [
      "United States",
      862.8
     ],
     [
-     "Hong Kong",
-     154.0
+     "France",
+     355.0
+    ],
+    [
+     "South Korea",
+     220.0
     ]
    ],
    "owners": {
@@ -1002,8 +1030,16 @@ const OWNERSHIP_DATA = {
       862.8
      ],
      [
+      "ENGIE Energ\u00eda Chile",
+      355.0
+     ],
+     [
       "DL Holdings",
       154.0
+     ],
+     [
+      "Daelim",
+      66.0
      ]
     ],
     "priv_dom": [
@@ -1014,10 +1050,6 @@ const OWNERSHIP_DATA = {
      [
       "Quintero Energ\u00eda",
       544.0
-     ],
-     [
-      "ENGIE Energ\u00eda Chile",
-      355.0
      ],
      [
       "Colbun",
@@ -1151,10 +1183,10 @@ const OWNERSHIP_DATA = {
    }
   },
   "Germany": {
-   "pub_dom": 9137.65,
-   "pub_for": 0.0,
-   "priv_dom": 7538.68,
-   "priv_for": 7941.4,
+   "pub_dom": 9505.6,
+   "pub_for": 387.1,
+   "priv_dom": 7110.73,
+   "priv_for": 7614.3,
    "unk": 3705.4,
    "foreign_from": [
     [
@@ -1174,8 +1206,8 @@ const OWNERSHIP_DATA = {
      387.1
     ],
     [
-     "Luxembourg",
-     60.0
+     "Australia",
+     120.0
     ]
    ],
    "owners": {
@@ -1201,8 +1233,8 @@ const OWNERSHIP_DATA = {
       830.0
      ],
      [
-      "EVN",
-      387.1
+      "Currenta Gesch\u00e4ftsf\u00fchrungs",
+      60.0
      ],
      [
       "Currenta Group Holdings",
@@ -1235,6 +1267,10 @@ const OWNERSHIP_DATA = {
       494.7
      ],
      [
+      "Stadtwerke K\u00f6ln",
+      274.4
+     ],
+     [
       "enercity",
       254.1
      ],
@@ -1243,30 +1279,12 @@ const OWNERSHIP_DATA = {
       144.0
      ],
      [
-      "Stadtwerke Flensburg",
-      31.0
-     ]
-    ],
-    "priv_dom": [
-     [
-      "RWE",
-      7064.8
-     ],
-     [
-      "Stadtwerke K\u00f6ln",
-      274.4
-     ],
-     [
-      "Currenta Gesch\u00e4ftsf\u00fchrungs",
-      60.0
-     ],
-     [
-      "Porsche Automobil Holding",
-      45.9
-     ],
-     [
       "Kasseler Verkehrs- und Versorgungs-",
       38.0
+     ],
+     [
+      "Stadtwerke Flensburg",
+      31.0
      ],
      [
       "Stadtwerke Offenbach Holding",
@@ -1275,18 +1293,34 @@ const OWNERSHIP_DATA = {
      [
       "Stadtwerke Saarbr\u00fccken",
       26.5
+     ]
+    ],
+    "priv_dom": [
+     [
+      "RWE",
+      7064.8
+     ],
+     [
+      "Porsche Automobil Holding",
+      45.9
      ],
      [
       "natural person(s)",
       0.0
      ]
+    ],
+    "pub_for": [
+     [
+      "EVN",
+      387.1
+     ]
     ]
    }
   },
   "Poland": {
-   "pub_dom": 24392.45,
+   "pub_dom": 25088.0,
    "pub_for": 139.0,
-   "priv_dom": 1251.05,
+   "priv_dom": 555.5,
    "priv_for": 1356.0,
    "unk": 123.5,
    "foreign_from": [
@@ -1332,6 +1366,18 @@ const OWNERSHIP_DATA = {
      [
       "ORLEN",
       1598.5
+     ],
+     [
+      "Energa",
+      340.6
+     ],
+     [
+      "Zesp\u00f3\u0142 Elektrociep\u0142owni Wroc\u0142awskich Kogeneracja",
+      263.0
+     ],
+     [
+      "Grupa Azoty",
+      92.0
      ]
     ],
     "priv_for": [
@@ -1362,18 +1408,6 @@ const OWNERSHIP_DATA = {
       474.0
      ],
      [
-      "Energa",
-      340.6
-     ],
-     [
-      "Zesp\u00f3\u0142 Elektrociep\u0142owni Wroc\u0142awskich Kogeneracja",
-      263.0
-     ],
-     [
-      "Grupa Azoty",
-      92.0
-     ],
-     [
       "Elektrocieplownia Bedzin",
       81.5
      ]
@@ -1388,10 +1422,10 @@ const OWNERSHIP_DATA = {
   },
   "Vietnam": {
    "pub_dom": 18357.0,
-   "pub_for": 1737.33,
+   "pub_for": 1972.93,
    "priv_dom": 382.5,
-   "priv_for": 6447.11,
-   "unk": 45.06,
+   "priv_for": 6256.51,
+   "unk": 0.06,
    "foreign_from": [
     [
      "Malaysia",
@@ -1449,10 +1483,6 @@ const OWNERSHIP_DATA = {
       372.0
      ],
      [
-      "China Investment",
-      235.6
-     ],
-     [
       "China Steel",
       150.0
      ],
@@ -1465,8 +1495,12 @@ const OWNERSHIP_DATA = {
       150.0
      ],
      [
+      "Tohoku Electric Power",
+      132.0
+     ],
+     [
       "(others)",
-      214.4
+      127.4
      ]
     ],
     "pub_for": [
@@ -1481,6 +1515,10 @@ const OWNERSHIP_DATA = {
      [
       "Electricity Generating Authority of Thailand",
       477.3
+     ],
+     [
+      "China Investment",
+      235.6
      ]
     ],
     "pub_dom": [
@@ -1667,11 +1705,11 @@ const OWNERSHIP_DATA = {
    }
   },
   "Thailand": {
-   "pub_dom": 2455.0,
+   "pub_dom": 3567.94,
    "pub_for": 0.0,
-   "priv_dom": 2810.35,
+   "priv_dom": 2216.23,
    "priv_for": 0.0,
-   "unk": 536.62,
+   "unk": 17.8,
    "owners": {
     "priv_dom": [
      [
@@ -1681,10 +1719,6 @@ const OWNERSHIP_DATA = {
      [
       "Electricity Generating",
       717.0
-     ],
-     [
-      "Global Power Synergy",
-      594.1
      ],
      [
       "WHA Corporation",
@@ -1719,6 +1753,14 @@ const OWNERSHIP_DATA = {
      [
       "Electricity Generating Authority of Thailand",
       2455.0
+     ],
+     [
+      "Global Power Synergy",
+      594.1
+     ],
+     [
+      "GPSC Holding (Thailand)",
+      518.8
      ]
     ]
    }
@@ -1726,8 +1768,8 @@ const OWNERSHIP_DATA = {
   "Australia": {
    "pub_dom": 6019.0,
    "pub_for": 293.33,
-   "priv_dom": 8349.23,
-   "priv_for": 7327.92,
+   "priv_dom": 8334.43,
+   "priv_for": 7342.72,
    "unk": 639.69,
    "foreign_from": [
     [
@@ -1740,7 +1782,7 @@ const OWNERSHIP_DATA = {
     ],
     [
      "Japan",
-     728.6
+     743.4
     ],
     [
      "United States",
@@ -1788,6 +1830,10 @@ const OWNERSHIP_DATA = {
      [
       "Ryowa II GPS",
       119.8
+     ],
+     [
+      "Japan Alumina Associates (Australia)",
+      14.8
      ]
     ],
     "priv_dom": [
@@ -1810,10 +1856,6 @@ const OWNERSHIP_DATA = {
      [
       "South32",
       127.3
-     ],
-     [
-      "Japan Alumina Associates (Australia)",
-      14.8
      ]
     ],
     "pub_dom": [
@@ -1848,9 +1890,9 @@ const OWNERSHIP_DATA = {
   },
   "T\u00fcrkiye": {
    "pub_dom": 2375.2,
-   "pub_for": 660.0,
-   "priv_dom": 15832.75,
-   "priv_for": 905.0,
+   "pub_for": 1320.0,
+   "priv_dom": 15852.75,
+   "priv_for": 225.0,
    "unk": 80.25,
    "foreign_from": [
     [
@@ -1860,10 +1902,6 @@ const OWNERSHIP_DATA = {
     [
      "Germany",
      225.0
-    ],
-    [
-     "Netherlands",
-     20.0
     ]
    ],
    "owners": {
@@ -1918,24 +1956,20 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      2552.5
+      2572.5
      ]
     ],
     "priv_for": [
      [
-      "AVIC-INTL Project Engineering",
-      660.0
-     ],
-     [
       "E.ON",
       225.0
-     ],
-     [
-      "Albayrak Holding",
-      20.0
      ]
     ],
     "pub_for": [
+     [
+      "AVIC-INTL Project Engineering",
+      660.0
+     ],
      [
       "Shanghai Electric Power",
       660.0
@@ -2092,9 +2126,9 @@ const OWNERSHIP_DATA = {
    }
   },
   "Finland": {
-   "pub_dom": 805.33,
+   "pub_dom": 823.65,
    "pub_for": 0.0,
-   "priv_dom": 57.53,
+   "priv_dom": 39.2,
    "priv_for": 0.0,
    "unk": 40.35,
    "owners": {
@@ -2120,6 +2154,10 @@ const OWNERSHIP_DATA = {
       19.5
      ],
      [
+      "Kymppivoima",
+      18.3
+     ],
+     [
       "Helen",
       14.0
      ],
@@ -2132,19 +2170,15 @@ const OWNERSHIP_DATA = {
      [
       "Stora Enso",
       39.2
-     ],
-     [
-      "Kymppivoima",
-      18.3
      ]
     ]
    }
   },
   "France": {
-   "pub_dom": 1260.0,
-   "pub_for": 0.0,
-   "priv_dom": 144.8,
-   "priv_for": 861.18,
+   "pub_dom": 1379.8,
+   "pub_for": 81.88,
+   "priv_dom": 25.0,
+   "priv_for": 779.3,
    "unk": 11.02,
    "foreign_from": [
     [
@@ -2156,20 +2190,16 @@ const OWNERSHIP_DATA = {
      132.3
     ],
     [
+     "New Caledonia (France)",
+     75.0
+    ],
+    [
      "New Caledonia",
-     81.9
+     6.9
     ]
    ],
    "owners": {
-    "priv_for": [
-     [
-      "Energetick\u00fd a pr\u016fmyslov\u00fd holding",
-      647.0
-     ],
-     [
-      "Glencore",
-      132.3
-     ],
+    "pub_for": [
      [
       "ENERCAL",
       75.0
@@ -2179,20 +2209,30 @@ const OWNERSHIP_DATA = {
       6.9
      ]
     ],
-    "priv_dom": [
-     [
-      "Societe de Financement et d'Investissement de la Province Nord",
-      119.8
-     ],
-     [
-      "ENGIE",
-      25.0
-     ]
-    ],
     "pub_dom": [
      [
       "Electricit\u00e9 de France",
       1260.0
+     ],
+     [
+      "Societe de Financement et d'Investissement de la Province Nord",
+      119.8
+     ]
+    ],
+    "priv_for": [
+     [
+      "Energetick\u00fd a pr\u016fmyslov\u00fd holding",
+      647.0
+     ],
+     [
+      "Glencore",
+      132.3
+     ]
+    ],
+    "priv_dom": [
+     [
+      "ENGIE",
+      25.0
      ]
     ]
    }
@@ -2257,9 +2297,9 @@ const OWNERSHIP_DATA = {
    }
   },
   "Slovakia": {
-   "pub_dom": 0.0,
+   "pub_dom": 66.0,
    "pub_for": 0.0,
-   "priv_dom": 66.0,
+   "priv_dom": 0.0,
    "priv_for": 208.0,
    "unk": 0.0,
    "foreign_from": [
@@ -2275,7 +2315,7 @@ const OWNERSHIP_DATA = {
       208.0
      ]
     ],
-    "priv_dom": [
+    "pub_dom": [
      [
       "MH Manazment",
       66.0
@@ -2285,9 +2325,9 @@ const OWNERSHIP_DATA = {
   },
   "Madagascar": {
    "pub_dom": 0.0,
-   "pub_for": 0.0,
+   "pub_for": 54.98,
    "priv_dom": 0.0,
-   "priv_for": 120.0,
+   "priv_for": 65.02,
    "unk": 0.0,
    "foreign_from": [
     [
@@ -2304,7 +2344,9 @@ const OWNERSHIP_DATA = {
      [
       "Sumitomo",
       65.0
-     ],
+     ]
+    ],
+    "pub_for": [
      [
       "Korea Mine Rehabilitation & Mineral Resources",
       55.0
@@ -2387,11 +2429,15 @@ const OWNERSHIP_DATA = {
   },
   "Malaysia": {
    "pub_dom": 7890.0,
-   "pub_for": 0.0,
-   "priv_dom": 4790.0,
+   "pub_for": 910.0,
+   "priv_dom": 3880.0,
    "priv_for": 600.0,
    "unk": 0.0,
    "foreign_from": [
+    [
+     "China",
+     910.0
+    ],
     [
      "Japan",
      600.0
@@ -2418,14 +2464,16 @@ const OWNERSHIP_DATA = {
       1080.0
      ]
     ],
+    "pub_for": [
+     [
+      "Jimah Teknik",
+      910.0
+     ]
+    ],
     "priv_dom": [
      [
       "Malakoff Corporation",
       3740.0
-     ],
-     [
-      "Jimah Teknik",
-      910.0
      ],
      [
       "Jimah O&M",
@@ -2452,40 +2500,44 @@ const OWNERSHIP_DATA = {
   "Bulgaria": {
    "pub_dom": 1724.58,
    "pub_for": 0.0,
-   "priv_dom": 282.5,
-   "priv_for": 1401.64,
-   "unk": 676.28,
+   "priv_dom": 1139.8,
+   "priv_for": 1149.14,
+   "unk": 71.48,
    "foreign_from": [
     [
      "United States",
-     1221.4
+     1021.4
     ],
     [
      "Belgium",
      127.7
-    ],
-    [
-     "United Kingdom",
-     52.5
     ]
    ],
    "owners": {
-    "priv_for": [
+    "priv_dom": [
      [
-      "AES",
-      690.0
+      "Stoket",
+      403.2
      ],
      [
-      "KKR & Co.",
-      331.4
+      "Toplofikacia Pleven",
+      230.0
      ],
      [
       "Ultimate Energy Investment Group",
       200.0
      ],
      [
-      "Solvay",
-      127.7
+      "Newbury Management",
+      138.6
+     ],
+     [
+      "Cowlan",
+      63.0
+     ],
+     [
+      "natural person(s)",
+      52.5
      ],
      [
       "Bingham Management",
@@ -2496,20 +2548,24 @@ const OWNERSHIP_DATA = {
       0.0
      ]
     ],
+    "priv_for": [
+     [
+      "AES",
+      690.0
+     ],
+     [
+      "KKR & Co.",
+      331.4
+     ],
+     [
+      "Solvay",
+      127.7
+     ]
+    ],
     "pub_dom": [
      [
       "Bulgarian Energy Holding",
       1724.6
-     ]
-    ],
-    "priv_dom": [
-     [
-      "Toplofikacia Pleven",
-      230.0
-     ],
-     [
-      "natural person(s)",
-      52.5
      ]
     ]
    }
@@ -2629,7 +2685,7 @@ const OWNERSHIP_DATA = {
      165.0
     ],
     [
-     "Chile",
+     "Italy",
      129.6
     ]
    ],
@@ -2702,15 +2758,15 @@ const OWNERSHIP_DATA = {
    }
   },
   "South Africa": {
-   "pub_dom": 44584.3,
+   "pub_dom": 44741.8,
    "pub_for": 0.0,
-   "priv_dom": 315.0,
-   "priv_for": 124.8,
+   "priv_dom": 210.0,
+   "priv_for": 72.3,
    "unk": 0.0,
    "foreign_from": [
     [
      "United Kingdom",
-     124.8
+     72.3
     ]
    ],
    "owners": {
@@ -2718,10 +2774,6 @@ const OWNERSHIP_DATA = {
      [
       "Mondi",
       72.3
-     ],
-     [
-      "Anergi Power Holdings",
-      52.5
      ]
     ],
     "pub_dom": [
@@ -2731,6 +2783,18 @@ const OWNERSHIP_DATA = {
      ],
      [
       "Public Investment Corporation SOC",
+      52.5
+     ],
+     [
+      "Government Employees Pension Fund (South Africa)",
+      52.5
+     ],
+     [
+      "Development Bank of Southern Africa",
+      52.5
+     ],
+     [
+      "Anergi Power Holdings",
       52.5
      ]
     ],
@@ -2748,15 +2812,7 @@ const OWNERSHIP_DATA = {
       52.5
      ],
      [
-      "Government Employees Pension Fund (South Africa)",
-      52.5
-     ],
-     [
       "Harith Holdings",
-      52.5
-     ],
-     [
-      "Development Bank of Southern Africa",
       52.5
      ]
     ]
@@ -2812,22 +2868,18 @@ const OWNERSHIP_DATA = {
   },
   "Pakistan": {
    "pub_dom": 660.0,
-   "pub_for": 2653.2,
+   "pub_for": 4303.2,
    "priv_dom": 2386.2,
-   "priv_for": 2296.8,
+   "priv_for": 646.8,
    "unk": 333.3,
    "foreign_from": [
     [
      "China",
-     4270.2
+     4303.2
     ],
     [
      "Qatar",
      646.8
-    ],
-    [
-     "United Arab Emirates",
-     33.0
     ]
    ],
    "owners": {
@@ -2885,44 +2937,44 @@ const OWNERSHIP_DATA = {
       67.1
      ]
     ],
-    "priv_for": [
-     [
-      "China Power International",
-      693.0
-     ],
-     [
-      "Jining Chengtou Holding Group",
-      660.0
-     ],
-     [
-      "Al-Mirqab Capital",
-      646.8
-     ],
-     [
-      "China National Machinery Industry",
-      264.0
-     ],
-     [
-      "CMEC TEL Power Investments",
-      33.0
-     ]
-    ],
     "pub_for": [
      [
       "Shanghai Electric Power",
       1320.0
      ],
      [
+      "China Power International",
+      693.0
+     ],
+     [
       "Power Construction Corporation of China",
       673.2
+     ],
+     [
+      "Jining Chengtou Holding Group",
+      660.0
      ],
      [
       "Huaneng Power International",
       528.0
      ],
      [
+      "China National Machinery Industry",
+      264.0
+     ],
+     [
       "China Huaneng Group",
       132.0
+     ],
+     [
+      "CMEC TEL Power Investments",
+      33.0
+     ]
+    ],
+    "priv_for": [
+     [
+      "Al-Mirqab Capital",
+      646.8
      ]
     ],
     "pub_dom": [
@@ -2974,9 +3026,9 @@ const OWNERSHIP_DATA = {
   },
   "Bangladesh": {
    "pub_dom": 3580.0,
-   "pub_for": 1260.0,
+   "pub_for": 2580.0,
    "priv_dom": 924.0,
-   "priv_for": 1320.0,
+   "priv_for": 0.0,
    "unk": 146.0,
    "foreign_from": [
     [
@@ -2991,6 +3043,14 @@ const OWNERSHIP_DATA = {
    "owners": {
     "pub_for": [
      [
+      "Norinco",
+      660.0
+     ],
+     [
+      "China General Technology (Group) Holdings",
+      660.0
+     ],
+     [
       "NTPC",
       660.0
      ],
@@ -3003,16 +3063,6 @@ const OWNERSHIP_DATA = {
      [
       "S. Alam Cold Rolled Steels",
       924.0
-     ]
-    ],
-    "priv_for": [
-     [
-      "Norinco",
-      660.0
-     ],
-     [
-      "China General Technology (Group) Holdings",
-      660.0
      ]
     ],
     "pub_dom": [
@@ -3159,22 +3209,20 @@ const OWNERSHIP_DATA = {
    }
   },
   "Slovenia": {
-   "pub_dom": 945.0,
+   "pub_dom": 1069.0,
    "pub_for": 0.0,
-   "priv_dom": 124.0,
+   "priv_dom": 0.0,
    "priv_for": 0.0,
    "unk": 0.0,
    "owners": {
-    "priv_dom": [
-     [
-      "Javni Holding Ljubljana",
-      124.0
-     ]
-    ],
     "pub_dom": [
      [
       "Holding Slovenske elektrarne",
       945.0
+     ],
+     [
+      "Javni Holding Ljubljana",
+      124.0
      ]
     ]
    }
@@ -3430,6 +3478,10 @@ const OWNERSHIP_DATA = {
       0.0
      ],
      [
+      "Ministry of Energy (Mongolia)",
+      0.0
+     ],
+     [
       "Government of Mongolia",
       0.0
      ]
@@ -3559,7 +3611,7 @@ const OWNERSHIP_DATA = {
    "unk": 0.0,
    "foreign_from": [
     [
-     "Cayman Islands",
+     "United States",
      300.0
     ]
    ],
@@ -3585,17 +3637,13 @@ const OWNERSHIP_DATA = {
   "Ukraine": {
    "pub_dom": 0.0,
    "pub_for": 3300.0,
-   "priv_dom": 180.0,
-   "priv_for": 160.0,
+   "priv_dom": 340.0,
+   "priv_for": 0.0,
    "unk": 0.0,
    "foreign_from": [
     [
      "Russia",
      3300.0
-    ],
-    [
-     "Cyprus",
-     160.0
     ]
    ],
    "owners": {
@@ -3611,14 +3659,12 @@ const OWNERSHIP_DATA = {
       180.0
      ],
      [
-      "natural person(s)",
-      0.0
-     ]
-    ],
-    "priv_for": [
-     [
       "Merve Enterprises",
       160.0
+     ],
+     [
+      "natural person(s)",
+      0.0
      ]
     ]
    }
@@ -3743,9 +3789,9 @@ const OWNERSHIP_DATA = {
   "Australia": {
    "pub_dom": 9.46,
    "pub_for": 80.55,
-   "priv_dom": 149.8,
-   "priv_for": 276.98,
-   "unk": 9.04,
+   "priv_dom": 149.55,
+   "priv_for": 277.92,
+   "unk": 8.36,
    "foreign_from": [
     [
      "Switzerland",
@@ -3820,7 +3866,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      34.8
+      35.7
      ]
     ],
     "priv_dom": [
@@ -3874,7 +3920,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      7.0
+      6.7
      ]
     ],
     "pub_for": [
@@ -3924,15 +3970,15 @@ const OWNERSHIP_DATA = {
    }
   },
   "Indonesia": {
-   "pub_dom": 42.58,
-   "pub_for": 55.5,
-   "priv_dom": 387.82,
-   "priv_for": 90.1,
-   "unk": 49.48,
+   "pub_dom": 45.27,
+   "pub_for": 55.67,
+   "priv_dom": 385.05,
+   "priv_for": 91.43,
+   "unk": 48.06,
    "foreign_from": [
     [
      "China",
-     53.8
+     54.6
     ],
     [
      "Thailand",
@@ -3944,11 +3990,11 @@ const OWNERSHIP_DATA = {
     ],
     [
      "Hong Kong",
-     10.2
+     10.1
     ],
     [
-     "Singapore",
-     9.2
+     "India",
+     10.0
     ]
    ],
    "owners": {
@@ -4003,13 +4049,29 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      100.7
+      98.0
      ]
     ],
     "pub_dom": [
      [
       "PT Bukit Asam",
       42.2
+     ],
+     [
+      "PT PLN Batubara / PLN Energi Primer Indonesia",
+      1.7
+     ],
+     [
+      "PT PLN Batubara Investment",
+      0.6
+     ],
+     [
+      "PT Timah Investasi Mineral",
+      0.2
+     ],
+     [
+      "PT Timah",
+      0.2
      ],
      [
       "PT Aneka Tambang",
@@ -4058,6 +4120,10 @@ const OWNERSHIP_DATA = {
       3.6
      ],
      [
+      "PT Duta Sarana Internusa",
+      1.4
+     ],
+     [
       "CircleOne Consulting",
       1.3
      ],
@@ -4070,12 +4136,8 @@ const OWNERSHIP_DATA = {
       1.2
      ],
      [
-      "BHP Group",
-      1.2
-     ],
-     [
       "(others)",
-      10.0
+      11.1
      ]
     ],
     "pub_for": [
@@ -4090,6 +4152,10 @@ const OWNERSHIP_DATA = {
      [
       "MEC Coal",
       1.0
+     ],
+     [
+      "CCPC (Hong Kong)",
+      0.2
      ]
     ]
    }
@@ -4097,21 +4163,13 @@ const OWNERSHIP_DATA = {
   "Russia": {
    "pub_dom": 10.33,
    "pub_for": 0.0,
-   "priv_dom": 370.37,
-   "priv_for": 5.27,
+   "priv_dom": 373.92,
+   "priv_for": 1.72,
    "unk": 30.81,
    "foreign_from": [
     [
-     "Cyprus",
-     2.8
-    ],
-    [
      "Australia",
      1.6
-    ],
-    [
-     "Virgin Islands (British)",
-     0.8
     ],
     [
      "Hong Kong",
@@ -4170,41 +4228,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      82.7
-     ]
-    ],
-    "priv_for": [
-     [
-      "Tigers Realm Coal",
-      1.6
-     ],
-     [
-      "Energo Group",
-      1.5
-     ],
-     [
-      "Fanamery Holdings",
-      0.9
-     ],
-     [
-      "Suala Holding",
-      0.4
-     ],
-     [
-      "Cyrith Holdings",
-      0.4
-     ],
-     [
-      "Bluenut Trading",
-      0.3
-     ],
-     [
-      "Birch Energy Investment",
-      0.1
-     ],
-     [
-      "LMW Shipping Services",
-      0.0
+      86.2
      ]
     ],
     "pub_dom": [
@@ -4232,14 +4256,24 @@ const OWNERSHIP_DATA = {
       "Rosatom Nedra",
       0.0
      ]
+    ],
+    "priv_for": [
+     [
+      "Tigers Realm Coal",
+      1.6
+     ],
+     [
+      "Birch Energy Investment",
+      0.1
+     ]
     ]
    }
   },
   "United States": {
-   "pub_dom": 41.99,
+   "pub_dom": 40.8,
    "pub_for": 0.0,
-   "priv_dom": 326.76,
-   "priv_for": 19.18,
+   "priv_dom": 329.77,
+   "priv_for": 17.36,
    "unk": 0.44,
    "foreign_from": [
     [
@@ -4252,14 +4286,14 @@ const OWNERSHIP_DATA = {
     ],
     [
      "Canada",
-     3.5
+     2.4
     ],
     [
      "Japan",
      1.2
     ],
     [
-     "Netherlands",
+     "Ukraine",
      0.6
     ]
    ],
@@ -4282,10 +4316,6 @@ const OWNERSHIP_DATA = {
       1.2
      ],
      [
-      "North American Construction Group",
-      1.1
-     ],
-     [
       "Metinvest",
       0.6
      ],
@@ -4294,16 +4324,8 @@ const OWNERSHIP_DATA = {
       0.5
      ],
      [
-      "Pacific Group",
-      0.5
-     ],
-     [
       "PT Delta Dunia Makmur",
       0.3
-     ],
-     [
-      "Ambre Energy",
-      0.2
      ],
      [
       "Ferroglobe",
@@ -4365,7 +4387,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      40.8
+      43.8
      ]
     ],
     "pub_dom": [
@@ -4376,14 +4398,6 @@ const OWNERSHIP_DATA = {
      [
       "Prairie State Energy Campus Management",
       5.7
-     ],
-     [
-      "Salt River Project",
-      0.7
-     ],
-     [
-      "Platte River Power Authority",
-      0.5
      ]
     ]
    }
@@ -4420,11 +4434,11 @@ const OWNERSHIP_DATA = {
    }
   },
   "China": {
-   "pub_dom": 2930.15,
+   "pub_dom": 2952.06,
    "pub_for": 0.0,
-   "priv_dom": 689.53,
+   "priv_dom": 719.56,
    "priv_for": 0.0,
-   "unk": 182.7,
+   "unk": 130.76,
    "owners": {
     "pub_dom": [
      [
@@ -4477,7 +4491,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      1070.4
+      1092.3
      ]
     ],
     "priv_dom": [
@@ -4531,7 +4545,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      476.2
+      506.2
      ]
     ]
    }
@@ -4568,15 +4582,9 @@ const OWNERSHIP_DATA = {
   "India": {
    "pub_dom": 1064.79,
    "pub_for": 0.0,
-   "priv_dom": 71.34,
-   "priv_for": 0.13,
+   "priv_dom": 71.47,
+   "priv_for": 0.0,
    "unk": 0.35,
-   "foreign_from": [
-    [
-     "United States",
-     0.1
-    ]
-   ],
    "owners": {
     "priv_dom": [
      [
@@ -4612,6 +4620,10 @@ const OWNERSHIP_DATA = {
       1.7
      ],
      [
+      "Vedanta Ltd",
+      0.7
+     ],
+     [
       "Ambuja Cements",
       0.6
      ],
@@ -4620,16 +4632,12 @@ const OWNERSHIP_DATA = {
       0.3
      ],
      [
-      "RPR Sons Advisors",
-      0.3
-     ],
-     [
-      "natural person(s)",
+      "Birla Corporation",
       0.3
      ],
      [
       "(others)",
-      0.5
+      0.2
      ]
     ],
     "pub_dom": [
@@ -4684,12 +4692,6 @@ const OWNERSHIP_DATA = {
      [
       "(others)",
       23.8
-     ]
-    ],
-    "priv_for": [
-     [
-      "Aegle Cherry",
-      0.1
      ]
     ]
    }
@@ -4820,13 +4822,17 @@ const OWNERSHIP_DATA = {
   "Zambia": {
    "pub_dom": 0.23,
    "pub_for": 0.0,
-   "priv_dom": 1.05,
-   "priv_for": 0.44,
+   "priv_dom": 0.9,
+   "priv_for": 0.59,
    "unk": 0.0,
    "foreign_from": [
     [
      "India",
      0.4
+    ],
+    [
+     "China",
+     0.1
     ]
    ],
    "owners": {
@@ -4834,6 +4840,10 @@ const OWNERSHIP_DATA = {
      [
       "Nava",
       0.4
+     ],
+     [
+      "Collumn Coal Mining Industries",
+      0.1
      ]
     ],
     "pub_dom": [
@@ -4848,10 +4858,6 @@ const OWNERSHIP_DATA = {
       0.9
      ],
      [
-      "Collumn Coal Mining Industries",
-      0.1
-     ],
-     [
       "natural person(s)",
       0.0
      ]
@@ -4859,9 +4865,9 @@ const OWNERSHIP_DATA = {
    }
   },
   "Mongolia": {
-   "pub_dom": 41.16,
+   "pub_dom": 40.4,
    "pub_for": 0.05,
-   "priv_dom": 21.39,
+   "priv_dom": 22.15,
    "priv_for": 9.16,
    "unk": 0.02,
    "foreign_from": [
@@ -4911,10 +4917,6 @@ const OWNERSHIP_DATA = {
       2.5
      ],
      [
-      "Khuren Tolgoi Coal Mining",
-      0.8
-     ],
-     [
       "Government of Mongolia",
       0.0
      ]
@@ -4931,6 +4933,10 @@ const OWNERSHIP_DATA = {
      [
       "Sharyn Gol",
       1.7
+     ],
+     [
+      "Khuren Tolgoi Coal Mining",
+      0.8
      ],
      [
       "Aduunchuluun Coal Mining",
@@ -4956,9 +4962,9 @@ const OWNERSHIP_DATA = {
   "South Africa": {
    "pub_dom": 1.47,
    "pub_for": 0.0,
-   "priv_dom": 196.68,
-   "priv_for": 39.84,
-   "unk": 10.67,
+   "priv_dom": 196.89,
+   "priv_for": 39.86,
+   "unk": 10.44,
    "foreign_from": [
     [
      "Switzerland",
@@ -5020,6 +5026,10 @@ const OWNERSHIP_DATA = {
       0.0
      ],
      [
+      "Belvedere Mining Holdings",
+      0.0
+     ],
+     [
       "Belvedere Resources",
       0.0
      ]
@@ -5075,7 +5085,7 @@ const OWNERSHIP_DATA = {
      ],
      [
       "(others)",
-      21.8
+      22.1
      ]
     ],
     "pub_dom": [
@@ -5110,7 +5120,7 @@ const OWNERSHIP_DATA = {
      5.4
     ],
     [
-     "Cayman Islands",
+     "Hong Kong",
      1.1
     ]
    ],
@@ -5252,8 +5262,8 @@ const OWNERSHIP_DATA = {
   "Colombia": {
    "pub_dom": 0.0,
    "pub_for": 0.0,
-   "priv_dom": 1.48,
-   "priv_for": 42.21,
+   "priv_dom": 2.06,
+   "priv_for": 41.63,
    "unk": 0.0,
    "foreign_from": [
     [
@@ -5263,10 +5273,6 @@ const OWNERSHIP_DATA = {
     [
      "Switzerland",
      14.0
-    ],
-    [
-     "Panama",
-     0.6
     ]
    ],
    "owners": {
@@ -5278,16 +5284,16 @@ const OWNERSHIP_DATA = {
      [
       "Glencore",
       14.0
-     ],
-     [
-      "Ingenier\u00eda de Minas",
-      0.6
      ]
     ],
     "priv_dom": [
      [
       "Key Industries",
       1.1
+     ],
+     [
+      "Operadora Minera del Centro S.A.S.",
+      0.6
      ],
      [
       "Grupo Argos",
@@ -5584,9 +5590,9 @@ const OWNERSHIP_DATA = {
    }
   },
   "Botswana": {
-   "pub_dom": 2.7,
+   "pub_dom": 3.4,
    "pub_for": 0.0,
-   "priv_dom": 0.7,
+   "priv_dom": 0.0,
    "priv_for": 0.61,
    "unk": 0.59,
    "foreign_from": [
@@ -5596,7 +5602,11 @@ const OWNERSHIP_DATA = {
     ]
    ],
    "owners": {
-    "priv_dom": [
+    "pub_dom": [
+     [
+      "Minerals Development Company Botswana",
+      2.7
+     ],
      [
       "Minergy",
       0.7
@@ -5606,12 +5616,6 @@ const OWNERSHIP_DATA = {
      [
       "HMS Bergbau",
       0.6
-     ]
-    ],
-    "pub_dom": [
-     [
-      "Minerals Development Company Botswana",
-      2.7
      ]
     ]
    }
@@ -5784,27 +5788,25 @@ const OWNERSHIP_DATA = {
    }
   },
   "Niger": {
-   "pub_dom": 0.17,
-   "pub_for": 0.0,
-   "priv_dom": 0.04,
-   "priv_for": 0.02,
+   "pub_dom": 0.19,
+   "pub_for": 0.04,
+   "priv_dom": 0.0,
+   "priv_for": 0.0,
    "unk": 0.01,
    "foreign_from": [
     [
      "Saudi Arabia",
      0.0
+    ],
+    [
+     "France",
+     0.0
     ]
    ],
    "owners": {
-    "priv_for": [
+    "pub_for": [
      [
       "Islamic Development Bank",
-      0.0
-     ]
-    ],
-    "priv_dom": [
-     [
-      "Societe des mines de l Air",
       0.0
      ],
      [
@@ -5816,6 +5818,10 @@ const OWNERSHIP_DATA = {
      [
       "Government of Niger",
       0.2
+     ],
+     [
+      "Societe des mines de l Air",
+      0.0
      ]
     ]
    }
@@ -6090,35 +6096,27 @@ const OWNERSHIP_DATA = {
    }
   },
   "Eswatini": {
-   "pub_dom": 0.1,
+   "pub_dom": 0.2,
    "pub_for": 0.0,
-   "priv_dom": 0.1,
-   "priv_for": 0.2,
+   "priv_dom": 0.2,
+   "priv_for": 0.0,
    "unk": 0.0,
-   "foreign_from": [
-    [
-     "South Africa",
-     0.2
-    ]
-   ],
    "owners": {
     "priv_dom": [
      [
-      "Tibiyo Taka Ngwane",
-      0.1
+      "Minex Mining Services",
+      0.2
      ],
      [
       "natural person(s)",
       0.0
      ]
     ],
-    "priv_for": [
-     [
-      "Minex Mining Services",
-      0.2
-     ]
-    ],
     "pub_dom": [
+     [
+      "Tibiyo Taka Ngwane",
+      0.1
+     ],
      [
       "Government of Eswatini",
       0.1
@@ -6178,15 +6176,9 @@ const OWNERSHIP_DATA = {
   "Bulgaria": {
    "pub_dom": 14.01,
    "pub_for": 0.0,
-   "priv_dom": 0.0,
-   "priv_for": 0.34,
+   "priv_dom": 0.34,
+   "priv_for": 0.0,
    "unk": 0.0,
-   "foreign_from": [
-    [
-     "United Kingdom",
-     0.3
-    ]
-   ],
    "owners": {
     "pub_dom": [
      [
@@ -6194,7 +6186,7 @@ const OWNERSHIP_DATA = {
       14.0
      ]
     ],
-    "priv_for": [
+    "priv_dom": [
      [
       "Laumer",
       0.3
@@ -6283,87 +6275,87 @@ const OWNERSHIP_DATA = {
   }
  },
  "regions": {
-  "Russia": "Europe",
-  "Panama": "Americas",
-  "Mozambique": "Africa",
-  "T\u00fcrkiye": "Asia",
-  "Mexico": "Americas",
-  "Pakistan": "Asia",
-  "Brunei": "Asia",
-  "Hong Kong": "Asia",
-  "United States": "Americas",
-  "Cambodia": "Asia",
   "Serbia": "Europe",
-  "South Africa": "Africa",
-  "Zimbabwe": "Africa",
-  "Philippines": "Asia",
-  "Slovenia": "Europe",
-  "Romania": "Europe",
-  "Croatia": "Europe",
-  "Finland": "Europe",
-  "China": "Asia",
-  "Canada": "Americas",
-  "Laos": "Asia",
-  "Vietnam": "Asia",
-  "Uzbekistan": "Asia",
-  "United Kingdom": "Europe",
-  "Morocco": "Africa",
-  "Greece": "Europe",
-  "Argentina": "Americas",
-  "Netherlands": "Europe",
-  "Chile": "Americas",
-  "Tajikistan": "Asia",
-  "Brazil": "Americas",
-  "North Korea": "Asia",
-  "Italy": "Europe",
-  "Kazakhstan": "Asia",
-  "Tanzania": "Africa",
-  "Poland": "Europe",
-  "Botswana": "Africa",
-  "Malawi": "Africa",
-  "Indonesia": "Asia",
-  "Montenegro": "Europe",
-  "Bosnia and Herzegovina": "Europe",
-  "France": "Europe",
-  "Sri Lanka": "Asia",
-  "New Zealand": "Oceania",
-  "Denmark": "Europe",
-  "Iran": "Asia",
-  "Israel": "Asia",
-  "North Macedonia": "Europe",
-  "Japan": "Asia",
-  "Venezuela": "Americas",
-  "Senegal": "Africa",
-  "Bhutan": "Asia",
-  "Niger": "Africa",
-  "Madagascar": "Africa",
-  "Mongolia": "Asia",
-  "Nigeria": "Africa",
-  "Kosovo": "Europe",
-  "Colombia": "Americas",
-  "Mauritius": "Africa",
-  "Ukraine": "Europe",
-  "Australia": "Oceania",
-  "Eswatini": "Africa",
-  "South Korea": "Asia",
-  "Kyrgyzstan": "Asia",
-  "Taiwan": "Asia",
-  "Bangladesh": "Asia",
-  "Thailand": "Asia",
-  "Dominican Republic": "Americas",
-  "Malaysia": "Asia",
-  "Germany": "Europe",
-  "Hungary": "Europe",
-  "Georgia": "Asia",
-  "Namibia": "Africa",
-  "India": "Asia",
   "Guatemala": "Americas",
-  "Ethiopia": "Africa",
+  "Hungary": "Europe",
+  "Kazakhstan": "Asia",
+  "India": "Asia",
+  "China": "Asia",
+  "Bhutan": "Asia",
+  "Thailand": "Asia",
+  "New Zealand": "Oceania",
+  "Eswatini": "Africa",
+  "Madagascar": "Africa",
+  "South Africa": "Africa",
+  "Dominican Republic": "Americas",
+  "Kyrgyzstan": "Asia",
+  "Bosnia and Herzegovina": "Europe",
+  "Brazil": "Americas",
+  "Brunei": "Asia",
+  "Croatia": "Europe",
+  "Mexico": "Americas",
   "Slovakia": "Europe",
-  "Bulgaria": "Europe",
-  "Czech Republic": "Europe",
+  "Venezuela": "Americas",
+  "Nigeria": "Africa",
+  "Laos": "Asia",
+  "Iran": "Asia",
+  "Indonesia": "Asia",
+  "Netherlands": "Europe",
+  "Uzbekistan": "Asia",
+  "Malaysia": "Asia",
+  "South Korea": "Asia",
+  "United States": "Americas",
+  "Zambia": "Africa",
+  "Panama": "Americas",
+  "Poland": "Europe",
+  "Slovenia": "Europe",
+  "North Korea": "Asia",
+  "France": "Europe",
+  "Malawi": "Africa",
+  "Vietnam": "Asia",
+  "Sri Lanka": "Asia",
+  "Mongolia": "Asia",
+  "Senegal": "Africa",
+  "Germany": "Europe",
+  "Niger": "Africa",
+  "Mauritius": "Africa",
+  "Bangladesh": "Asia",
+  "Mozambique": "Africa",
+  "Italy": "Europe",
+  "Canada": "Americas",
+  "Tanzania": "Africa",
+  "Ethiopia": "Africa",
+  "Chile": "Americas",
+  "Ukraine": "Europe",
+  "Israel": "Asia",
+  "Hong Kong": "Asia",
+  "Philippines": "Asia",
+  "Taiwan": "Asia",
+  "Australia": "Oceania",
+  "Finland": "Europe",
+  "Cambodia": "Asia",
+  "Japan": "Asia",
+  "Namibia": "Africa",
+  "Morocco": "Africa",
+  "Pakistan": "Asia",
+  "United Kingdom": "Europe",
   "Myanmar": "Asia",
-  "Zambia": "Africa"
+  "T\u00fcrkiye": "Asia",
+  "North Macedonia": "Europe",
+  "Tajikistan": "Asia",
+  "Botswana": "Africa",
+  "Argentina": "Americas",
+  "Zimbabwe": "Africa",
+  "Czech Republic": "Europe",
+  "Montenegro": "Europe",
+  "Bulgaria": "Europe",
+  "Kosovo": "Europe",
+  "Romania": "Europe",
+  "Greece": "Europe",
+  "Russia": "Europe",
+  "Georgia": "Asia",
+  "Denmark": "Europe",
+  "Colombia": "Americas"
  },
  "meta": {
   "plants_unit": "MW",
@@ -6372,6 +6364,12 @@ const OWNERSHIP_DATA = {
   "china_mines_estimated": true,
   "mine_gaps_mtpa": {
    "Mexico": 10.1
-  }
+  },
+  "production_ref": {
+   "China": 4760,
+   "India": 1000,
+   "World": 9000
+  },
+  "production_ref_note": "China: NBS 2024; India: Ministry of Coal FY2024-25; World: ~IEA estimate 2024"
  }
 };
