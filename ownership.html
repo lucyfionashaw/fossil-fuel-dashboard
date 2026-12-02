@@ -164,7 +164,7 @@
     <!-- ========== COUNTRY COMPARISON ========== -->
     <div class="section" id="compare">
         <h2>How Countries Compare</h2>
-        <div class="section-subtitle">Ownership mix of the 15 largest coal countries (100% = classified capacity/output), sorted by state share. Grey lines link the same country across the two charts.</div>
+        <div class="section-subtitle">Ownership mix of the 15 largest coal countries (100% = classified capacity/output), sorted by state share. The outlined <strong>World average</strong> bar is the global total (weighted by output/capacity). Grey lines link the same country across the two charts.</div>
         <div class="chart-row" id="compareRow" style="position:relative">
             <div>
                 <h3>Coal mine output</h3>
@@ -180,6 +180,23 @@
             <strong>Two different worlds:</strong> the big <em>consumers</em> of coal (China, India, Vietnam) own their coal
             through the state and at home. The big <em>exporters</em> (Australia, Indonesia, South Africa, Colombia) sell
             mines to whoever pays &mdash; which is why foreign and private ownership concentrates in the seaborne trade.
+        </div>
+    </div>
+
+    <!-- ========== FOREIGN OWNERSHIP COMPARISON ========== -->
+    <div class="section" id="compare-foreign">
+        <h2>Who Is Most Foreign-Owned?</h2>
+        <div class="section-subtitle">The same 15 countries, ranked by total foreign ownership (state-foreign + private-foreign). Foreign slices are stacked on the right so the cumulative foreign share reads from the right-hand edge. The outlined <strong>World average</strong> bar is the global total (weighted by output/capacity).</div>
+        <div class="chart-row" id="compareForeignRow" style="position:relative">
+            <div>
+                <h3>Coal mine output</h3>
+                <div class="chart-container-mid"><canvas id="chartMinesForeign"></canvas></div>
+            </div>
+            <div>
+                <h3>Coal power capacity</h3>
+                <div class="chart-container-mid"><canvas id="chartPlantsForeign"></canvas></div>
+            </div>
+            <svg id="compareForeignLinks" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible"></svg>
         </div>
     </div>
 
@@ -485,22 +502,41 @@ function hatchPattern(color) {
     return g.createPattern(c, 'repeat');
 }
 
-function comparisonChart(canvasId, kind, topN) {
+const WORLD_LABEL = 'World average';
+const SORT_KEYS = {
+    state:   v => v.pub_dom + v.pub_for,
+    foreign: v => v.pub_for + v.priv_for,
+};
+
+function comparisonChart(canvasId, kind, topN, sortBy = 'state') {
     const data = OWNERSHIP_DATA[kind];
+    const share = SORT_KEYS[sortBy];
     const rows = Object.entries(data).map(([c, v]) => {
         const T = v.pub_dom + v.pub_for + v.priv_dom + v.priv_for;
         return { c, T, v };
-    }).filter(r => r.T > 0).sort((a, b) => b.T - a.T).slice(0, topN)
-      .sort((a, b) => (b.v.pub_dom + b.v.pub_for) / b.T - (a.v.pub_dom + a.v.pub_for) / a.T);
+    }).filter(r => r.T > 0).sort((a, b) => b.T - a.T).slice(0, topN);
+
+    // global (output/capacity-weighted) average across ALL countries, not just the top N
+    const w = aggregate(kind, 'World');
+    rows.push({ c: WORLD_LABEL, T: w.pub_dom + w.pub_for + w.priv_dom + w.priv_for, v: w, world: true });
+    rows.sort((a, b) => share(b.v) / b.T - share(a.v) / a.T);
+
+    // foreign ranking: put the foreign slices at the right so the cumulative foreign share is legible
+    const order = sortBy === 'foreign'
+        ? ['pub_dom', 'priv_dom', 'pub_for', 'priv_for'].map(k => QUADS.find(q => q.key === k))
+        : QUADS;
 
     const chart = new Chart(document.getElementById(canvasId), {
         type: 'bar',
         data: {
             labels: rows.map(r => r.c),
-            datasets: QUADS.map(m => ({
+            datasets: order.map(m => ({
                 label: m.label,
                 data: rows.map(r => 100 * r.v[m.key] / r.T),
                 backgroundColor: m.color,
+                borderColor: rows.map(r => r.world ? '#111111' : 'transparent'),
+                borderWidth: rows.map(r => r.world ? { top: 2, bottom: 2, left: 0, right: 0 } : 0),
+                borderSkipped: false,
                 raw_abs: rows.map(r => r.v[m.key]),
             })),
         },
@@ -509,11 +545,24 @@ function comparisonChart(canvasId, kind, topN) {
             responsive: true, maintainAspectRatio: false,
             scales: {
                 x: { stacked: true, max: 100, ticks: { callback: v => v + '%' } },
-                y: { stacked: true },
+                y: {
+                    stacked: true,
+                    ticks: {
+                        color: ctx => rows[ctx.index] && rows[ctx.index].world ? '#111111' : undefined,
+                        font: ctx => rows[ctx.index] && rows[ctx.index].world ? { weight: 'bold' } : undefined,
+                    },
+                },
             },
             plugins: {
                 tooltip: {
                     callbacks: {
+                        footer: items => {
+                            const r = rows[items[0].dataIndex];
+                            const f = 100 * (r.v.pub_for + r.v.priv_for) / r.T;
+                            const s = 100 * (r.v.pub_dom + r.v.pub_for) / r.T;
+                            return (sortBy === 'foreign' ? 'Total foreign: ' + f.toFixed(1) + '%' : 'Total state: ' + s.toFixed(1) + '%') +
+                                (r.world ? '\nAll countries, weighted by ' + (kind === 'mines' ? 'output' : 'capacity') : '');
+                        },
                         label: ctx => ctx.dataset.label + ': ' + ctx.parsed.x.toFixed(1) + '% (' +
                             fmtVal(ctx.dataset.raw_abs[ctx.dataIndex], kind) + ')',
                     },
@@ -526,13 +575,17 @@ function comparisonChart(canvasId, kind, topN) {
 }
 
 // read-across connectors between the two comparison charts (slope-graph style)
-const cmpCharts = {};
-function drawReadAcross() {
-    const svg = document.getElementById('compareLinks');
-    if (!svg || !cmpCharts.mines || !cmpCharts.plants) return;
-    const row = document.getElementById('compareRow');
+const cmpCharts = {}, cmpForeign = {};
+function drawAllReadAcross() {
+    drawReadAcross('compareLinks', 'compareRow', cmpCharts);
+    drawReadAcross('compareForeignLinks', 'compareForeignRow', cmpForeign);
+}
+function drawReadAcross(svgId, rowId, pair) {
+    const svg = document.getElementById(svgId);
+    if (!svg || !pair.mines || !pair.plants) return;
+    const row = document.getElementById(rowId);
     const rowRect = row.getBoundingClientRect();
-    const lc = cmpCharts.mines, rc = cmpCharts.plants;
+    const lc = pair.mines, rc = pair.plants;
     const lRect = lc.chart.canvas.getBoundingClientRect();
     const rRect = rc.chart.canvas.getBoundingClientRect();
     // stacked layout (mobile): skip connectors
@@ -545,7 +598,7 @@ function drawReadAcross() {
         const yR = rc.chart.getDatasetMeta(0).data[j].y + rRect.top - rowRect.top;
         const x1 = lRect.right - rowRect.left - 2;
         const x2 = rRect.left - rowRect.left + 2;
-        const col = (typeof getCountryColor === 'function' && getCountryColor(country)) || '#b8bfc6';
+        const col = country === WORLD_LABEL ? '#111111' : (typeof getCountryColor === 'function' && getCountryColor(country)) || '#b8bfc6';
         out += '<path d="M' + x1 + ' ' + yL + ' C ' + (x1 + (x2 - x1) * 0.4) + ' ' + yL + ', ' +
                (x1 + (x2 - x1) * 0.6) + ' ' + yR + ', ' + x2 + ' ' + yR + '" fill="none" stroke="' + col +
                '" stroke-width="1.4" opacity="0.45"><title>' + country + '</title></path>';
@@ -558,8 +611,10 @@ renderCards();
 update('World');
 cmpCharts.mines = comparisonChart('chartMinesCompare', 'mines', 15);
 cmpCharts.plants = comparisonChart('chartPlantsCompare', 'plants', 15);
-setTimeout(drawReadAcross, 400);
-window.addEventListener('resize', () => setTimeout(drawReadAcross, 300));
+cmpForeign.mines = comparisonChart('chartMinesForeign', 'mines', 15, 'foreign');
+cmpForeign.plants = comparisonChart('chartPlantsForeign', 'plants', 15, 'foreign');
+setTimeout(drawAllReadAcross, 400);
+window.addEventListener('resize', () => setTimeout(drawAllReadAcross, 300));
 </script>
 </body>
 </html>
